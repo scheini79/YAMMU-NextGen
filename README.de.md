@@ -45,6 +45,7 @@ Nimm für Teile im beheizten Innenraum ABS oder ASA. Erwartet werden dort 55–6
 
 - Schiebe die Schieber für Zu- und Abluft in ihre Nuten, **bevor** du die Blende montierst und die Tophat-Teile fügst.
 - Die innere Tophat-Scheibe liegt lose auf einer Kante. Sechs TPU-Niederhalter klemmen sie, sobald die äußere Scheibe verschraubt ist. Geklebt wird nichts.
+- Die Silika-Kassette mit losen Kugeln ab 2 mm füllen. Zum Entnehmen das Rückpanel abnehmen, die Kassette an der Griffleiste 30 mm anheben und nach hinten herausziehen. Die Kugeln zum Trocknen im Ofen ausschütten, die Kassette selbst ist nicht ofenfest.
 - Bohre die Wellenbohrung in den `middle_support`-Teilen auf 8,2 mm auf.
 - Senke die Löcher der Tür-Schließbleche auf Ø6 × 90° an.
 - Binde die PTFE-Schläuche mindestens 6 mm höher, sonst streifen sie beim Öffnen der Schublade am vorderen Rahmenprofil.

@@ -45,6 +45,7 @@ Use ABS or ASA for parts inside the heated chamber. The expected chamber tempera
 
 - Push the intake and exhaust sliders into their slots **before** you mount the rear panel and join the tophat parts.
 - The inner tophat pane lies loose on a ledge. Six TPU clamps hold it once the outer pane is screwed down. No glue is needed.
+- Fill the silica cassette with loose beads of 2 mm or larger. To remove it, take off the rear panel, lift the cassette 30 mm by its ledge and pull it out. Pour the beads out before drying them in an oven; the cassette itself is not heat-proof.
 - Drill the shaft bore in the `middle_support` parts to 8.2 mm.
 - Countersink the holes of the door strike plates to Ø6 × 90°.
 - Tie up the PTFE tubes by at least 6 mm, otherwise they touch the front frame profile when the drawer opens.

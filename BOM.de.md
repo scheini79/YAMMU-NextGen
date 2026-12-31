@@ -89,7 +89,7 @@ Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Lä
 | Temperaturfühler (Heizung, Innenraum) | 2 |
 | Glimmer / Keramikpapier (Isolierung der Heizung) | 1 Satz |
 | Feuchtesensor (Platine bis 22 × 16 mm) | 1 |
-| Silikagel im Beutel, zusammen ~70 g | 1 |
+| Silikagel-Kugeln, ab 2 mm, ~50 g | 1 |
 | Netzteil LRS-600-24 / DIN-Schiene 200 mm / Wago 221-415 | 1 / 3 / 2 |
 | Füße Misumi C-30-RK-3215 | 4 |
 | Schaumband 3 mm (Boden) / 1 mm (Tophat) | ~1,3 m / ~1,6 m |
@@ -145,6 +145,8 @@ Die Stückzahl steht auch im Dateinamen. Ausrichtung und Stützen im Slicer prü
 | [`skirt/spacer_front_rear_x2`](STL/skirt/spacer_front_rear_x2.stl) | 2 | Skirt-Abstandshalter |
 | [`climate/fan_mount_60mm_x1`](STL/climate/fan_mount_60mm_x1.stl) | 1 | Halter für den Umluftlüfter |
 | [`climate/desiccant_box_x1`](STL/climate/desiccant_box_x1.stl) | 1 | Trockenmittelfach, ~100 ml |
+| [`climate/silica_cassette_x1`](STL/climate/silica_cassette_x1.stl) | 1 | Kassette für lose Silika-Kugeln, ~70 ml |
+| [`climate/silica_cassette_cap_x1`](STL/climate/silica_cassette_cap_x1.stl) | 1 | Einrastender Deckel für die Kassette |
 | [`climate/humidity_sensor_mount_x1`](STL/climate/humidity_sensor_mount_x1.stl) | 1 | Halter für den Feuchtesensor |
 | [`electronics/skr_pico_mount_x1`](STL/electronics/skr_pico_mount_x1.stl) | 1 | SKR-Pico-Halter für die DIN-Schiene |
 | [`electronics/skr_pico_spacer_4mm_x4`](STL/electronics/skr_pico_spacer_4mm_x4.stl) | 4 | Distanzhülse, 4 mm |

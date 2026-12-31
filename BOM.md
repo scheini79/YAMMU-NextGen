@@ -89,7 +89,7 @@ Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check
 | Temperature sensors (heater, chamber) | 2 |
 | Mica / ceramic paper (heater insulation) | 1 set |
 | Humidity sensor (board up to 22 × 16 mm) | 1 |
-| Silica gel in bags, ~70 g in total | 1 |
+| Silica gel beads, 2 mm or larger, ~50 g | 1 |
 | Power supply LRS-600-24 / DIN rail 200 mm / Wago 221-415 | 1 / 3 / 2 |
 | Feet Misumi C-30-RK-3215 | 4 |
 | Foam tape 3 mm (floor) / 1 mm (tophat) | ~1.3 m / ~1.6 m |
@@ -145,6 +145,8 @@ The quantity is also in the file name. Check orientation and supports in your sl
 | [`skirt/spacer_front_rear_x2`](STL/skirt/spacer_front_rear_x2.stl) | 2 | Skirt spacer |
 | [`climate/fan_mount_60mm_x1`](STL/climate/fan_mount_60mm_x1.stl) | 1 | Circulation fan mount |
 | [`climate/desiccant_box_x1`](STL/climate/desiccant_box_x1.stl) | 1 | Desiccant box, ~100 ml |
+| [`climate/silica_cassette_x1`](STL/climate/silica_cassette_x1.stl) | 1 | Cassette for loose silica beads, ~70 ml |
+| [`climate/silica_cassette_cap_x1`](STL/climate/silica_cassette_cap_x1.stl) | 1 | Snap-in cap for the cassette |
 | [`climate/humidity_sensor_mount_x1`](STL/climate/humidity_sensor_mount_x1.stl) | 1 | Humidity sensor mount |
 | [`electronics/skr_pico_mount_x1`](STL/electronics/skr_pico_mount_x1.stl) | 1 | SKR Pico mount for the DIN rail |
 | [`electronics/skr_pico_spacer_4mm_x4`](STL/electronics/skr_pico_spacer_4mm_x4.stl) | 4 | Spacer, 4 mm |
