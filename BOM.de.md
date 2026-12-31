@@ -13,6 +13,8 @@ Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Lä
 | 4020 | 4 | 200 mm |
 | 2020 (Tür) | 2 / 2 | 285 / 157 mm |
 
+4040: je Ende 2 Zugangsbohrungen Ø7,3 mm durch das ganze Profil, 10 mm von der Kante, eine pro Richtung, jeweils auf der Nut zur Rahmeninnenseite (wie beim DoomCube, 16 Bohrungen gesamt). 4020: an beiden Enden M5-Gewinde in die innere Stirnbohrung schneiden. `blind_joint_plug_I` verschließt die Bohrungen von außen.
+
 ## Scheiben und Platten
 
 | Teil | Anzahl | Maß (mm) | Material |

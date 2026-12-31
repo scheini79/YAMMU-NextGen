@@ -13,6 +13,8 @@ Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check
 | 4020 | 4 | 200 mm |
 | 2020 (door) | 2 / 2 | 285 / 157 mm |
 
+4040: 2 access holes of 7.3 mm diameter at each end, drilled right through, 10 mm from the edge, one per direction, each on the slot nearest the inside of the frame (as on the DoomCube, 16 holes in total). 4020: tap M5 into the inner end bore at both ends. `blind_joint_plug_I` closes the holes from the outside.
+
 ## Panes and sheets
 
 | Part | Qty | Size (mm) | Material |
