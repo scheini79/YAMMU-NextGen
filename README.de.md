@@ -6,16 +6,14 @@ Ein beheizter Filament-Feeder mit Trockenbox für vier Spulen, gedacht für den 
 
 > **Stand: nur Konstruktion.** Alles hier wurde im CAD konstruiert und auf Kollisionen geprüft. Gebaut oder getestet ist noch nichts. Geschwindigkeiten, Kräfte und Temperaturen sind gerechnet.
 
-| Vorn | Hinten |
-|---|---|
-| ![Ansicht von vorn](images/front.png) | ![Ansicht von hinten](images/rear.png) |
-
-Das rechte Seitenpanel und die äußere Tophat-Scheibe sind in den Bildern ausgeblendet.
+| Vorn | Hinten | Ohne rechtes Panel und obere Scheibe |
+|---|---|---|
+| ![Ansicht von vorn mit allen Panels](images/front_closed.png) | ![Ansicht von hinten mit allen Panels](images/rear.png) | ![Ansicht von vorn ohne rechtes Seitenpanel und äußere Tophat-Scheibe](images/front.png) |
 
 ## Unterschiede zu YAMMU
 
 - **Vier Spulen** statt acht. Rahmen: 280 × 500 mm.
-- **Antrieb:** NEMA11-Schrittmotor mit 24T/32T-Pulleys und 108-mm-GT2-Riemen statt des bürstenlosen Motors. Die gerechnete Ladegeschwindigkeit liegt bei etwa 220 mm/s.
+- **Antrieb:** NEMA11-Schrittmotor mit 24T/32T-Pulleys und 108-mm-GT2-Riemen statt des bürstenlosen Motors. Die gerechnete Ladegeschwindigkeit liegt bei etwa 220 mm/s, siehe [Berechnung des Antriebs](DRIVE.de.md).
 - **Rewinder:** zwei Federn pro Spule.
 - **Gehäuse:** Doppelscheiben, Tophat mit Doppelscheibe, Boden aus Polycarbonat-Stegplatte, Türdichtung aus TPU und Magnetschnapper an der Tür.
 - **Klima:** Umluftlüfter, Schieber für Zu- und Abluft, Trockenmittelfach, Feuchtesensor und ein Hitzeschild aus Aluminium hinter der Heizung.
@@ -30,6 +28,7 @@ Das rechte Seitenpanel und die äußere Tophat-Scheibe sind in den Bildern ausge
 | [CAD](CAD) | STEP-Dateien der neuen und geänderten Baugruppen |
 | [DXF](DXF) | Hitzeschild, 1:1 |
 | [BOM.de.md](BOM.de.md) | Profile, Scheiben, Schrauben, Kauf- und Druckteile |
+| [DRIVE.de.md](DRIVE.de.md) | Berechnung von Motor, Riemenscheiben, Riemen und Geschwindigkeit |
 
 Unveränderte Teile kommen aus dem originalen YAMMU-Repository. In der [Stückliste](BOM.de.md) steht, woher jedes Teil kommt.
 
@@ -75,7 +74,7 @@ Versorge den Feuchtesensor mit 3,3 V, nicht mit 5 V.
 
 ## Startwerte für die Firmware
 
-Für Klipper mit [Happy Hare](https://github.com/moggieuk/Happy-Hare). Die Werte sind gerechnet und nicht getestet.
+Für Klipper mit [Happy Hare](https://github.com/moggieuk/Happy-Hare). Die Werte sind gerechnet und nicht getestet. Woher sie kommen, steht in der [Berechnung des Antriebs](DRIVE.de.md).
 
 ```ini
 # Stepper

@@ -6,16 +6,14 @@ A four-spool, heated filament feeder and dry box for multi-material 3D printing.
 
 > **Status: design only.** Everything here was designed and checked for collisions in CAD. Nothing has been built or tested yet. Speeds, forces and temperatures are calculated.
 
-| Front | Rear |
-|---|---|
-| ![Front view](images/front.png) | ![Rear view](images/rear.png) |
-
-The right side panel and the outer tophat pane are hidden in the pictures.
+| Front | Rear | Without right panel and top pane |
+|---|---|---|
+| ![Front view with all panels](images/front_closed.png) | ![Rear view with all panels](images/rear.png) | ![Front view without the right side panel and the outer tophat pane](images/front.png) |
 
 ## What is different from YAMMU
 
 - **Four spools** instead of eight. Frame: 280 × 500 mm.
-- **Drive:** NEMA11 stepper with 24T/32T pulleys and a 108 mm GT2 belt instead of the brushless motor. Calculated loading speed is about 220 mm/s.
+- **Drive:** NEMA11 stepper with 24T/32T pulleys and a 108 mm GT2 belt instead of the brushless motor. Calculated loading speed is about 220 mm/s, see the [drive calculation](DRIVE.md).
 - **Rewinder:** two springs per spool.
 - **Enclosure:** double panes, double-pane tophat, multiwall polycarbonate floor, TPU door seal and magnetic door catches.
 - **Climate:** circulation fan, intake and exhaust sliders, desiccant box, humidity sensor and an aluminium heat shield behind the heater.
@@ -30,6 +28,7 @@ The right side panel and the outer tophat pane are hidden in the pictures.
 | [CAD](CAD) | STEP files of the new and modified assemblies |
 | [DXF](DXF) | Heat shield, 1:1 |
 | [BOM.md](BOM.md) | Profiles, panes, screws, purchased and printed parts |
+| [DRIVE.md](DRIVE.md) | Motor, pulley, belt and speed calculation |
 
 Unmodified parts come from the original YAMMU repository. The [BOM](BOM.md) lists where each part comes from.
 
@@ -75,7 +74,7 @@ Supply the humidity sensor with 3.3 V, not 5 V.
 
 ## Firmware starting values
 
-For Klipper with [Happy Hare](https://github.com/moggieuk/Happy-Hare). These values are calculated and untested.
+For Klipper with [Happy Hare](https://github.com/moggieuk/Happy-Hare). These values are calculated and untested. The [drive calculation](DRIVE.md) shows where they come from.
 
 ```ini
 # stepper
