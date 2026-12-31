@@ -1,0 +1,199 @@
+# Stückliste
+
+[English](BOM.md) · [Zurück zur README](README.de.md)
+
+Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Längen vor dem Kauf am echten Teil prüfen. Links/rechts jeweils von vorn gesehen.
+
+## Aluminiumprofile
+
+| Teil | Anzahl | Länge |
+|---|---|---|
+| 4040, senkrecht | 4 | 327 mm |
+| 4020 | 4 | 420 mm |
+| 4020 | 4 | 200 mm |
+| 2020 (Tür) | 2 / 2 | 285 / 157 mm |
+
+## Scheiben und Platten
+
+| Teil | Anzahl | Maß (mm) | Material |
+|---|---|---|---|
+| Seiten, innen + außen | 4 | 408,5 × 275,5 × 3 | Acryl |
+| Rückwand außen | 1 | 213,5 × 188,5 × 3 | Acryl |
+| Rückwand innen | 1 | 213,5 × 188,5 × 3 | **Polycarbonat** (neben der Heizung) |
+| Tür, innen + außen | 2 | 235 × 147 × 2 | Acryl |
+| Tophat außen | 1 | 462 × 242 × 3, 10 Senklöcher M3 | Acryl |
+| Tophat innen | 1 | 436 × 216 × 3, Ausschnitt an der Vorderkante 41 breit × 28,4 tief, 54 ab linker Kante | **Polycarbonat** (im Heizluftstrahl) |
+| Boden | 1 | 416 × 196 × 16, Ausschnitt an der Hinterkante 34,4 breit × 30,8 tief, 12,3 ab rechter Kante | Polycarbonat-Stegplatte |
+| Hitzeschild | 1 | 172 × 84 × 1 ([DXF](DXF/heat_shield_alu_1mm.dxf)) | Aluminium |
+
+## Schrauben, Muttern, Einsätze
+
+| Teil | Anzahl | Wo |
+|---|---|---|
+| M5×30 Linsenkopf + Mutter | 4 | Skirt-Ecken |
+| M5×16 Linsenkopf | 16 | Rahmen (Blindverbindungen) |
+| M5×10 Linsenkopf | 29 | Schublade 4, Heizung 2, Türschnapper 4, Lüfter 2, Trockenmittelfach 2, Sensor 1, Blende 2, Panel-Schnapper 12 (+) |
+| M5×8 flach + M5-Nutenstein | 8 | Türscharniere |
+| M5-Nutenstein | 27 | Türschnapper 4, Lüfter 2, Trockenmittelfach 2, Sensor 1; (+) Schublade 4, Heizung 2, Blende 2, Panel-Schnapper 10 |
+| M5-Einsatz | 2 | Blende, Schnapper hinten unten |
+| M5-Gewindestange 185 mm / Mutter | 4 / 8 | Schublade |
+| M4×35 + Mutter | 4 | Umluftlüfter |
+| M4×16 Linsenkopf | 2 | Schublade |
+| M4×8 + Mutter (+) | 8 | Schienen an Supports |
+| M4×6 Zylinderkopf | 4 | Netzteil |
+| M4-Einsatz | 2 | Schublade |
+| M3×20 Senkkopf | 3 | Heizung, zwei davon halten das Hitzeschild |
+| M3×20 / ×16 / ×6 Linsenkopf | 3 / 2 / 1 | Antrieb |
+| M3×16 Linsenkopf + M3-Nutenstein (+) | 16 | Skirt |
+| M3×12 Zylinderkopf | 8 | Antrieb/Schublade 6, Kugelgelenk 2 |
+| M3×10 Linsenkopf | 4 | SKR Pico |
+| M3×8 Zylinderkopf | 4 | mittlere Supports |
+| M3×8 Linsenkopf | 2 | Kabeldurchlass |
+| M3×8 Senkkopf | 4 | Schließbleche Tür |
+| M3×6 Senkkopf | 19 | Tophat-Scheibe 10, Tophat-Magnete 8, Antrieb 1 |
+| M3×8 selbstschneidend (+) | 28 | Magnetschnapper 16, Schließbleche der Panels 12 (Länge prüfen) |
+| M3-Nutenstein | 6 | Schublade 2, Schließbleche Tür 4 (+) |
+| M3-Einsatz | 26 | Tophat 18, mittlere Supports 4, Kugelgelenk 2, Kabeldurchlass 2 |
+| M2,5×6 | 4 | Motor |
+| M2×20 / M2×8 | 1 / 3 | Splitter, Latch |
+| M2×8 Blechschraube | 4 | Servos |
+| Scheibe 3,2 / 2,2 | 1 / 1 | Antrieb |
+
+## Kaufteile
+
+| Teil | Anzahl |
+|---|---|
+| Schrittmotor NEMA11 11HS18-0674S | 1 |
+| GT2-Pulley 24T und 32T, Bohrung 5 mm, für 6-mm-Riemen | je 1 |
+| GT2-Riemen geschlossen, 108 mm, 6 mm breit | 1 + Reserve |
+| Schubladenschiene 35 × 400 mm, 12,7 mm dick | 1 Paar |
+| Kugellager 608-2RS | 18 (16 Rewinder, 2 Schublade) |
+| Kugellager 623-2RS / MR85ZZ / 5×8×2 | 2 / 2 / 5 |
+| Antriebsrad mit Gegenrad | 4 Sätze |
+| Latch-Servo | 2 |
+| Rewinder-Feder 0,1 × 4,5 × ~1170 mm / Trennscheibe 0,3 mm | 8 / 4 |
+| Magnet 6×2 / Magnet 8×3 mit Senkloch | 8 / 8 |
+| Magnetschnapper 46×16×12 mit Schließblech | 8 |
+| ECAS04 | 5 (4 Antrieb, 1 Splitter) |
+| O-Ring 4×1,5 (NBR oder Silikon) | 1 + Reserve |
+| PTFE-Schlauch 4×2 | nach Einbau |
+| Türscharniere (Misumi HHPSN5-SET) | 2 |
+| Lüfter 60×60×25, 24 V, für mind. 70 °C | 1 |
+| BTT SKR Pico V1.0 | 1 |
+| PTC-Heizkern 24 V 100 W, 72 × 21 × 15 mm (Typ DQ-54B1, **Lamellen unter Spannung**) | 1 |
+| Radiallüfter 5015, 24 V | 1 |
+| Thermoschalter KSD9700 160 °C, Öffner, mind. 10 A | 1 |
+| Thermosicherung G4A00, mind. 10 A, muss über 160 °C auslösen | 1 |
+| Sicherung 10 A mit Halter für 24 V DC, in der Plusleitung der Heizung (+) | 1 + Reserve |
+| Temperaturfühler (Heizung, Innenraum) | 2 |
+| Glimmer / Keramikpapier (Isolierung der Heizung) | 1 Satz |
+| Feuchtesensor (Platine bis 22 × 16 mm) | 1 |
+| Silikagel im Beutel, zusammen ~70 g | 1 |
+| Netzteil LRS-600-24 / DIN-Schiene 200 mm / Wago 221-415 | 1 / 3 / 2 |
+| Füße Misumi C-30-RK-3215 | 4 |
+| Schaumband 3 mm (Boden) / 1 mm (Tophat) | ~1,3 m / ~1,6 m |
+
+## Druckteile in diesem Repository
+
+Die Stückzahl steht auch im Dateinamen.
+
+| Datei | Anzahl | Teil |
+|---|---|---|
+| [`rewinder/cover_x4`](STL/rewinder/cover_x4.stl) | 4 | Rewinder-Deckel, Doppelfeder |
+| [`rewinder/interface_x4`](STL/rewinder/interface_x4.stl) | 4 | Spulenaufnahme, Doppelfeder |
+| [`rewinder/shaft_x4`](STL/rewinder/shaft_x4.stl) | 4 | Welle mit zusätzlicher Nut für den Sicherungsring |
+| [`rewinder/slipping_disc_x4`](STL/rewinder/slipping_disc_x4.stl) | 4 | Rutschscheibe, Doppelfeder |
+| [`drive/motor_housing_a_x1`](STL/drive/motor_housing_a_x1.stl) | 1 | Motorgehäuse für NEMA11 |
+| [`drive/motor_housing_b_x1`](STL/drive/motor_housing_b_x1.stl) | 1 | Motorgehäuse für NEMA11 |
+| [`drawer/support_a_x1`](STL/drawer/support_a_x1.stl) | 1 | Schubladenträger, 0,4 mm schmaler |
+| [`drawer/support_b_x1`](STL/drawer/support_b_x1.stl) | 1 | Schubladenträger, 0,4 mm schmaler |
+| [`drawer/support_c_x1`](STL/drawer/support_c_x1.stl) | 1 | Schubladenträger, 0,4 mm schmaler |
+| [`drawer/support_d_x1`](STL/drawer/support_d_x1.stl) | 1 | Schubladenträger, 0,4 mm schmaler |
+| [`door/door_catch_shim_x2`](STL/door/door_catch_shim_x2.stl) | 2 | Halter für Türschnapper |
+| [`door/door_seal_left_tpu_x1`](STL/door/door_seal_left_tpu_x1.stl) | 1 | Türdichtung, 287 mm, TPU 95A |
+| [`door/door_seal_right_tpu_x1`](STL/door/door_seal_right_tpu_x1.stl) | 1 | Türdichtung, 287 mm, TPU 95A |
+| [`door/door_seal_top_bottom_tpu_x2`](STL/door/door_seal_top_bottom_tpu_x2.stl) | 2 | Türdichtung, 200 mm, TPU 95A |
+| [`door/door_slot_plug_tpu_x4`](STL/door/door_slot_plug_tpu_x4.stl) | 4 | Nutstopfen für die Türprofile, TPU 95A |
+| [`door/door_seal_test_30mm_tpu`](STL/door/door_seal_test_30mm_tpu.stl) | Test | Passprobe, zuerst drucken |
+| [`panels/catch_holder_top_x3`](STL/panels/catch_holder_top_x3.stl) | 3 | Panel-Schnapperhalter oben |
+| [`panels/catch_holder_bottom_x3`](STL/panels/catch_holder_bottom_x3.stl) | 3 | Panel-Schnapperhalter unten |
+| [`tophat/corner_front_left_x1`](STL/tophat/corner_front_left_x1.stl) | 1 | Tophat-Ecke |
+| [`tophat/corner_front_right_x1`](STL/tophat/corner_front_right_x1.stl) | 1 | Tophat-Ecke |
+| [`tophat/corner_rear_left_x1`](STL/tophat/corner_rear_left_x1.stl) | 1 | Tophat-Ecke |
+| [`tophat/corner_rear_right_x1`](STL/tophat/corner_rear_right_x1.stl) | 1 | Tophat-Ecke |
+| [`tophat/center_front_x1`](STL/tophat/center_front_x1.stl) | 1 | Mitte vorn mit Abluft |
+| [`tophat/center_rear_x1`](STL/tophat/center_rear_x1.stl) | 1 | Mitte hinten |
+| [`tophat/side_left_front_x1`](STL/tophat/side_left_front_x1.stl) | 1 | Lange Seite |
+| [`tophat/side_left_rear_x1`](STL/tophat/side_left_rear_x1.stl) | 1 | Lange Seite |
+| [`tophat/side_right_front_x1`](STL/tophat/side_right_front_x1.stl) | 1 | Lange Seite |
+| [`tophat/side_right_rear_x1`](STL/tophat/side_right_rear_x1.stl) | 1 | Lange Seite |
+| [`tophat/pane_clamp_tpu_x6`](STL/tophat/pane_clamp_tpu_x6.stl) | 6 | Niederhalter für die innere Scheibe, TPU |
+| [`tophat/exhaust_slider_x1`](STL/tophat/exhaust_slider_x1.stl) | 1 | Abluftschieber |
+| [`rear/connection_panel_x1`](STL/rear/connection_panel_x1.stl) | 1 | Anschlussblende hinten, 199,3 mm lang |
+| [`rear/intake_slider_x1`](STL/rear/intake_slider_x1.stl) | 1 | Zuluftschieber |
+| [`rear/ball_joint_oring_x1`](STL/rear/ball_joint_oring_x1.stl) | 1 | PTFE-Ausgang, Schlauch gleitet (Standard) |
+| [`rear/ball_joint_ecas_x1`](STL/rear/ball_joint_ecas_x1.stl) | optional | Alternativer PTFE-Ausgang, ECAS04 hält den Schlauch |
+| [`base/cable_passage_frame_x1`](STL/base/cable_passage_frame_x1.stl) | 1 | Kabeldurchlass im Boden |
+| [`base/cable_passage_wedge_x1`](STL/base/cable_passage_wedge_x1.stl) | 1 | Kabeldurchlass, Keil |
+| [`base/din_hanger_rail_1_left_x1`](STL/base/din_hanger_rail_1_left_x1.stl) | 1 | Halter für DIN-Schiene |
+| [`base/din_hanger_rail_1_right_x1`](STL/base/din_hanger_rail_1_right_x1.stl) | 1 | Halter für DIN-Schiene |
+| [`base/din_hanger_rail_2_left_x1`](STL/base/din_hanger_rail_2_left_x1.stl) | 1 | Halter für DIN-Schiene |
+| [`base/din_hanger_rail_2_right_x1`](STL/base/din_hanger_rail_2_right_x1.stl) | 1 | Halter für DIN-Schiene |
+| [`skirt/spacer_side_a_x2`](STL/skirt/spacer_side_a_x2.stl) | 2 | Skirt-Abstandshalter, 207,8 mm (vorn links, hinten rechts) |
+| [`skirt/spacer_side_b_x2`](STL/skirt/spacer_side_b_x2.stl) | 2 | Skirt-Abstandshalter, 207,8 mm (hinten links, vorn rechts) |
+| [`skirt/spacer_front_rear_x2`](STL/skirt/spacer_front_rear_x2.stl) | 2 | Skirt-Abstandshalter |
+| [`climate/fan_mount_60mm_x1`](STL/climate/fan_mount_60mm_x1.stl) | 1 | Halter für den Umluftlüfter |
+| [`climate/desiccant_box_x1`](STL/climate/desiccant_box_x1.stl) | 1 | Trockenmittelfach, ~100 ml |
+| [`climate/humidity_sensor_mount_x1`](STL/climate/humidity_sensor_mount_x1.stl) | 1 | Halter für den Feuchtesensor |
+| [`electronics/skr_pico_mount_x1`](STL/electronics/skr_pico_mount_x1.stl) | 1 | SKR-Pico-Halter für die DIN-Schiene |
+| [`electronics/skr_pico_spacer_4mm_x4`](STL/electronics/skr_pico_spacer_4mm_x4.stl) | 4 | Distanzhülse, 4 mm |
+| [`door/door_frame_x1`](STL/door/door_frame_x1.stl) | 1 | Türrahmen, 157 × 245 mm |
+| [`door/door_handle_x1`](STL/door/door_handle_x1.stl) | 1 | Türgriff |
+| [`panels/left/frame_bottom_middle_x1`](STL/panels/left/frame_bottom_middle_x1.stl) | 1 | Rahmen linkes Panel |
+| [`panels/left/frame_corner_bottom_a_x1`](STL/panels/left/frame_corner_bottom_a_x1.stl) | 1 | Rahmen linkes Panel |
+| [`panels/left/frame_corner_bottom_b_x1`](STL/panels/left/frame_corner_bottom_b_x1.stl) | 1 | Rahmen linkes Panel |
+| [`panels/left/frame_corner_top_a_x1`](STL/panels/left/frame_corner_top_a_x1.stl) | 1 | Rahmen linkes Panel |
+| [`panels/left/frame_corner_top_b_x1`](STL/panels/left/frame_corner_top_b_x1.stl) | 1 | Rahmen linkes Panel |
+| [`panels/left/frame_side_a_x1`](STL/panels/left/frame_side_a_x1.stl) | 1 | Rahmen linkes Panel |
+| [`panels/left/frame_side_b_x1`](STL/panels/left/frame_side_b_x1.stl) | 1 | Rahmen linkes Panel |
+| [`panels/left/frame_top_middle_x1`](STL/panels/left/frame_top_middle_x1.stl) | 1 | Rahmen linkes Panel |
+| [`panels/rear/frame_bottom_middle_x1`](STL/panels/rear/frame_bottom_middle_x1.stl) | 1 | Rahmen Rückpanel |
+| [`panels/rear/frame_corner_bottom_a_x1`](STL/panels/rear/frame_corner_bottom_a_x1.stl) | 1 | Rahmen Rückpanel |
+| [`panels/rear/frame_corner_bottom_b_x1`](STL/panels/rear/frame_corner_bottom_b_x1.stl) | 1 | Rahmen Rückpanel |
+| [`panels/rear/frame_corner_top_a_x1`](STL/panels/rear/frame_corner_top_a_x1.stl) | 1 | Rahmen Rückpanel |
+| [`panels/rear/frame_corner_top_b_x1`](STL/panels/rear/frame_corner_top_b_x1.stl) | 1 | Rahmen Rückpanel |
+| [`panels/rear/frame_side_a_x1`](STL/panels/rear/frame_side_a_x1.stl) | 1 | Rahmen Rückpanel |
+| [`panels/rear/frame_side_b_x1`](STL/panels/rear/frame_side_b_x1.stl) | 1 | Rahmen Rückpanel |
+| [`panels/rear/frame_top_middle_x1`](STL/panels/rear/frame_top_middle_x1.stl) | 1 | Rahmen Rückpanel |
+| [`panels/right/frame_bottom_middle_x1`](STL/panels/right/frame_bottom_middle_x1.stl) | 1 | Rahmen rechtes Panel |
+| [`panels/right/frame_corner_bottom_a_x1`](STL/panels/right/frame_corner_bottom_a_x1.stl) | 1 | Rahmen rechtes Panel |
+| [`panels/right/frame_corner_bottom_b_x1`](STL/panels/right/frame_corner_bottom_b_x1.stl) | 1 | Rahmen rechtes Panel |
+| [`panels/right/frame_corner_top_a_x1`](STL/panels/right/frame_corner_top_a_x1.stl) | 1 | Rahmen rechtes Panel |
+| [`panels/right/frame_corner_top_b_x1`](STL/panels/right/frame_corner_top_b_x1.stl) | 1 | Rahmen rechtes Panel |
+| [`panels/right/frame_side_a_x1`](STL/panels/right/frame_side_a_x1.stl) | 1 | Rahmen rechtes Panel |
+| [`panels/right/frame_side_b_x1`](STL/panels/right/frame_side_b_x1.stl) | 1 | Rahmen rechtes Panel |
+| [`panels/right/frame_top_middle_x1`](STL/panels/right/frame_top_middle_x1.stl) | 1 | Rahmen rechtes Panel |
+
+## Druckteile nur als STEP
+
+| Teil | Anzahl | Datei |
+|---|---|---|
+| DIN-Halter Schiene 3, links / rechts | 1 / 1 | [`din_hangers.step`](CAD/din_hangers.step) |
+| Tophat-Magnetstopfen / Verbinder | 4 / 8 | [`tophat.step`](CAD/tophat.step) |
+| Skirt: 4 Seiten, 4 Ecken | 1 Satz | [`skirt.zip`](CAD/skirt.zip) |
+
+## Druckteile aus dem originalen YAMMU
+
+Diese Teile aus [Zergie/YAMMU/STLs](https://github.com/Zergie/YAMMU/tree/main/STLs) drucken. Die Stückzahlen dort gelten für acht Spulen, für vier brauchst du:
+
+| Ordner | Teile |
+|---|---|
+| `SpoolCarrier/Rewinder` | `[a]_nut` 4, `clutch` 4, `dial` 4, `bearing_holder` 4, `c-clip` 8 |
+| `SpoolCarrier` | `middle_support_front_a/b`, `middle_support_back_a/b` je 1, `drawer_front_support` 2 |
+| `SpoolCarrier/SlideExtension` | `lower_a/b` je 1, `ball_bearing_holder`, `ball_bearing_spacer`, `[a]_ball_bearing_sleeve` je 2 |
+| `SpoolCarrier/Ptfe_Splitter` | `ptfe_splitter`, `_arm`, `_spacer`, `_endcap` je 1, `ptfe_sleeve` 4 |
+| `Feeder` | Latch-Teile für 4 Plätze, `latch_lock` 2, `end_cap` 2, `feeder_gear_housing` 2, `motor_housing_c` 1 |
+| `ElectronicsBay` | `psu_din_rail_mount_a/b` je 1, `cable_frame_anchor` 4 |
+| `Heater_200` | `heater_case_lower/upper` je 1 |
+
+Diese Dateien wurden nicht einzeln mit dem hier verwendeten CAD-Modell verglichen. Vor dem Druck eines ganzen Satzes die Passung prüfen.

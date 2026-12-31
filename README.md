@@ -1,0 +1,113 @@
+# YAMMU NextGen
+
+**English** · [Deutsch](README.de.md)
+
+A four-spool, heated filament feeder and dry box for multi-material 3D printing. It is a modified version of [YAMMU](https://github.com/Zergie/YAMMU) by Zergie, with a stepper drive, an insulated enclosure and an off-the-shelf controller board.
+
+> **Status: design only.** Everything here was designed and checked for collisions in CAD. Nothing has been built or tested yet. Speeds, forces and temperatures are calculated.
+
+| Front | Rear |
+|---|---|
+| ![Front view](images/front.png) | ![Rear view](images/rear.png) |
+
+The right side panel and the outer tophat pane are hidden in the pictures.
+
+## What is different from YAMMU
+
+- **Four spools** instead of eight. Frame: 280 × 500 mm.
+- **Drive:** NEMA11 stepper with 24T/32T pulleys and a 108 mm GT2 belt instead of the brushless motor. Calculated loading speed is about 220 mm/s.
+- **Rewinder:** two springs per spool.
+- **Enclosure:** double panes, double-pane tophat, multiwall polycarbonate floor, TPU door seal and magnetic door catches.
+- **Climate:** circulation fan, intake and exhaust sliders, desiccant box, humidity sensor and an aluminium heat shield behind the heater.
+- **PTFE exit:** ball joint in a fixed rear panel. The tube slides when the drawer opens.
+- **Electronics:** BTT SKR Pico V1.0 on a DIN rail.
+
+## Contents
+
+| Folder | Content |
+|---|---|
+| [STL](STL) | New and modified printed parts |
+| [CAD](CAD) | STEP files of the new and modified assemblies |
+| [DXF](DXF) | Heat shield, 1:1 |
+| [BOM.md](BOM.md) | Profiles, panes, screws, purchased and printed parts |
+
+Unmodified parts come from the original YAMMU repository, and a few parts are available as STEP only. The [BOM](BOM.md) lists where each part comes from.
+
+## Before you print or buy
+
+1. Print `door_seal_test_30mm_tpu` and `ball_joint_oring_x1` first. Both depend on your printer's tolerances.
+2. Measure the centre bore of your 4040 profiles (at least 8.2 mm), the thickness of the drawer slides (12.7 mm) and the hole spacing of the magnet catches (39 mm, strike plate 34 mm).
+3. Measure the heater core before you print the heater case.
+4. Build and test one spool position before you print all four. The rewinder spring limits the unloading speed.
+
+Use ABS or ASA for parts inside the heated chamber. The expected chamber temperature is 55–60 °C.
+
+## Assembly notes
+
+- Push the intake and exhaust sliders into their slots **before** you mount the rear panel and join the tophat parts.
+- The inner tophat pane lies loose on a ledge. Six TPU clamps hold it once the outer pane is screwed down. No glue is needed.
+- Drill the shaft bore in the `middle_support` parts to 8.2 mm.
+- Countersink the holes of the door strike plates to Ø6 × 90°.
+- Tie up the PTFE tubes by at least 6 mm, otherwise they touch the front frame profile when the drawer opens.
+- Leave about 380 mm of spare PTFE tube outside the box.
+
+## Heater safety
+
+- The fins of the PTC core are **live at 24 V** and can reach 260 °C. The board switches only the minus side, so they are live even when the heater is off.
+- Insulate the core with mica or ceramic paper. The temperature sensor, thermal switch and heat shield must not touch the fins electrically.
+- Put a 10 A fuse in the plus line. Wire the thermal switch and the thermal fuse in series with the heater.
+- The circulation fan must always run together with the heater.
+- Do not leave the heater unattended until you have measured the temperatures at the inner rear pane and the inner tophat pane.
+
+## Wiring (SKR Pico V1.0)
+
+| Function | Connector | GPIO |
+|---|---|---|
+| NEMA11 | E | step 14, dir 13, enable 15, UART 9/8, address 3 |
+| Heater | HE | 23 |
+| Heater blower / circulation fan / electronics fan | FAN1 / FAN2 / FAN3 | 17 / 18 / 20 |
+| Heater sensor / chamber sensor | TH0 / THB | 27 / 26 |
+| Latch servo 1 / 2 | SERVOS / RGB | 29 / 24 |
+| Filament sensors | X-, Y-, Z-, E0-STOP | 4 / 3 / 25 / 16 |
+| Humidity sensor (I²C) | IO0 / IO1, 3.3 V from the SWD header | 0 SDA, 1 SCL (`i2c0a`) |
+
+Supply the humidity sensor with 3.3 V, not 5 V.
+
+## Firmware starting values
+
+For Klipper with [Happy Hare](https://github.com/moggieuk/Happy-Hare). These values are calculated and untested.
+
+```ini
+# stepper
+rotation_distance: 22.62
+gear_ratio: 32:24
+run_current: 0.6
+
+# mmu_parameters.cfg
+gear_max_velocity: 300
+gear_max_accel: 400
+gear_from_spool_speed: 150
+gear_from_spool_accel: 200
+gear_from_buffer_speed: 220
+gear_from_buffer_accel: 300
+gear_unload_speed: 220
+gear_unload_accel: 100   # raise in steps of 25 up to about 200 while the rewinder keeps up
+gear_homing_speed: 80
+```
+
+## Credits and licenses
+
+This project is released under the [GNU GPL v3](LICENSE), except for the parts listed with another license.
+
+> **Tophat: non-commercial use only.** The files in `STL/tophat` and `CAD/tophat.step` are not under the GPL. They go back to a design by Annex Engineering and are shared under the [Annex license](LICENSES/ANNEX-EULA.md). You may not sell these parts without permission from Annex Engineering.
+
+| Source | Used for | License |
+|---|---|---|
+| [YAMMU](https://github.com/Zergie/YAMMU) by Zergie | Base design | GPL v3 |
+| [Stronger Compact Spool Auto-Rewinder](https://www.printables.com/model/784434-stronger-compact-spool-auto-rewinder) by rans_1668459 | `STL/rewinder`, `CAD/rewinder_*` (modified) | [GPL v2](LICENSES/GPL-2.0.txt), as stated by YAMMU |
+| [Gasherbrum K3](https://github.com/Annex-Engineering/Gasherbrum-K3) by [Annex Engineering](https://github.com/Annex-Engineering), via [Pandora's Summit](https://github.com/ruiqimao/VoronStuff/tree/main/Pandoras_Summit) by ruiqimao | `STL/tophat`, `CAD/tophat.step` (modified) | [Annex license](LICENSES/ANNEX-EULA.md), non-commercial |
+| [DoomCube 2](https://github.com/FrankenVoron/DoomCube-2) by FrankenVoron | Skirt (modified), door handle | GPL v3 |
+| [Tip-In Magnetic Panels](https://github.com/FrankenVoron/DoomCube-2/tree/main/Mods/KayosMaker/Tip_In_Magnetic_Panels) by KayosMaker, in the [thinner version](https://github.com/jmeier5261/Voron_Mods/tree/main/Thinner%20Tip%20In%20Doom%20Panels) by jmeier5261 | Side and rear panel frames (modified) | GPL v3 |
+| [Bowden Guide with 360° Print-in-Place Joint](https://www.printables.com/model/301503) by Dennis Bauer | PTFE exit (modified) | GPL v3 |
+
+All parts were modified between October 2026 and January 2027. YAMMU builds on Voron Trident, ERCF v2 and other community designs; see its [credits](https://github.com/Zergie/YAMMU#credits-and-related-projects).

@@ -1,0 +1,113 @@
+# YAMMU NextGen
+
+[English](README.md) · **Deutsch**
+
+Ein beheizter Filament-Feeder mit Trockenbox für vier Spulen, gedacht für den Mehrmaterialdruck. Es ist eine geänderte Version von [YAMMU](https://github.com/Zergie/YAMMU) von Zergie, mit Schrittmotorantrieb, isoliertem Gehäuse und einem Controllerboard von der Stange.
+
+> **Stand: nur Konstruktion.** Alles hier wurde im CAD konstruiert und auf Kollisionen geprüft. Gebaut oder getestet ist noch nichts. Geschwindigkeiten, Kräfte und Temperaturen sind gerechnet.
+
+| Vorn | Hinten |
+|---|---|
+| ![Ansicht von vorn](images/front.png) | ![Ansicht von hinten](images/rear.png) |
+
+Das rechte Seitenpanel und die äußere Tophat-Scheibe sind in den Bildern ausgeblendet.
+
+## Unterschiede zu YAMMU
+
+- **Vier Spulen** statt acht. Rahmen: 280 × 500 mm.
+- **Antrieb:** NEMA11-Schrittmotor mit 24T/32T-Pulleys und 108-mm-GT2-Riemen statt des bürstenlosen Motors. Die gerechnete Ladegeschwindigkeit liegt bei etwa 220 mm/s.
+- **Rewinder:** zwei Federn pro Spule.
+- **Gehäuse:** Doppelscheiben, Tophat mit Doppelscheibe, Boden aus Polycarbonat-Stegplatte, Türdichtung aus TPU und Magnetschnapper an der Tür.
+- **Klima:** Umluftlüfter, Schieber für Zu- und Abluft, Trockenmittelfach, Feuchtesensor und ein Hitzeschild aus Aluminium hinter der Heizung.
+- **PTFE-Ausgang:** Kugelgelenk in einer festen Blende hinten. Der Schlauch gleitet beim Öffnen der Schublade mit.
+- **Elektronik:** BTT SKR Pico V1.0 auf einer DIN-Schiene.
+
+## Inhalt
+
+| Ordner | Inhalt |
+|---|---|
+| [STL](STL) | Neue und geänderte Druckteile |
+| [CAD](CAD) | STEP-Dateien der neuen und geänderten Baugruppen |
+| [DXF](DXF) | Hitzeschild, 1:1 |
+| [BOM.de.md](BOM.de.md) | Profile, Scheiben, Schrauben, Kauf- und Druckteile |
+
+Unveränderte Teile kommen aus dem originalen YAMMU-Repository, einige wenige gibt es nur als STEP. In der [Stückliste](BOM.de.md) steht, woher jedes Teil kommt.
+
+## Vor dem Drucken und Kaufen
+
+1. Drucke zuerst `door_seal_test_30mm_tpu` und `ball_joint_oring_x1`. Bei beiden hängt die Passung von deinem Drucker ab.
+2. Miss die Mittelbohrung deiner 4040-Profile (mindestens 8,2 mm), die Dicke der Schubladenschienen (12,7 mm) und die Lochabstände der Magnetschnapper (39 mm, Schließblech 34 mm).
+3. Miss den Heizkern, bevor du das Heizungsgehäuse druckst.
+4. Baue und teste zuerst einen Spulenplatz, bevor du alles viermal druckst. Die Rewinder-Feder begrenzt das Entladetempo.
+
+Nimm für Teile im beheizten Innenraum ABS oder ASA. Erwartet werden dort 55–60 °C.
+
+## Hinweise zum Zusammenbau
+
+- Schiebe die Schieber für Zu- und Abluft in ihre Nuten, **bevor** du die Blende montierst und die Tophat-Teile fügst.
+- Die innere Tophat-Scheibe liegt lose auf einer Kante. Sechs TPU-Niederhalter klemmen sie, sobald die äußere Scheibe verschraubt ist. Geklebt wird nichts.
+- Bohre die Wellenbohrung in den `middle_support`-Teilen auf 8,2 mm auf.
+- Senke die Löcher der Tür-Schließbleche auf Ø6 × 90° an.
+- Binde die PTFE-Schläuche mindestens 6 mm höher, sonst streifen sie beim Öffnen der Schublade am vorderen Rahmenprofil.
+- Lass außen etwa 380 mm Schlauchreserve.
+
+## Sicherheit der Heizung
+
+- Die Lamellen des PTC-Kerns stehen unter **24 V Spannung** und können 260 °C erreichen. Das Board schaltet nur die Minusseite, die Lamellen führen also auch bei ausgeschalteter Heizung Spannung.
+- Isoliere den Kern mit Glimmer oder Keramikpapier. Temperaturfühler, Thermoschalter und Hitzeschild dürfen die Lamellen nicht elektrisch berühren.
+- Setze eine 10-A-Sicherung in die Plusleitung. Thermoschalter und Thermosicherung liegen in Reihe mit der Heizung.
+- Der Umluftlüfter muss immer zusammen mit der Heizung laufen.
+- Lass die Heizung nicht unbeaufsichtigt, bis du die Temperaturen an der inneren Rückscheibe und der inneren Tophat-Scheibe gemessen hast.
+
+## Anschlüsse (SKR Pico V1.0)
+
+| Funktion | Anschluss | GPIO |
+|---|---|---|
+| NEMA11 | E | step 14, dir 13, enable 15, UART 9/8, Adresse 3 |
+| Heizung | HE | 23 |
+| Heizungslüfter / Umluftlüfter / Elektroniklüfter | FAN1 / FAN2 / FAN3 | 17 / 18 / 20 |
+| Fühler Heizung / Innenraum | TH0 / THB | 27 / 26 |
+| Latch-Servo 1 / 2 | SERVOS / RGB | 29 / 24 |
+| Filamentsensoren | X-, Y-, Z-, E0-STOP | 4 / 3 / 25 / 16 |
+| Feuchtesensor (I²C) | IO0 / IO1, 3,3 V vom SWD-Stecker | 0 SDA, 1 SCL (`i2c0a`) |
+
+Versorge den Feuchtesensor mit 3,3 V, nicht mit 5 V.
+
+## Startwerte für die Firmware
+
+Für Klipper mit [Happy Hare](https://github.com/moggieuk/Happy-Hare). Die Werte sind gerechnet und nicht getestet.
+
+```ini
+# Stepper
+rotation_distance: 22.62
+gear_ratio: 32:24
+run_current: 0.6
+
+# mmu_parameters.cfg
+gear_max_velocity: 300
+gear_max_accel: 400
+gear_from_spool_speed: 150
+gear_from_spool_accel: 200
+gear_from_buffer_speed: 220
+gear_from_buffer_accel: 300
+gear_unload_speed: 220
+gear_unload_accel: 100   # in 25er-Schritten bis etwa 200 erhöhen, solange der Rewinder mitkommt
+gear_homing_speed: 80
+```
+
+## Quellen und Lizenzen
+
+Das Projekt steht unter der [GNU GPL v3](LICENSE), ausgenommen Teile, für die unten eine andere Lizenz genannt ist.
+
+> **Tophat: nur nicht-kommerzielle Nutzung.** Die Dateien in `STL/tophat` und `CAD/tophat.step` stehen nicht unter der GPL. Sie gehen auf eine Konstruktion von Annex Engineering zurück und werden unter der [Annex-Lizenz](LICENSES/ANNEX-EULA.md) weitergegeben. Ohne Erlaubnis von Annex Engineering dürfen diese Teile nicht verkauft werden.
+
+| Quelle | Verwendet für | Lizenz |
+|---|---|---|
+| [YAMMU](https://github.com/Zergie/YAMMU) von Zergie | Grundkonstruktion | GPL v3 |
+| [Stronger Compact Spool Auto-Rewinder](https://www.printables.com/model/784434-stronger-compact-spool-auto-rewinder) von rans_1668459 | `STL/rewinder`, `CAD/rewinder_*` (geändert) | [GPL v2](LICENSES/GPL-2.0.txt), laut Angabe bei YAMMU |
+| [Gasherbrum K3](https://github.com/Annex-Engineering/Gasherbrum-K3) von [Annex Engineering](https://github.com/Annex-Engineering), über [Pandora's Summit](https://github.com/ruiqimao/VoronStuff/tree/main/Pandoras_Summit) von ruiqimao | `STL/tophat`, `CAD/tophat.step` (geändert) | [Annex-Lizenz](LICENSES/ANNEX-EULA.md), nicht-kommerziell |
+| [DoomCube 2](https://github.com/FrankenVoron/DoomCube-2) von FrankenVoron | Skirt (geändert), Türgriff | GPL v3 |
+| [Tip-In Magnetic Panels](https://github.com/FrankenVoron/DoomCube-2/tree/main/Mods/KayosMaker/Tip_In_Magnetic_Panels) von KayosMaker, in der [schmaleren Version](https://github.com/jmeier5261/Voron_Mods/tree/main/Thinner%20Tip%20In%20Doom%20Panels) von jmeier5261 | Rahmen der Seiten- und Rückpanels (geändert) | GPL v3 |
+| [Bowden Guide with 360° Print-in-Place Joint](https://www.printables.com/model/301503) von Dennis Bauer | PTFE-Ausgang (geändert) | GPL v3 |
+
+Alle Teile wurden zwischen Oktober 2026 und Januar 2027 geändert. YAMMU baut auf Voron Trident, ERCF v2 und weiteren Community-Projekten auf, siehe die [Quellenangaben dort](https://github.com/Zergie/YAMMU#credits-and-related-projects).

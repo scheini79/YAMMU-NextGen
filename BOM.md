@@ -1,0 +1,199 @@
+# Bill of materials
+
+[Deutsch](BOM.de.md) · [Back to README](README.md)
+
+Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check lengths on the real part before you buy. Left/right as seen from the front.
+
+## Aluminium profiles
+
+| Part | Qty | Length |
+|---|---|---|
+| 4040, vertical | 4 | 327 mm |
+| 4020 | 4 | 420 mm |
+| 4020 | 4 | 200 mm |
+| 2020 (door) | 2 / 2 | 285 / 157 mm |
+
+## Panes and sheets
+
+| Part | Qty | Size (mm) | Material |
+|---|---|---|---|
+| Sides, inner + outer | 4 | 408.5 × 275.5 × 3 | Acrylic |
+| Rear, outer | 1 | 213.5 × 188.5 × 3 | Acrylic |
+| Rear, inner | 1 | 213.5 × 188.5 × 3 | **Polycarbonate** (next to the heater) |
+| Door, inner + outer | 2 | 235 × 147 × 2 | Acrylic |
+| Tophat, outer | 1 | 462 × 242 × 3, 10 countersunk M3 holes | Acrylic |
+| Tophat, inner | 1 | 436 × 216 × 3, cut-out in the front edge 41 wide × 28.4 deep, 54 from the left edge | **Polycarbonate** (in the hot air stream) |
+| Floor | 1 | 416 × 196 × 16, cut-out in the rear edge 34.4 wide × 30.8 deep, 12.3 from the right edge | Multiwall polycarbonate |
+| Heat shield | 1 | 172 × 84 × 1 ([DXF](DXF/heat_shield_alu_1mm.dxf)) | Aluminium |
+
+## Screws, nuts and inserts
+
+| Part | Qty | Used for |
+|---|---|---|
+| M5×30 button head + nut | 4 | Skirt corners |
+| M5×16 button head | 16 | Frame (blind joints) |
+| M5×10 button head | 29 | Drawer 4, heater 2, door catches 4, fan 2, desiccant box 2, sensor 1, rear panel 2, panel catches 12 (+) |
+| M5×8 low head + M5 T-nut | 8 | Door hinges |
+| M5 T-nut | 27 | Door catches 4, fan 2, desiccant box 2, sensor 1; (+) drawer 4, heater 2, rear panel 2, panel catches 10 |
+| M5 heat-set insert | 2 | Rear panel, lower rear catch |
+| M5 threaded rod 185 mm / nut | 4 / 8 | Drawer |
+| M4×35 + nut | 4 | Circulation fan |
+| M4×16 button head | 2 | Drawer |
+| M4×8 + nut (+) | 8 | Slides to supports |
+| M4×6 socket head | 4 | Power supply |
+| M4 heat-set insert | 2 | Drawer |
+| M3×20 countersunk | 3 | Heater, two of them hold the heat shield |
+| M3×20 / ×16 / ×6 button head | 3 / 2 / 1 | Drive |
+| M3×16 button head + M3 T-nut (+) | 16 | Skirt |
+| M3×12 socket head | 8 | Drive/drawer 6, ball joint 2 |
+| M3×10 button head | 4 | SKR Pico |
+| M3×8 socket head | 4 | Middle supports |
+| M3×8 button head | 2 | Cable passage |
+| M3×8 countersunk | 4 | Door strike plates |
+| M3×6 countersunk | 19 | Tophat pane 10, tophat magnets 8, drive 1 |
+| M3×8 self-tapping (+) | 28 | Magnet catches 16, panel strike plates 12 (check length) |
+| M3 T-nut | 6 | Drawer 2, door strike plates 4 (+) |
+| M3 heat-set insert | 26 | Tophat 18, middle supports 4, ball joint 2, cable passage 2 |
+| M2.5×6 | 4 | Motor |
+| M2×20 / M2×8 | 1 / 3 | Splitter, latch |
+| M2×8 self-tapping | 4 | Servos |
+| Washer 3.2 / 2.2 | 1 / 1 | Drive |
+
+## Purchased parts
+
+| Part | Qty |
+|---|---|
+| NEMA11 stepper 11HS18-0674S | 1 |
+| GT2 pulley 24T and 32T, 5 mm bore, for 6 mm belt | 1 each |
+| GT2 belt, closed loop, 108 mm, 6 mm wide | 1 + spare |
+| Drawer slide 35 × 400 mm, 12.7 mm thick | 1 pair |
+| Bearing 608-2RS | 18 (16 rewinder, 2 drawer) |
+| Bearing 623-2RS / MR85ZZ / 5×8×2 | 2 / 2 / 5 |
+| Drive gear with idler gear | 4 sets |
+| Latch servo | 2 |
+| Rewinder spring 0.1 × 4.5 × ~1170 mm / separator disc 0.3 mm | 8 / 4 |
+| Magnet 6×2 / magnet 8×3 with countersunk hole | 8 / 8 |
+| Magnet catch 46×16×12 with strike plate | 8 |
+| ECAS04 | 5 (4 drive, 1 splitter) |
+| O-ring 4×1.5 (NBR or silicone) | 1 + spare |
+| PTFE tube 4×2 | as needed |
+| Door hinges (Misumi HHPSN5-SET) | 2 |
+| Fan 60×60×25, 24 V, rated for at least 70 °C | 1 |
+| BTT SKR Pico V1.0 | 1 |
+| PTC heater core 24 V 100 W, 72 × 21 × 15 mm (type DQ-54B1, **fins are live**) | 1 |
+| Blower 5015, 24 V | 1 |
+| Thermal switch KSD9700 160 °C, normally closed, at least 10 A | 1 |
+| Thermal fuse G4A00, at least 10 A, must trip above 160 °C | 1 |
+| Fuse 10 A with holder for 24 V DC, in the heater's plus line (+) | 1 + spare |
+| Temperature sensors (heater, chamber) | 2 |
+| Mica / ceramic paper (heater insulation) | 1 set |
+| Humidity sensor (board up to 22 × 16 mm) | 1 |
+| Silica gel in bags, ~70 g in total | 1 |
+| Power supply LRS-600-24 / DIN rail 200 mm / Wago 221-415 | 1 / 3 / 2 |
+| Feet Misumi C-30-RK-3215 | 4 |
+| Foam tape 3 mm (floor) / 1 mm (tophat) | ~1.3 m / ~1.6 m |
+
+## Printed parts in this repository
+
+The quantity is also in the file name.
+
+| File | Qty | Part |
+|---|---|---|
+| [`rewinder/cover_x4`](STL/rewinder/cover_x4.stl) | 4 | Rewinder cover, double spring |
+| [`rewinder/interface_x4`](STL/rewinder/interface_x4.stl) | 4 | Spool interface, double spring |
+| [`rewinder/shaft_x4`](STL/rewinder/shaft_x4.stl) | 4 | Shaft with extra circlip groove |
+| [`rewinder/slipping_disc_x4`](STL/rewinder/slipping_disc_x4.stl) | 4 | Slipping disc, double spring |
+| [`drive/motor_housing_a_x1`](STL/drive/motor_housing_a_x1.stl) | 1 | Motor housing for NEMA11 |
+| [`drive/motor_housing_b_x1`](STL/drive/motor_housing_b_x1.stl) | 1 | Motor housing for NEMA11 |
+| [`drawer/support_a_x1`](STL/drawer/support_a_x1.stl) | 1 | Drawer support, 0.4 mm narrower |
+| [`drawer/support_b_x1`](STL/drawer/support_b_x1.stl) | 1 | Drawer support, 0.4 mm narrower |
+| [`drawer/support_c_x1`](STL/drawer/support_c_x1.stl) | 1 | Drawer support, 0.4 mm narrower |
+| [`drawer/support_d_x1`](STL/drawer/support_d_x1.stl) | 1 | Drawer support, 0.4 mm narrower |
+| [`door/door_catch_shim_x2`](STL/door/door_catch_shim_x2.stl) | 2 | Door magnet catch holder |
+| [`door/door_seal_left_tpu_x1`](STL/door/door_seal_left_tpu_x1.stl) | 1 | Door seal, 287 mm, TPU 95A |
+| [`door/door_seal_right_tpu_x1`](STL/door/door_seal_right_tpu_x1.stl) | 1 | Door seal, 287 mm, TPU 95A |
+| [`door/door_seal_top_bottom_tpu_x2`](STL/door/door_seal_top_bottom_tpu_x2.stl) | 2 | Door seal, 200 mm, TPU 95A |
+| [`door/door_slot_plug_tpu_x4`](STL/door/door_slot_plug_tpu_x4.stl) | 4 | Slot plug for the door profiles, TPU 95A |
+| [`door/door_seal_test_30mm_tpu`](STL/door/door_seal_test_30mm_tpu.stl) | test | Fit test, print this first |
+| [`panels/catch_holder_top_x3`](STL/panels/catch_holder_top_x3.stl) | 3 | Panel catch holder, top |
+| [`panels/catch_holder_bottom_x3`](STL/panels/catch_holder_bottom_x3.stl) | 3 | Panel catch holder, bottom |
+| [`tophat/corner_front_left_x1`](STL/tophat/corner_front_left_x1.stl) | 1 | Tophat corner |
+| [`tophat/corner_front_right_x1`](STL/tophat/corner_front_right_x1.stl) | 1 | Tophat corner |
+| [`tophat/corner_rear_left_x1`](STL/tophat/corner_rear_left_x1.stl) | 1 | Tophat corner |
+| [`tophat/corner_rear_right_x1`](STL/tophat/corner_rear_right_x1.stl) | 1 | Tophat corner |
+| [`tophat/center_front_x1`](STL/tophat/center_front_x1.stl) | 1 | Front centre with exhaust |
+| [`tophat/center_rear_x1`](STL/tophat/center_rear_x1.stl) | 1 | Rear centre |
+| [`tophat/side_left_front_x1`](STL/tophat/side_left_front_x1.stl) | 1 | Long side |
+| [`tophat/side_left_rear_x1`](STL/tophat/side_left_rear_x1.stl) | 1 | Long side |
+| [`tophat/side_right_front_x1`](STL/tophat/side_right_front_x1.stl) | 1 | Long side |
+| [`tophat/side_right_rear_x1`](STL/tophat/side_right_rear_x1.stl) | 1 | Long side |
+| [`tophat/pane_clamp_tpu_x6`](STL/tophat/pane_clamp_tpu_x6.stl) | 6 | Clamp for the inner pane, TPU |
+| [`tophat/exhaust_slider_x1`](STL/tophat/exhaust_slider_x1.stl) | 1 | Exhaust slider |
+| [`rear/connection_panel_x1`](STL/rear/connection_panel_x1.stl) | 1 | Rear connection panel, 199.3 mm long |
+| [`rear/intake_slider_x1`](STL/rear/intake_slider_x1.stl) | 1 | Intake slider |
+| [`rear/ball_joint_oring_x1`](STL/rear/ball_joint_oring_x1.stl) | 1 | PTFE exit, tube slides (default) |
+| [`rear/ball_joint_ecas_x1`](STL/rear/ball_joint_ecas_x1.stl) | optional | Alternative PTFE exit, tube fixed by an ECAS04 |
+| [`base/cable_passage_frame_x1`](STL/base/cable_passage_frame_x1.stl) | 1 | Cable passage in the floor |
+| [`base/cable_passage_wedge_x1`](STL/base/cable_passage_wedge_x1.stl) | 1 | Cable passage, wedge |
+| [`base/din_hanger_rail_1_left_x1`](STL/base/din_hanger_rail_1_left_x1.stl) | 1 | DIN rail hanger |
+| [`base/din_hanger_rail_1_right_x1`](STL/base/din_hanger_rail_1_right_x1.stl) | 1 | DIN rail hanger |
+| [`base/din_hanger_rail_2_left_x1`](STL/base/din_hanger_rail_2_left_x1.stl) | 1 | DIN rail hanger |
+| [`base/din_hanger_rail_2_right_x1`](STL/base/din_hanger_rail_2_right_x1.stl) | 1 | DIN rail hanger |
+| [`skirt/spacer_side_a_x2`](STL/skirt/spacer_side_a_x2.stl) | 2 | Skirt spacer, 207.8 mm (front left, rear right) |
+| [`skirt/spacer_side_b_x2`](STL/skirt/spacer_side_b_x2.stl) | 2 | Skirt spacer, 207.8 mm (rear left, front right) |
+| [`skirt/spacer_front_rear_x2`](STL/skirt/spacer_front_rear_x2.stl) | 2 | Skirt spacer |
+| [`climate/fan_mount_60mm_x1`](STL/climate/fan_mount_60mm_x1.stl) | 1 | Circulation fan mount |
+| [`climate/desiccant_box_x1`](STL/climate/desiccant_box_x1.stl) | 1 | Desiccant box, ~100 ml |
+| [`climate/humidity_sensor_mount_x1`](STL/climate/humidity_sensor_mount_x1.stl) | 1 | Humidity sensor mount |
+| [`electronics/skr_pico_mount_x1`](STL/electronics/skr_pico_mount_x1.stl) | 1 | SKR Pico mount for the DIN rail |
+| [`electronics/skr_pico_spacer_4mm_x4`](STL/electronics/skr_pico_spacer_4mm_x4.stl) | 4 | Spacer, 4 mm |
+| [`door/door_frame_x1`](STL/door/door_frame_x1.stl) | 1 | Door frame, 157 × 245 mm |
+| [`door/door_handle_x1`](STL/door/door_handle_x1.stl) | 1 | Door handle |
+| [`panels/left/frame_bottom_middle_x1`](STL/panels/left/frame_bottom_middle_x1.stl) | 1 | Left panel frame |
+| [`panels/left/frame_corner_bottom_a_x1`](STL/panels/left/frame_corner_bottom_a_x1.stl) | 1 | Left panel frame |
+| [`panels/left/frame_corner_bottom_b_x1`](STL/panels/left/frame_corner_bottom_b_x1.stl) | 1 | Left panel frame |
+| [`panels/left/frame_corner_top_a_x1`](STL/panels/left/frame_corner_top_a_x1.stl) | 1 | Left panel frame |
+| [`panels/left/frame_corner_top_b_x1`](STL/panels/left/frame_corner_top_b_x1.stl) | 1 | Left panel frame |
+| [`panels/left/frame_side_a_x1`](STL/panels/left/frame_side_a_x1.stl) | 1 | Left panel frame |
+| [`panels/left/frame_side_b_x1`](STL/panels/left/frame_side_b_x1.stl) | 1 | Left panel frame |
+| [`panels/left/frame_top_middle_x1`](STL/panels/left/frame_top_middle_x1.stl) | 1 | Left panel frame |
+| [`panels/rear/frame_bottom_middle_x1`](STL/panels/rear/frame_bottom_middle_x1.stl) | 1 | Rear panel frame |
+| [`panels/rear/frame_corner_bottom_a_x1`](STL/panels/rear/frame_corner_bottom_a_x1.stl) | 1 | Rear panel frame |
+| [`panels/rear/frame_corner_bottom_b_x1`](STL/panels/rear/frame_corner_bottom_b_x1.stl) | 1 | Rear panel frame |
+| [`panels/rear/frame_corner_top_a_x1`](STL/panels/rear/frame_corner_top_a_x1.stl) | 1 | Rear panel frame |
+| [`panels/rear/frame_corner_top_b_x1`](STL/panels/rear/frame_corner_top_b_x1.stl) | 1 | Rear panel frame |
+| [`panels/rear/frame_side_a_x1`](STL/panels/rear/frame_side_a_x1.stl) | 1 | Rear panel frame |
+| [`panels/rear/frame_side_b_x1`](STL/panels/rear/frame_side_b_x1.stl) | 1 | Rear panel frame |
+| [`panels/rear/frame_top_middle_x1`](STL/panels/rear/frame_top_middle_x1.stl) | 1 | Rear panel frame |
+| [`panels/right/frame_bottom_middle_x1`](STL/panels/right/frame_bottom_middle_x1.stl) | 1 | Right panel frame |
+| [`panels/right/frame_corner_bottom_a_x1`](STL/panels/right/frame_corner_bottom_a_x1.stl) | 1 | Right panel frame |
+| [`panels/right/frame_corner_bottom_b_x1`](STL/panels/right/frame_corner_bottom_b_x1.stl) | 1 | Right panel frame |
+| [`panels/right/frame_corner_top_a_x1`](STL/panels/right/frame_corner_top_a_x1.stl) | 1 | Right panel frame |
+| [`panels/right/frame_corner_top_b_x1`](STL/panels/right/frame_corner_top_b_x1.stl) | 1 | Right panel frame |
+| [`panels/right/frame_side_a_x1`](STL/panels/right/frame_side_a_x1.stl) | 1 | Right panel frame |
+| [`panels/right/frame_side_b_x1`](STL/panels/right/frame_side_b_x1.stl) | 1 | Right panel frame |
+| [`panels/right/frame_top_middle_x1`](STL/panels/right/frame_top_middle_x1.stl) | 1 | Right panel frame |
+
+## Printed parts available as STEP only
+
+| Part | Qty | File |
+|---|---|---|
+| DIN hanger rail 3, left / right | 1 / 1 | [`din_hangers.step`](CAD/din_hangers.step) |
+| Tophat magnet plugs / connectors | 4 / 8 | [`tophat.step`](CAD/tophat.step) |
+| Skirt: 4 sides, 4 corners | 1 set | [`skirt.zip`](CAD/skirt.zip) |
+
+## Printed parts from the original YAMMU
+
+Print these from [Zergie/YAMMU/STLs](https://github.com/Zergie/YAMMU/tree/main/STLs). The quantities there are for eight spools; use these for four:
+
+| Folder | Parts |
+|---|---|
+| `SpoolCarrier/Rewinder` | `[a]_nut` 4, `clutch` 4, `dial` 4, `bearing_holder` 4, `c-clip` 8 |
+| `SpoolCarrier` | `middle_support_front_a/b`, `middle_support_back_a/b` 1 each, `drawer_front_support` 2 |
+| `SpoolCarrier/SlideExtension` | `lower_a/b` 1 each, `ball_bearing_holder`, `ball_bearing_spacer`, `[a]_ball_bearing_sleeve` 2 each |
+| `SpoolCarrier/Ptfe_Splitter` | `ptfe_splitter`, `_arm`, `_spacer`, `_endcap` 1 each, `ptfe_sleeve` 4 |
+| `Feeder` | Latch parts for 4 lanes, `latch_lock` 2, `end_cap` 2, `feeder_gear_housing` 2, `motor_housing_c` 1 |
+| `ElectronicsBay` | `psu_din_rail_mount_a/b` 1 each, `cable_frame_anchor` 4 |
+| `Heater_200` | `heater_case_lower/upper` 1 each |
+
+These files have not been compared one by one with the CAD model used here. Check the fit before you print a full set.
