@@ -31,7 +31,7 @@ Das rechte Seitenpanel und die äußere Tophat-Scheibe sind in den Bildern ausge
 | [DXF](DXF) | Hitzeschild, 1:1 |
 | [BOM.de.md](BOM.de.md) | Profile, Scheiben, Schrauben, Kauf- und Druckteile |
 
-Unveränderte Teile kommen aus dem originalen YAMMU-Repository, einige wenige gibt es nur als STEP. In der [Stückliste](BOM.de.md) steht, woher jedes Teil kommt.
+Unveränderte Teile kommen aus dem originalen YAMMU-Repository. In der [Stückliste](BOM.de.md) steht, woher jedes Teil kommt.
 
 ## Vor dem Drucken und Kaufen
 

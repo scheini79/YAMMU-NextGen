@@ -31,7 +31,7 @@ The right side panel and the outer tophat pane are hidden in the pictures.
 | [DXF](DXF) | Heat shield, 1:1 |
 | [BOM.md](BOM.md) | Profiles, panes, screws, purchased and printed parts |
 
-Unmodified parts come from the original YAMMU repository, and a few parts are available as STEP only. The [BOM](BOM.md) lists where each part comes from.
+Unmodified parts come from the original YAMMU repository. The [BOM](BOM.md) lists where each part comes from.
 
 ## Before you print or buy
 

@@ -32,7 +32,8 @@ Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Lä
 |---|---|---|
 | M5×30 Linsenkopf + Mutter | 4 | Skirt-Ecken |
 | M5×16 Linsenkopf | 16 | Rahmen (Blindverbindungen) |
-| M5×10 Linsenkopf | 29 | Schublade 4, Heizung 2, Türschnapper 4, Lüfter 2, Trockenmittelfach 2, Sensor 1, Blende 2, Panel-Schnapper 12 (+) |
+| M5×12 Linsenkopf | 4 | Schubladenverlängerungen |
+| M5×10 Linsenkopf | 25 | Heizung 2, Türschnapper 4, Lüfter 2, Trockenmittelfach 2, Sensor 1, Blende 2, Panel-Schnapper 12 (+) |
 | M5×8 flach + M5-Nutenstein | 8 | Türscharniere |
 | M5-Nutenstein | 27 | Türschnapper 4, Lüfter 2, Trockenmittelfach 2, Sensor 1; (+) Schublade 4, Heizung 2, Blende 2, Panel-Schnapper 10 |
 | M5-Einsatz | 2 | Blende, Schnapper hinten unten |
@@ -95,7 +96,7 @@ Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Lä
 
 ## Druckteile in diesem Repository
 
-Die Stückzahl steht auch im Dateinamen.
+Die Stückzahl steht auch im Dateinamen. Ausrichtung und Stützen im Slicer prüfen.
 
 | Datei | Anzahl | Teil |
 |---|---|---|
@@ -173,14 +174,27 @@ Die Stückzahl steht auch im Dateinamen.
 | [`panels/right/frame_side_a_x1`](STL/panels/right/frame_side_a_x1.stl) | 1 | Rahmen rechtes Panel |
 | [`panels/right/frame_side_b_x1`](STL/panels/right/frame_side_b_x1.stl) | 1 | Rahmen rechtes Panel |
 | [`panels/right/frame_top_middle_x1`](STL/panels/right/frame_top_middle_x1.stl) | 1 | Rahmen rechtes Panel |
-
-## Druckteile nur als STEP
-
-| Teil | Anzahl | Datei |
-|---|---|---|
-| DIN-Halter Schiene 3, links / rechts | 1 / 1 | [`din_hangers.step`](CAD/din_hangers.step) |
-| Tophat-Magnetstopfen / Verbinder | 4 / 8 | [`tophat.step`](CAD/tophat.step) |
-| Skirt: 4 Seiten, 4 Ecken | 1 Satz | [`skirt.zip`](CAD/skirt.zip) |
+| [`drawer/lower_extension_a_x2`](STL/drawer/lower_extension_a_x2.stl) | 2 | Schubladenverlängerung, 2,5 mm höher als das Original |
+| [`drawer/lower_extension_b_x2`](STL/drawer/lower_extension_b_x2.stl) | 2 | Schubladenverlängerung, 2,5 mm höher als das Original |
+| [`base/din_hanger_rail_3_left_x1`](STL/base/din_hanger_rail_3_left_x1.stl) | 1 | Halter für DIN-Schiene |
+| [`base/din_hanger_rail_3_right_x1`](STL/base/din_hanger_rail_3_right_x1.stl) | 1 | Halter für DIN-Schiene |
+| [`tophat/magnet_plug_4040_x4`](STL/tophat/magnet_plug_4040_x4.stl) | 4 | Magnetstopfen für die 4040-Mittelbohrung |
+| [`tophat/connector_a_x4`](STL/tophat/connector_a_x4.stl) | 4 | Verbinder, 5,8 mm |
+| [`tophat/connector_b_x4`](STL/tophat/connector_b_x4.stl) | 4 | Verbinder, 6,0 mm |
+| [`skirt/corner_body_x4`](STL/skirt/corner_body_x4.stl) | 4 | Skirt-Ecke, Körper |
+| [`skirt/corner_bottom_x4`](STL/skirt/corner_bottom_x4.stl) | 4 | Skirt-Ecke, Unterteil |
+| [`skirt/corner_top_plate_x4`](STL/skirt/corner_top_plate_x4.stl) | 4 | Skirt-Ecke, Deckplatte |
+| [`skirt/front_rear_panel_x2`](STL/skirt/front_rear_panel_x2.stl) | 2 | Skirt vorn/hinten, Gitter, 203,2 mm lang |
+| [`skirt/front_rear_strip_x2`](STL/skirt/front_rear_strip_x2.stl) | 2 | Skirt vorn/hinten, obere Leiste, 202,7 mm lang |
+| [`skirt/front_rear_insert_x2`](STL/skirt/front_rear_insert_x2.stl) | 2 | Skirt vorn/hinten, Einleger |
+| [`skirt/side_panel_a_x2`](STL/skirt/side_panel_a_x2.stl) | 2 | Skirt Seite, Gitter außen A |
+| [`skirt/side_panel_b_x2`](STL/skirt/side_panel_b_x2.stl) | 2 | Skirt Seite, Gitter außen B |
+| [`skirt/side_panel_center_x2`](STL/skirt/side_panel_center_x2.stl) | 2 | Skirt Seite, Gitter Mitte |
+| [`skirt/side_strip_a_x2`](STL/skirt/side_strip_a_x2.stl) | 2 | Skirt Seite, Leiste außen A |
+| [`skirt/side_strip_b_x2`](STL/skirt/side_strip_b_x2.stl) | 2 | Skirt Seite, Leiste außen B |
+| [`skirt/side_strip_center_x2`](STL/skirt/side_strip_center_x2.stl) | 2 | Skirt Seite, Leiste Mitte |
+| [`skirt/side_insert_end_x4`](STL/skirt/side_insert_end_x4.stl) | 4 | Skirt Seite, Einleger außen |
+| [`skirt/side_insert_center_x2`](STL/skirt/side_insert_center_x2.stl) | 2 | Skirt Seite, Einleger Mitte |
 
 ## Druckteile aus dem originalen YAMMU
 
@@ -190,10 +204,13 @@ Diese Teile aus [Zergie/YAMMU/STLs](https://github.com/Zergie/YAMMU/tree/main/ST
 |---|---|
 | `SpoolCarrier/Rewinder` | `[a]_nut` 4, `clutch` 4, `dial` 4, `bearing_holder` 4, `c-clip` 8 |
 | `SpoolCarrier` | `middle_support_front_a/b`, `middle_support_back_a/b` je 1, `drawer_front_support` 2 |
-| `SpoolCarrier/SlideExtension` | `lower_a/b` je 1, `ball_bearing_holder`, `ball_bearing_spacer`, `[a]_ball_bearing_sleeve` je 2 |
+| `SpoolCarrier/SlideExtension` | `ball_bearing_holder`, `ball_bearing_spacer`, `[a]_ball_bearing_sleeve` je 2 |
 | `SpoolCarrier/Ptfe_Splitter` | `ptfe_splitter`, `_arm`, `_spacer`, `_endcap` je 1, `ptfe_sleeve` 4 |
-| `Feeder` | Latch-Teile für 4 Plätze, `latch_lock` 2, `end_cap` 2, `feeder_gear_housing` 2, `motor_housing_c` 1 |
-| `ElectronicsBay` | `psu_din_rail_mount_a/b` je 1, `cable_frame_anchor` 4 |
+| `Feeder` | `[a]_latch_a/b`, `[a]_latch_mirror_a/b` je 2, `latch_lock` 2, `end_cap` 2, `feeder_gear_housing` 2, `motor_housing_c` 1 |
+| `ElectronicsBay` | `psu_din_rail_mount_a/b` je 1; aus `Nut6`: `cable_frame_anchor` 4, `wago_mount` 1 |
+| `Frame/Nut6` | `blind_joint_plug` 13, `blind_joint_plug_I` 16 |
 | `Heater_200` | `heater_case_lower/upper` je 1 |
 
-Diese Dateien wurden nicht einzeln mit dem hier verwendeten CAD-Modell verglichen. Vor dem Druck eines ganzen Satzes die Passung prüfen.
+Volumen und Oberfläche dieser Dateien (YAMMU-Commit `bfe1ad6`) stimmen auf 0,3 % mit dem hier verwendeten CAD-Modell überein. `Nut6` ist die Version für Profile mit 6-mm-Nut.
+
+`lower_a/b` **nicht** aus dem Original drucken. Die Schublade sitzt hier 2,5 mm höher, deshalb `drawer/lower_extension_a/b` aus diesem Repository verwenden. Dasselbe gilt für alle anderen oben aufgeführten Teile.

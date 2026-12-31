@@ -32,7 +32,8 @@ Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check
 |---|---|---|
 | M5×30 button head + nut | 4 | Skirt corners |
 | M5×16 button head | 16 | Frame (blind joints) |
-| M5×10 button head | 29 | Drawer 4, heater 2, door catches 4, fan 2, desiccant box 2, sensor 1, rear panel 2, panel catches 12 (+) |
+| M5×12 button head | 4 | Drawer extensions |
+| M5×10 button head | 25 | Heater 2, door catches 4, fan 2, desiccant box 2, sensor 1, rear panel 2, panel catches 12 (+) |
 | M5×8 low head + M5 T-nut | 8 | Door hinges |
 | M5 T-nut | 27 | Door catches 4, fan 2, desiccant box 2, sensor 1; (+) drawer 4, heater 2, rear panel 2, panel catches 10 |
 | M5 heat-set insert | 2 | Rear panel, lower rear catch |
@@ -95,7 +96,7 @@ Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check
 
 ## Printed parts in this repository
 
-The quantity is also in the file name.
+The quantity is also in the file name. Check orientation and supports in your slicer.
 
 | File | Qty | Part |
 |---|---|---|
@@ -173,14 +174,27 @@ The quantity is also in the file name.
 | [`panels/right/frame_side_a_x1`](STL/panels/right/frame_side_a_x1.stl) | 1 | Right panel frame |
 | [`panels/right/frame_side_b_x1`](STL/panels/right/frame_side_b_x1.stl) | 1 | Right panel frame |
 | [`panels/right/frame_top_middle_x1`](STL/panels/right/frame_top_middle_x1.stl) | 1 | Right panel frame |
-
-## Printed parts available as STEP only
-
-| Part | Qty | File |
-|---|---|---|
-| DIN hanger rail 3, left / right | 1 / 1 | [`din_hangers.step`](CAD/din_hangers.step) |
-| Tophat magnet plugs / connectors | 4 / 8 | [`tophat.step`](CAD/tophat.step) |
-| Skirt: 4 sides, 4 corners | 1 set | [`skirt.zip`](CAD/skirt.zip) |
+| [`drawer/lower_extension_a_x2`](STL/drawer/lower_extension_a_x2.stl) | 2 | Drawer extension, 2.5 mm taller than the original |
+| [`drawer/lower_extension_b_x2`](STL/drawer/lower_extension_b_x2.stl) | 2 | Drawer extension, 2.5 mm taller than the original |
+| [`base/din_hanger_rail_3_left_x1`](STL/base/din_hanger_rail_3_left_x1.stl) | 1 | DIN rail hanger |
+| [`base/din_hanger_rail_3_right_x1`](STL/base/din_hanger_rail_3_right_x1.stl) | 1 | DIN rail hanger |
+| [`tophat/magnet_plug_4040_x4`](STL/tophat/magnet_plug_4040_x4.stl) | 4 | Magnet plug for the 4040 centre bore |
+| [`tophat/connector_a_x4`](STL/tophat/connector_a_x4.stl) | 4 | Connector pin, 5.8 mm |
+| [`tophat/connector_b_x4`](STL/tophat/connector_b_x4.stl) | 4 | Connector pin, 6.0 mm |
+| [`skirt/corner_body_x4`](STL/skirt/corner_body_x4.stl) | 4 | Skirt corner, body |
+| [`skirt/corner_bottom_x4`](STL/skirt/corner_bottom_x4.stl) | 4 | Skirt corner, bottom |
+| [`skirt/corner_top_plate_x4`](STL/skirt/corner_top_plate_x4.stl) | 4 | Skirt corner, top plate |
+| [`skirt/front_rear_panel_x2`](STL/skirt/front_rear_panel_x2.stl) | 2 | Front/rear skirt, panel, 203.2 mm long |
+| [`skirt/front_rear_strip_x2`](STL/skirt/front_rear_strip_x2.stl) | 2 | Front/rear skirt, top strip, 202.7 mm long |
+| [`skirt/front_rear_insert_x2`](STL/skirt/front_rear_insert_x2.stl) | 2 | Front/rear skirt, insert |
+| [`skirt/side_panel_a_x2`](STL/skirt/side_panel_a_x2.stl) | 2 | Side skirt, end panel A |
+| [`skirt/side_panel_b_x2`](STL/skirt/side_panel_b_x2.stl) | 2 | Side skirt, end panel B |
+| [`skirt/side_panel_center_x2`](STL/skirt/side_panel_center_x2.stl) | 2 | Side skirt, centre panel |
+| [`skirt/side_strip_a_x2`](STL/skirt/side_strip_a_x2.stl) | 2 | Side skirt, end strip A |
+| [`skirt/side_strip_b_x2`](STL/skirt/side_strip_b_x2.stl) | 2 | Side skirt, end strip B |
+| [`skirt/side_strip_center_x2`](STL/skirt/side_strip_center_x2.stl) | 2 | Side skirt, centre strip |
+| [`skirt/side_insert_end_x4`](STL/skirt/side_insert_end_x4.stl) | 4 | Side skirt, end insert |
+| [`skirt/side_insert_center_x2`](STL/skirt/side_insert_center_x2.stl) | 2 | Side skirt, centre insert |
 
 ## Printed parts from the original YAMMU
 
@@ -190,10 +204,13 @@ Print these from [Zergie/YAMMU/STLs](https://github.com/Zergie/YAMMU/tree/main/S
 |---|---|
 | `SpoolCarrier/Rewinder` | `[a]_nut` 4, `clutch` 4, `dial` 4, `bearing_holder` 4, `c-clip` 8 |
 | `SpoolCarrier` | `middle_support_front_a/b`, `middle_support_back_a/b` 1 each, `drawer_front_support` 2 |
-| `SpoolCarrier/SlideExtension` | `lower_a/b` 1 each, `ball_bearing_holder`, `ball_bearing_spacer`, `[a]_ball_bearing_sleeve` 2 each |
+| `SpoolCarrier/SlideExtension` | `ball_bearing_holder`, `ball_bearing_spacer`, `[a]_ball_bearing_sleeve` 2 each |
 | `SpoolCarrier/Ptfe_Splitter` | `ptfe_splitter`, `_arm`, `_spacer`, `_endcap` 1 each, `ptfe_sleeve` 4 |
-| `Feeder` | Latch parts for 4 lanes, `latch_lock` 2, `end_cap` 2, `feeder_gear_housing` 2, `motor_housing_c` 1 |
-| `ElectronicsBay` | `psu_din_rail_mount_a/b` 1 each, `cable_frame_anchor` 4 |
+| `Feeder` | `[a]_latch_a/b`, `[a]_latch_mirror_a/b` 2 each, `latch_lock` 2, `end_cap` 2, `feeder_gear_housing` 2, `motor_housing_c` 1 |
+| `ElectronicsBay` | `psu_din_rail_mount_a/b` 1 each; from `Nut6`: `cable_frame_anchor` 4, `wago_mount` 1 |
+| `Frame/Nut6` | `blind_joint_plug` 13, `blind_joint_plug_I` 16 |
 | `Heater_200` | `heater_case_lower/upper` 1 each |
 
-These files have not been compared one by one with the CAD model used here. Check the fit before you print a full set.
+The volume and surface area of these files (YAMMU commit `bfe1ad6`) match the CAD model used here to within 0.3 %. `Nut6` is the version for profiles with a 6 mm slot.
+
+Do **not** print `lower_a/b` from the original. The drawer sits 2.5 mm higher here, so use `drawer/lower_extension_a/b` from this repository. The same applies to all other parts listed above.
