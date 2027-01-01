@@ -36,30 +36,34 @@ Alle DXF-Dateien sind 1:1 in Millimetern mit geschlossenen Konturen, von außen 
 | Teil | Anzahl | Wo |
 |---|---|---|
 | M5×30 Linsenkopf + Mutter | 4 | Skirt-Ecken |
-| M5×16 Linsenkopf | 32 | Rahmen (Blindverbindungen) |
+| M5×16 Linsenkopf | 36 | Rahmen 32, Tür 4 (Blindverbindungen) |
 | M5×12 Linsenkopf | 4 | Schubladenverlängerungen |
-| M5×10 Linsenkopf | 25 | Heizung 2, Türschnapper 4, Lüfter 2, Trockenmittelfach 2, Sensor 1, Blende 2, Panel-Schnapper 12 (+) |
+| M5×10 Linsenkopf | 27 | Türgriff 2, Heizung 2, Türschnapper 4, Lüfter 2, Trockenmittelfach 2, Sensor 1, Blende 2, Panel-Schnapper 12 (+) |
 | M5×8 flach + M5-Nutenstein | 8 | Türscharniere |
-| M5-Nutenstein | 27 | Türschnapper 4, Lüfter 2, Trockenmittelfach 2, Sensor 1; (+) Schublade 4, Heizung 2, Blende 2, Panel-Schnapper 10 |
+| M5×10 Senkkopf | 6 | DIN-Schienen-Halter am Rahmen |
+| M5-Nutenstein | 35 | Türgriff 2, Türschnapper 4, Lüfter 2, Trockenmittelfach 2, Sensor 1; (+) Schublade 4, Heizung 2, Blende 2, Panel-Schnapper 10, DIN-Schienen-Halter 6 |
 | M5-Einsatz | 2 | Blende, Schnapper hinten unten |
 | M5-Gewindestange 185 mm / Mutter | 4 / 8 | Schublade |
 | M3×30 Zylinderkopf + Scheibe M3 (+) | 4 | Umluftlüfter |
 | M4×16 Linsenkopf | 2 | Schublade |
 | M4×8 + Mutter (+) | 8 | Schienen an Supports |
-| M4×6 Zylinderkopf | 4 | Netzteil |
+| M4×6 Zylinderkopf | 10 | Netzteil 4, DIN-Schienen 6 |
+| M4-Mutter + Scheibe M4 | 6 | DIN-Schienen an den Haltern |
 | M4-Einsatz | 2 | Schublade |
 | M3×20 Senkkopf | 3 | Heizung, zwei davon halten das Hitzeschild |
 | M3×20 / ×16 / ×6 Linsenkopf | 3 / 2 / 1 | Antrieb |
-| M3×16 Linsenkopf + M3-Nutenstein (+) | 16 | Skirt |
+| M3×16 Linsenkopf + Scheibe M3 + M3-Nutenstein (+) | 16 | Skirt (ohne Scheibe stößt die Schraube am Nutgrund an) |
 | M3×12 Zylinderkopf | 8 | Antrieb/Schublade 6, Kugelgelenk 2 |
 | M3×10 Linsenkopf | 4 | SKR Pico |
 | M3×8 Zylinderkopf | 4 | mittlere Supports |
 | M3×8 Linsenkopf | 2 | Kabeldurchlass |
+| M3×12 Senkkopf | 12 | Schließbleche der Panels |
 | M3×8 Senkkopf | 4 | Schließbleche Tür |
 | M3×6 Senkkopf | 19 | Tophat-Scheibe 10, Tophat-Magnete 8, Antrieb 1 |
-| M3×8 selbstschneidend (+) | 28 | Magnetschnapper 16, Schließbleche der Panels 12 (Länge prüfen) |
+| M3×6 Linsenkopf | 28 | Panelrahmen 24 (+), Netzeingang 4 |
+| M3×8 selbstschneidend (+) | 16 | Magnetschnapper |
 | M3-Nutenstein | 6 | Schublade 2, Schließbleche Tür 4 (+) |
-| M3-Einsatz | 30 | Tophat 18, mittlere Supports 4, Umluftlüfter 4, Kugelgelenk 2, Kabeldurchlass 2 |
+| M3-Einsatz | 70 | Panelrahmen 24 (+), Tophat 18, Schließbleche der Panels 12, mittlere Supports 4, Umluftlüfter 4, Netzeingang 4, Kugelgelenk 2, Kabeldurchlass 2 |
 | M2,5×6 | 4 | Motor |
 | M2×20 / M2×8 | 1 / 3 | Splitter, Latch |
 | M2×8 Blechschraube | 4 | Servos |
@@ -91,13 +95,20 @@ Alle DXF-Dateien sind 1:1 in Millimetern mit geschlossenen Konturen, von außen 
 | Thermoschalter KSD9700 160 °C, Öffner, mind. 10 A | 1 |
 | Thermosicherung G4A00, mind. 10 A, muss über 160 °C auslösen | 1 |
 | Sicherung 10 A mit Halter für 24 V DC, in der Plusleitung der Heizung (+) | 1 + Reserve |
+| Thermoschalter KSD9700 90 °C, Öffner, mind. 10 A, außen am Heizungsgehäuse (+) | 1 |
+| Sicherung 5 A mit Halter für 24 V DC, in der Plusleitung für Board und Lüfter (+) | 1 + Reserve |
 | Temperaturfühler (Heizung, Innenraum) | 2 |
 | Glimmer / Keramikpapier (Isolierung der Heizung) | 1 Satz |
 | Feuchtesensor (Platine bis 22 × 16 mm) | 1 |
 | Silikagel-Kugeln, ab 2 mm, ~50 g | 1 |
-| Netzteil LRS-600-24 / DIN-Schiene 200 mm / Wago 221-415 | 1 / 3 / 2 |
+| Netzteil LRS-600-24 / DIN-Schiene 35 × 7,5 gelocht, 188 mm lang (so sägen, dass beide Enden 10 mm vor dem ersten Langloch liegen, Lochteilung 25 mm) / Wago 221-415 | 1 / 3 / 2 |
+| Kaltgerätebuchse C14 mit Schalter und Sicherungsfach, 10 A, einrastend, Ausschnitt 48 × 27,5 mm | 1 |
+| Feinsicherung 5×20, 10 A träge (+) | 1 + Reserve |
+| Netzkabel C13, mind. 3 × 1 mm² (+) | 1 |
+| Innenleitung L / N / PE mind. 1 mm², isolierte Flachsteckhülsen 6,3 mm, Ringösen für PE (+) | 1 Satz |
+| Keystone-Modul (z. B. RJ45 oder USB) oder Blindeinsatz (+) | 1 |
 | Füße Misumi C-30-RK-3215 | 4 |
-| Schaumband 3 mm (Boden) / 1 mm (Tophat) | ~1,3 m / ~1,6 m |
+| Schaumband 3 mm (Boden) / 1 mm (Tophat ~1,6 m, Tür ~0,75 m, 5 mm breit) | ~1,3 m / ~2,4 m |
 
 ## Druckteile in diesem Repository
 
@@ -156,7 +167,8 @@ Die Stückzahl steht auch im Dateinamen. Ausrichtung und Stützen im Slicer prü
 | [`climate/humidity_sensor_mount_x1`](STL/climate/humidity_sensor_mount_x1.stl) | 1 | Halter für den Feuchtesensor |
 | [`electronics/skr_pico_mount_x1`](STL/electronics/skr_pico_mount_x1.stl) | 1 | SKR-Pico-Halter für die DIN-Schiene |
 | [`electronics/skr_pico_spacer_4mm_x4`](STL/electronics/skr_pico_spacer_4mm_x4.stl) | 4 | Distanzhülse, 4 mm |
-| [`door/door_frame_x1`](STL/door/door_frame_x1.stl) | 1 | Türrahmen, 157 × 245 mm |
+| [`door/door_frame_half_x2`](STL/door/door_frame_half_x2.stl) | 2 | Türrahmen, Hälfte (vorn und hinten gleich) |
+| [`door/door_spacer_ring_x1`](STL/door/door_spacer_ring_x1.stl) | 1 | Distanzring zwischen den Türscheiben |
 | [`door/door_handle_x1`](STL/door/door_handle_x1.stl) | 1 | Türgriff |
 | [`panels/left/frame_bottom_middle_x1`](STL/panels/left/frame_bottom_middle_x1.stl) | 1 | Rahmen linkes Panel |
 | [`panels/left/frame_corner_bottom_a_x1`](STL/panels/left/frame_corner_bottom_a_x1.stl) | 1 | Rahmen linkes Panel |
@@ -192,9 +204,12 @@ Die Stückzahl steht auch im Dateinamen. Ausrichtung und Stützen im Slicer prü
 | [`skirt/corner_body_x4`](STL/skirt/corner_body_x4.stl) | 4 | Skirt-Ecke, Körper |
 | [`skirt/corner_bottom_x4`](STL/skirt/corner_bottom_x4.stl) | 4 | Skirt-Ecke, Unterteil |
 | [`skirt/corner_top_plate_x4`](STL/skirt/corner_top_plate_x4.stl) | 4 | Skirt-Ecke, Deckplatte |
-| [`skirt/front_rear_panel_x2`](STL/skirt/front_rear_panel_x2.stl) | 2 | Skirt vorn/hinten, Gitter, 203,2 mm lang |
+| [`skirt/front_panel_x1`](STL/skirt/front_panel_x1.stl) | 1 | Skirt vorn, Gitter, 203,2 mm lang |
+| [`skirt/rear_panel_power_inlet_x1`](STL/skirt/rear_panel_power_inlet_x1.stl) | 1 | Skirt hinten, Gitter mit Öffnung für den Netzeingang, 203,2 mm lang |
+| [`skirt/power_inlet_x1`](STL/skirt/power_inlet_x1.stl) | 1 | Netzeingang: C14-Buchse 48 × 27,5 mm und ein Keystone |
 | [`skirt/front_rear_strip_x2`](STL/skirt/front_rear_strip_x2.stl) | 2 | Skirt vorn/hinten, obere Leiste, 202,7 mm lang |
-| [`skirt/front_rear_insert_x2`](STL/skirt/front_rear_insert_x2.stl) | 2 | Skirt vorn/hinten, Einleger |
+| [`skirt/front_insert_x1`](STL/skirt/front_insert_x1.stl) | 1 | Skirt vorn, Einleger |
+| [`skirt/rear_insert_x2`](STL/skirt/rear_insert_x2.stl) | 2 | Skirt hinten, Einleger links und rechts |
 | [`skirt/side_panel_a_x2`](STL/skirt/side_panel_a_x2.stl) | 2 | Skirt Seite, Gitter außen A |
 | [`skirt/side_panel_b_x2`](STL/skirt/side_panel_b_x2.stl) | 2 | Skirt Seite, Gitter außen B |
 | [`skirt/side_panel_center_x2`](STL/skirt/side_panel_center_x2.stl) | 2 | Skirt Seite, Gitter Mitte |
@@ -218,7 +233,7 @@ Ersetzt die vier Magnetstopfen im 4040 durch sechs Magnetpunkte auf den oberen N
 | [`tophat/alternative_slot_magnets/center_rear_x1`](STL/tophat/alternative_slot_magnets/center_rear_x1.stl) | 1 | Mitte hinten |
 | [`tophat/alternative_slot_magnets/slot_magnet_seat_x6`](STL/tophat/alternative_slot_magnets/slot_magnet_seat_x6.stl) | 6 | Magnetsitz für die Profilnut |
 
-Abweichende Kaufteile gegenüber den Listen oben: Magnet 8×3 mit Senkloch 12 statt 8, M3×6 Senkkopf 17 statt 19, M3-Einsatz 28 statt 30, zusätzlich 6 × M3×8 Senkkopf und 6 × M3-Nutenstein.
+Abweichende Kaufteile gegenüber den Listen oben: Magnet 8×3 mit Senkloch 12 statt 8, M3×6 Senkkopf 17 statt 19, M3-Einsatz 68 statt 70, zusätzlich 6 × M3×8 Senkkopf und 6 × M3-Nutenstein.
 
 ## Druckteile aus dem originalen YAMMU
 

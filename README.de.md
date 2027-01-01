@@ -74,15 +74,31 @@ Schau zur Auswahl ins Ende deiner 4040-Profile. Drucke nur eine Variante. Erprob
 - Schiebe die Schieber für Zu- und Abluft in ihre Nuten, **bevor** du die Blende montierst und die Tophat-Teile fügst.
 - Die Silika-Kassette mit losen Kugeln ab 2 mm füllen. Zum Entnehmen das Rückpanel abnehmen, die Kassette an der Griffleiste 30 mm anheben und nach hinten herausziehen. Die Kugeln zum Trocknen im Ofen ausschütten, die Kassette selbst ist nicht ofenfest.
 - Bohre die Wellenbohrung in den `middle_support`-Teilen auf 8,2 mm auf.
-- Senke die Löcher der Tür-Schließbleche auf Ø6 × 90° an.
+- Senke die Löcher **aller** Schließbleche (Tür und Panels) auf Ø6 × 90° an, sonst stehen die Schraubenköpfe vor und die Magnete schließen nicht.
+- **Tür:** Schneide M5-Gewinde in die Enden der beiden waagerechten 2020-Profile und bohre je zwei Zugangslöcher Ø5 in die senkrechten, 10 mm von jedem Ende. Setz die beiden Scheiben mit dem Distanzring dazwischen in die zwei gleichen Rahmenhälften ein, mit 1 mm Schaumband ringsum. Schieb das Paket zwischen die Profile, die Federn sitzen in den Nuten. Setz dann das zweite senkrechte Profil auf und zieh die vier M5×16 durch die Zugangslöcher fest.
+- **Seiten- und Rückpanels:** Setz zuerst alle Einschmelzhülsen, auch die zwei je Schließblech, **bevor** die Scheiben hineinkommen. Leg die Scheiben in die Nuten der Rahmenteile, füg die Teile zusammen und verschraub sie mit 8 × M3×6 je Panel. Schraub danach die Schließbleche mit M3×12 Senkkopf an.
+- **Skirt:** Montier die DIN-Schienen-Halter vor dem Skirt. Unter jede M3×16 gehört eine M3-Scheibe, sonst stößt die Schraube am Nutgrund an.
+- **Skirt hinten:** `rear_panel_power_inlet`, `power_inlet` und `rear_insert` liegen druckfertig. Die Gitterfläche liegt außen auf dem Bett, der Netzeingang mit der Innenseite. Prüf die Vorschau im Slicer, noch nicht probegedruckt.
 - Binde die PTFE-Schläuche mindestens 6 mm höher, sonst streifen sie beim Öffnen der Schublade am vorderen Rahmenprofil.
 - Lass außen etwa 380 mm Schlauchreserve.
+
+## Netzanschluss 230 V
+
+**Lebensgefahr. Lass diesen Teil von einer Elektrofachkraft anschließen und prüfen.** Die Angaben hier ersetzen keine Prüfung.
+
+- Im hinteren Skirt sitzt eine Platte für eine einrastende C14-Kaltgerätebuchse mit Schalter und Sicherungsfach (Ausschnitt 48 × 27,5 mm) und ein Keystone-Modul. Vergleich den Ausschnitt vor dem Druck mit deiner Buchse.
+- L und N laufen über Schalter und Sicherung (10 A träge) zum Netzteil. Das LRS-600 nimmt bei 230 V bis zu 7,5 A auf, der Einschaltstrom ist deutlich höher.
+- Stell den Spannungswähler am LRS-600 auf **230 V**, bevor du es zum ersten Mal einschaltest.
+- PE geht an die Erdungsklemme des Netzteils **und** an den Aluminiumrahmen, die Türprofile und das Hitzeschild. Kratz die Eloxalschicht an den Anschlussstellen weg.
+- Nimm mindestens 1 mm² Leitung und isolierte Flachsteckhülsen. Fixier die Leitungen gegen Zug und halte sie von den 24-V-Kabeln getrennt. Deck offene Netzklemmen ab.
 
 ## Sicherheit der Heizung
 
 - Die Lamellen des PTC-Kerns stehen unter **24 V Spannung** und können 260 °C erreichen. Das Board schaltet nur die Minusseite, die Lamellen führen also auch bei ausgeschalteter Heizung Spannung.
 - Isoliere den Kern mit Glimmer oder Keramikpapier. Temperaturfühler, Thermoschalter und Hitzeschild dürfen die Lamellen nicht elektrisch berühren.
-- Setze eine 10-A-Sicherung in die Plusleitung. Thermoschalter und Thermosicherung liegen in Reihe mit der Heizung.
+- Setze eine 10-A-Sicherung in die Plusleitung der Heizung und eine eigene 5-A-Sicherung in die Plusleitung für Board und Lüfter.
+- Thermoschalter (160 °C) und Thermosicherung liegen in Reihe mit der Heizung. ABS wird schon bei etwa 100 °C weich. Setze deshalb einen zweiten Thermoschalter (90 °C, Öffner) außen auf das Heizungsgehäuse, ebenfalls in Reihe.
+- Drucke das Heizungsgehäuse aus hitzefestem Material wie PC oder PA-CF, nicht aus ABS.
 - Der Umluftlüfter muss immer zusammen mit der Heizung laufen.
 - Lass die Heizung nicht unbeaufsichtigt, bis du die Temperaturen an der inneren Rückscheibe und der inneren Tophat-Scheibe gemessen hast.
 
@@ -92,7 +108,8 @@ Schau zur Auswahl ins Ende deiner 4040-Profile. Drucke nur eine Variante. Erprob
 |---|---|---|
 | NEMA11 | E | step 14, dir 13, enable 15, UART 9/8, Adresse 3 |
 | Heizung | HE | 23 |
-| Heizungslüfter / Umluftlüfter / Elektroniklüfter | FAN1 / FAN2 / FAN3 | 17 / 18 / 20 |
+| Heizungslüfter / Umluftlüfter | FAN1 / FAN2 | 17 / 18 |
+| frei (z. B. für einen Elektroniklüfter, im CAD nicht vorgesehen) | FAN3 | 20 |
 | Fühler Heizung / Innenraum | TH0 / THB | 27 / 26 |
 | Latch-Servo 1 / 2 | SERVOS / RGB | 29 / 24 |
 | Filamentsensoren | X-, Y-, Z-, E0-STOP | 4 / 3 / 25 / 16 |

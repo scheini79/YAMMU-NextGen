@@ -74,15 +74,31 @@ Look into the end of your 4040 profiles to choose. Print only one option. Neithe
 - Push the intake and exhaust sliders into their slots **before** you mount the rear panel and join the tophat parts.
 - Fill the silica cassette with loose beads of 2 mm or larger. To remove it, take off the rear panel, lift the cassette 30 mm by its ledge and pull it out. Pour the beads out before drying them in an oven; the cassette itself is not heat-proof.
 - Drill the shaft bore in the `middle_support` parts to 8.2 mm.
-- Countersink the holes of the door strike plates to Ø6 × 90°.
+- Countersink the holes of **all** strike plates (door and panels) to Ø6 × 90°. Otherwise the screw heads stand out and the magnets do not close.
+- **Door:** tap M5 into the ends of the two horizontal 2020 profiles and drill two Ø5 access holes into each vertical one, 10 mm from each end. Put both panes with the spacer ring between them into the two identical frame halves, with 1 mm foam tape all around. Slide the pack between the profiles so that its tongues sit in the slots. Then add the second vertical profile and tighten the four M5×16 through the access holes.
+- **Side and rear panels:** set all heat-set inserts first, including the two per strike plate, **before** the panes go in. Put the panes into the grooves of the frame parts, join the parts and screw them together with 8 × M3×6 per panel. Then mount the strike plates with M3×12 countersunk screws.
+- **Skirt:** mount the DIN rail hangers before the skirt. Each M3×16 needs an M3 washer, otherwise the screw hits the bottom of the slot.
+- **Rear skirt:** `rear_panel_power_inlet`, `power_inlet` and `rear_insert` are already oriented. The grille prints with its outer face on the bed, the inlet plate with its inner face on the bed. Check the preview in your slicer, they are not test-printed yet.
 - Tie up the PTFE tubes by at least 6 mm, otherwise they touch the front frame profile when the drawer opens.
 - Leave about 380 mm of spare PTFE tube outside the box.
+
+## Mains connection 230 V
+
+**Danger to life. Have this part wired and checked by a qualified electrician.** These notes do not replace an inspection.
+
+- The rear skirt holds a plate for a snap-in C14 inlet with switch and fuse drawer (cutout 48 × 27.5 mm) and one Keystone module. Compare the cutout with your inlet before you print.
+- L and N run through the switch and fuse (10 A slow-blow) to the power supply. The LRS-600 draws up to 7.5 A at 230 V, the inrush current is much higher.
+- Set the voltage selector of the LRS-600 to your mains voltage (**230 V** in Europe) before you switch it on for the first time.
+- PE goes to the earth terminal of the power supply **and** to the aluminium frame, the door profiles and the heat shield. Scrape off the anodising at the contact points.
+- Use wire of at least 1 mm² and insulated push-on terminals. Secure the wires against pulling and keep them apart from the 24 V cables. Cover exposed mains terminals.
 
 ## Heater safety
 
 - The fins of the PTC core are **live at 24 V** and can reach 260 °C. The board switches only the minus side, so they are live even when the heater is off.
 - Insulate the core with mica or ceramic paper. The temperature sensor, thermal switch and heat shield must not touch the fins electrically.
-- Put a 10 A fuse in the plus line. Wire the thermal switch and the thermal fuse in series with the heater.
+- Put a 10 A fuse in the heater's plus line and a separate 5 A fuse in the plus line for the board and fans.
+- Wire the thermal switch (160 °C) and the thermal fuse in series with the heater. ABS already softens at about 100 °C, so put a second thermal switch (90 °C, normally closed) outside on the heater case, also in series.
+- Print the heater case in a heat-resistant material such as PC or PA-CF, not in ABS.
 - The circulation fan must always run together with the heater.
 - Do not leave the heater unattended until you have measured the temperatures at the inner rear pane and the inner tophat pane.
 
@@ -92,7 +108,8 @@ Look into the end of your 4040 profiles to choose. Print only one option. Neithe
 |---|---|---|
 | NEMA11 | E | step 14, dir 13, enable 15, UART 9/8, address 3 |
 | Heater | HE | 23 |
-| Heater blower / circulation fan / electronics fan | FAN1 / FAN2 / FAN3 | 17 / 18 / 20 |
+| Heater blower / circulation fan | FAN1 / FAN2 | 17 / 18 |
+| free (for example for an electronics fan, not included in the CAD) | FAN3 | 20 |
 | Heater sensor / chamber sensor | TH0 / THB | 27 / 26 |
 | Latch servo 1 / 2 | SERVOS / RGB | 29 / 24 |
 | Filament sensors | X-, Y-, Z-, E0-STOP | 4 / 3 / 25 / 16 |

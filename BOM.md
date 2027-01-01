@@ -36,30 +36,34 @@ All DXF files are 1:1 in millimetres with closed contours, seen from the outside
 | Part | Qty | Used for |
 |---|---|---|
 | M5×30 button head + nut | 4 | Skirt corners |
-| M5×16 button head | 32 | Frame (blind joints) |
+| M5×16 button head | 36 | Frame 32, door 4 (blind joints) |
 | M5×12 button head | 4 | Drawer extensions |
-| M5×10 button head | 25 | Heater 2, door catches 4, fan 2, desiccant box 2, sensor 1, rear panel 2, panel catches 12 (+) |
+| M5×10 button head | 27 | Door handle 2, heater 2, door catches 4, fan 2, desiccant box 2, sensor 1, rear panel 2, panel catches 12 (+) |
 | M5×8 low head + M5 T-nut | 8 | Door hinges |
-| M5 T-nut | 27 | Door catches 4, fan 2, desiccant box 2, sensor 1; (+) drawer 4, heater 2, rear panel 2, panel catches 10 |
+| M5×10 countersunk | 6 | DIN rail hangers to frame |
+| M5 T-nut | 35 | Door handle 2, door catches 4, fan 2, desiccant box 2, sensor 1; (+) drawer 4, heater 2, rear panel 2, panel catches 10, DIN rail hangers 6 |
 | M5 heat-set insert | 2 | Rear panel, lower rear catch |
 | M5 threaded rod 185 mm / nut | 4 / 8 | Drawer |
 | M3×30 socket head + M3 washer (+) | 4 | Circulation fan |
 | M4×16 button head | 2 | Drawer |
 | M4×8 + nut (+) | 8 | Slides to supports |
-| M4×6 socket head | 4 | Power supply |
+| M4×6 socket head | 10 | Power supply 4, DIN rails 6 |
+| M4 nut + M4 washer | 6 | DIN rails to hangers |
 | M4 heat-set insert | 2 | Drawer |
 | M3×20 countersunk | 3 | Heater, two of them hold the heat shield |
 | M3×20 / ×16 / ×6 button head | 3 / 2 / 1 | Drive |
-| M3×16 button head + M3 T-nut (+) | 16 | Skirt |
+| M3×16 button head + M3 washer + M3 T-nut (+) | 16 | Skirt (without the washer the screw hits the bottom of the slot) |
 | M3×12 socket head | 8 | Drive/drawer 6, ball joint 2 |
 | M3×10 button head | 4 | SKR Pico |
 | M3×8 socket head | 4 | Middle supports |
 | M3×8 button head | 2 | Cable passage |
+| M3×12 countersunk | 12 | Panel strike plates |
 | M3×8 countersunk | 4 | Door strike plates |
 | M3×6 countersunk | 19 | Tophat pane 10, tophat magnets 8, drive 1 |
-| M3×8 self-tapping (+) | 28 | Magnet catches 16, panel strike plates 12 (check length) |
+| M3×6 button head | 28 | Panel frames 24 (+), mains inlet 4 |
+| M3×8 self-tapping (+) | 16 | Magnet catches |
 | M3 T-nut | 6 | Drawer 2, door strike plates 4 (+) |
-| M3 heat-set insert | 30 | Tophat 18, middle supports 4, circulation fan 4, ball joint 2, cable passage 2 |
+| M3 heat-set insert | 70 | Panel frames 24 (+), tophat 18, panel strike plates 12, middle supports 4, circulation fan 4, mains inlet 4, ball joint 2, cable passage 2 |
 | M2.5×6 | 4 | Motor |
 | M2×20 / M2×8 | 1 / 3 | Splitter, latch |
 | M2×8 self-tapping | 4 | Servos |
@@ -91,13 +95,20 @@ All DXF files are 1:1 in millimetres with closed contours, seen from the outside
 | Thermal switch KSD9700 160 °C, normally closed, at least 10 A | 1 |
 | Thermal fuse G4A00, at least 10 A, must trip above 160 °C | 1 |
 | Fuse 10 A with holder for 24 V DC, in the heater's plus line (+) | 1 + spare |
+| Thermal switch KSD9700 90 °C, normally closed, at least 10 A, outside on the heater case (+) | 1 |
+| Fuse 5 A with holder for 24 V DC, in the plus line for board and fans (+) | 1 + spare |
 | Temperature sensors (heater, chamber) | 2 |
 | Mica / ceramic paper (heater insulation) | 1 set |
 | Humidity sensor (board up to 22 × 16 mm) | 1 |
 | Silica gel beads, 2 mm or larger, ~50 g | 1 |
-| Power supply LRS-600-24 / DIN rail 200 mm / Wago 221-415 | 1 / 3 / 2 |
+| Power supply LRS-600-24 / slotted DIN rail 35 × 7.5, 188 mm long (saw it so that both ends are 10 mm before the first slot, slot pitch 25 mm) / Wago 221-415 | 1 / 3 / 2 |
+| IEC C14 inlet with switch and fuse drawer, 10 A, snap-in, cutout 48 × 27.5 mm | 1 |
+| Fuse 5×20, 10 A slow-blow (+) | 1 + spare |
+| Mains cable C13, at least 3 × 1 mm² (+) | 1 |
+| Internal wire L / N / PE at least 1 mm², insulated 6.3 mm push-on terminals, ring terminals for PE (+) | 1 set |
+| Keystone module (for example RJ45 or USB) or blank (+) | 1 |
 | Feet Misumi C-30-RK-3215 | 4 |
-| Foam tape 3 mm (floor) / 1 mm (tophat) | ~1.3 m / ~1.6 m |
+| Foam tape 3 mm (floor) / 1 mm (tophat ~1.6 m, door ~0.75 m, 5 mm wide) | ~1.3 m / ~2.4 m |
 
 ## Printed parts in this repository
 
@@ -156,7 +167,8 @@ The quantity is also in the file name. Check orientation and supports in your sl
 | [`climate/humidity_sensor_mount_x1`](STL/climate/humidity_sensor_mount_x1.stl) | 1 | Humidity sensor mount |
 | [`electronics/skr_pico_mount_x1`](STL/electronics/skr_pico_mount_x1.stl) | 1 | SKR Pico mount for the DIN rail |
 | [`electronics/skr_pico_spacer_4mm_x4`](STL/electronics/skr_pico_spacer_4mm_x4.stl) | 4 | Spacer, 4 mm |
-| [`door/door_frame_x1`](STL/door/door_frame_x1.stl) | 1 | Door frame, 157 × 245 mm |
+| [`door/door_frame_half_x2`](STL/door/door_frame_half_x2.stl) | 2 | Door frame half (front and rear are identical) |
+| [`door/door_spacer_ring_x1`](STL/door/door_spacer_ring_x1.stl) | 1 | Spacer ring between the door panes |
 | [`door/door_handle_x1`](STL/door/door_handle_x1.stl) | 1 | Door handle |
 | [`panels/left/frame_bottom_middle_x1`](STL/panels/left/frame_bottom_middle_x1.stl) | 1 | Left panel frame |
 | [`panels/left/frame_corner_bottom_a_x1`](STL/panels/left/frame_corner_bottom_a_x1.stl) | 1 | Left panel frame |
@@ -192,9 +204,12 @@ The quantity is also in the file name. Check orientation and supports in your sl
 | [`skirt/corner_body_x4`](STL/skirt/corner_body_x4.stl) | 4 | Skirt corner, body |
 | [`skirt/corner_bottom_x4`](STL/skirt/corner_bottom_x4.stl) | 4 | Skirt corner, bottom |
 | [`skirt/corner_top_plate_x4`](STL/skirt/corner_top_plate_x4.stl) | 4 | Skirt corner, top plate |
-| [`skirt/front_rear_panel_x2`](STL/skirt/front_rear_panel_x2.stl) | 2 | Front/rear skirt, panel, 203.2 mm long |
+| [`skirt/front_panel_x1`](STL/skirt/front_panel_x1.stl) | 1 | Front skirt, panel, 203.2 mm long |
+| [`skirt/rear_panel_power_inlet_x1`](STL/skirt/rear_panel_power_inlet_x1.stl) | 1 | Rear skirt, panel with opening for the mains inlet, 203.2 mm long |
+| [`skirt/power_inlet_x1`](STL/skirt/power_inlet_x1.stl) | 1 | Mains inlet plate: C14 socket 48 × 27.5 mm and one Keystone |
 | [`skirt/front_rear_strip_x2`](STL/skirt/front_rear_strip_x2.stl) | 2 | Front/rear skirt, top strip, 202.7 mm long |
-| [`skirt/front_rear_insert_x2`](STL/skirt/front_rear_insert_x2.stl) | 2 | Front/rear skirt, insert |
+| [`skirt/front_insert_x1`](STL/skirt/front_insert_x1.stl) | 1 | Front skirt, insert |
+| [`skirt/rear_insert_x2`](STL/skirt/rear_insert_x2.stl) | 2 | Rear skirt, insert left and right |
 | [`skirt/side_panel_a_x2`](STL/skirt/side_panel_a_x2.stl) | 2 | Side skirt, end panel A |
 | [`skirt/side_panel_b_x2`](STL/skirt/side_panel_b_x2.stl) | 2 | Side skirt, end panel B |
 | [`skirt/side_panel_center_x2`](STL/skirt/side_panel_center_x2.stl) | 2 | Side skirt, centre panel |
@@ -218,7 +233,7 @@ Replaces the four magnet plugs in the 4040 with six magnet points on the top slo
 | [`tophat/alternative_slot_magnets/center_rear_x1`](STL/tophat/alternative_slot_magnets/center_rear_x1.stl) | 1 | Rear centre |
 | [`tophat/alternative_slot_magnets/slot_magnet_seat_x6`](STL/tophat/alternative_slot_magnets/slot_magnet_seat_x6.stl) | 6 | Magnet seat for the profile slot |
 
-Purchased parts that differ from the lists above: 12 instead of 8 magnets 8×3 with countersunk hole, 17 instead of 19 M3×6 countersunk, 28 instead of 30 M3 heat-set inserts, plus 6 × M3×8 countersunk and 6 × M3 T-nut.
+Purchased parts that differ from the lists above: 12 instead of 8 magnets 8×3 with countersunk hole, 17 instead of 19 M3×6 countersunk, 68 instead of 70 M3 heat-set inserts, plus 6 × M3×8 countersunk and 6 × M3 T-nut.
 
 ## Printed parts from the original YAMMU
 
