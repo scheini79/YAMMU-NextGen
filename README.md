@@ -48,7 +48,7 @@ The tophat is the insulated, removable lid. It sits flush on the frame (280 × 5
 - **Origin:** modified from the Annex Gasherbrum K3 design, via Pandora's Summit. It was resized for this frame, and the corners now match the square 4040 profiles. It has its own [license](#credits-and-licenses): non-commercial use only.
 - **Frame:** four corners, a front and a rear centre part and four side parts, joined with eight printed connector pins.
 - **Double pane:** the outer pane (3 mm acrylic) is held by 10 countersunk M3 screws. The inner pane (3 mm polycarbonate, it is in the hot air stream) lies loose on a ledge, 10 mm below it. Six TPU clamps hold it once the outer pane is screwed down. No glue is needed.
-- **Exhaust:** a slider in the front centre part lets moist air out. Open it while heating, close it afterwards.
+- **Exhaust:** a slider in the front centre part lets moist air out. Open it while heating, close it afterwards. The front centre part and the slider were changed together on 2027-01-01. Do not combine either of them with an older version of the other.
 
 ### Mounting: two options
 
@@ -65,7 +65,7 @@ Look into the end of your 4040 profiles to choose. Print only one option. Neithe
 
 - **Polarity, both options:** the countersunk sides of the magnets face each other. Half of them need the north pole on the countersunk side, the other half the south pole. Check this **before** you screw them in.
 - **Tighten gently:** magnets are brittle.
-- **Printing:** the tophat frame parts go underside down. The magnet pockets are designed to print without supports: their stepped ceilings are made for 0.2 mm layers, including the first layer. The exhaust slots in the front centre part have 11 mm bridges, check that part in your slicer. Not test-printed yet.
+- **Printing:** the tophat frame parts go underside down. The magnet pockets are designed to print without supports: their stepped ceilings are made for 0.2 mm layers, including the first layer. The exhaust slots have 45° roofs with 2 mm bridges and the slider slot has no overhanging lip, so the front centre part needs no supports either. The exhaust slider prints flat on its back. Not test-printed yet.
 - **Lining up the slot magnets:** leave the M3×8 screws just loose enough to slide, put the tophat on, lift it off carefully and then tighten.
 
 ## Assembly notes

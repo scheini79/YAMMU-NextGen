@@ -48,7 +48,7 @@ Der Tophat ist der isolierte, abnehmbare Deckel. Er sitzt bündig auf dem Rahmen
 - **Herkunft:** geändert nach dem Gasherbrum K3 von Annex, über Pandora's Summit. Er ist an die Maße dieses Rahmens angepasst, und die Ecken passen zu den kantigen 4040-Profilen. Für ihn gilt eine eigene [Lizenz](#quellen-und-lizenzen): nur nicht-kommerzielle Nutzung.
 - **Rahmen:** vier Ecken, je ein Mittelteil vorn und hinten und vier Seitenteile, verbunden mit acht gedruckten Verbinderstiften.
 - **Doppelscheibe:** Die äußere Scheibe (3 mm Acryl) halten 10 M3-Senkkopfschrauben. Die innere Scheibe (3 mm Polycarbonat, sie liegt im Heißluftstrom) liegt 10 mm darunter lose auf einer Kante. Sechs TPU-Niederhalter klemmen sie, sobald die äußere Scheibe verschraubt ist. Geklebt wird nichts.
-- **Abluft:** Ein Schieber im vorderen Mittelteil lässt feuchte Luft hinaus. Beim Heizen öffnen, danach schließen.
+- **Abluft:** Ein Schieber im vorderen Mittelteil lässt feuchte Luft hinaus. Beim Heizen öffnen, danach schließen. Mittelteil vorn und Schieber wurden am 01.01.2027 gemeinsam geändert, ältere Versionen passen nicht dazu.
 
 ### Befestigung: zwei Varianten
 
@@ -65,7 +65,7 @@ Schau zur Auswahl ins Ende deiner 4040-Profile. Drucke nur eine Variante. Erprob
 
 - **Polung, beide Varianten:** Die Senkseiten der Magnete zeigen zueinander. Die Hälfte braucht den Nordpol auf der Senkseite, die andere Hälfte den Südpol. Prüfe das **vor** dem Einschrauben.
 - **Nur leicht anziehen:** Magnete sind spröde.
-- **Drucken:** Die Rahmenteile des Tophats liegen mit der Unterseite auf dem Bett. Die Magnettaschen sind für den Druck ohne Stützen ausgelegt: Ihre gestuften Decken sind für 0,2 mm Schichthöhe gemacht, auch in der ersten Schicht. Die Luftschlitze im vorderen Mittelteil haben 11 mm breite Brücken, prüfe dieses Teil im Slicer. Noch nicht probegedruckt.
+- **Drucken:** Die Rahmenteile des Tophats liegen mit der Unterseite auf dem Bett. Die Magnettaschen sind für den Druck ohne Stützen ausgelegt: Ihre gestuften Decken sind für 0,2 mm Schichthöhe gemacht, auch in der ersten Schicht. Die Luftschlitze haben 45°-Dächer mit 2 mm breiten Brücken, und die Schiebernut hat keine überhängende Lippe. Auch das vordere Mittelteil ist damit für den Druck ohne Stützen ausgelegt. Der Abluftschieber wird flach auf dem Rücken gedruckt. Noch nicht probegedruckt.
 - **Nutmagnete ausrichten:** Zieh die M3×8 nur so weit an, dass sie sich noch schieben lassen. Setz den Tophat auf, heb ihn vorsichtig ab und zieh dann fest.
 
 ## Hinweise zum Zusammenbau
