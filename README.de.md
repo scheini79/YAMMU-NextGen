@@ -86,7 +86,7 @@ Schau zur Auswahl ins Ende deiner 4040-Profile. Drucke nur eine Variante. Erprob
 
 **Lebensgefahr. Lass diesen Teil von einer Elektrofachkraft anschließen und prüfen.** Die Angaben hier ersetzen keine Prüfung.
 
-- Im hinteren Skirt sitzt eine Platte für eine einrastende C14-Kaltgerätebuchse mit Schalter und Sicherungsfach (Ausschnitt 48 × 27,5 mm) und ein Keystone-Modul. Vergleich den Ausschnitt vor dem Druck mit deiner Buchse.
+- Im hinteren Skirt sitzt eine Platte für eine einrastende C14-Kaltgerätebuchse mit Schalter und Sicherungsfach (Ausschnitt 48 × 27,5 mm). Vergleich den Ausschnitt vor dem Druck mit deiner Buchse.
 - L und N laufen über Schalter und Sicherung (10 A träge) zum Netzteil. Das LRS-600 nimmt bei 230 V bis zu 7,5 A auf, der Einschaltstrom ist deutlich höher.
 - Stell den Spannungswähler am LRS-600 auf **230 V**, bevor du es zum ersten Mal einschaltest.
 - PE geht an die Erdungsklemme des Netzteils **und** an den Aluminiumrahmen, die Türprofile und das Hitzeschild. Kratz die Eloxalschicht an den Anschlussstellen weg.

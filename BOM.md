@@ -106,7 +106,6 @@ All DXF files are 1:1 in millimetres with closed contours, seen from the outside
 | Fuse 5×20, 10 A slow-blow (+) | 1 + spare |
 | Mains cable C13, at least 3 × 1 mm² (+) | 1 |
 | Internal wire L / N / PE at least 1 mm², insulated 6.3 mm push-on terminals, ring terminals for PE (+) | 1 set |
-| Keystone module (for example RJ45 or USB) or blank (+) | 1 |
 | Feet Misumi C-30-RK-3215 | 4 |
 | Foam tape 3 mm (floor) / 1 mm (tophat ~1.6 m, door ~0.75 m, 5 mm wide) | ~1.3 m / ~2.4 m |
 
@@ -206,7 +205,7 @@ The quantity is also in the file name. Check orientation and supports in your sl
 | [`skirt/corner_top_plate_x4`](STL/skirt/corner_top_plate_x4.stl) | 4 | Skirt corner, top plate |
 | [`skirt/front_panel_x1`](STL/skirt/front_panel_x1.stl) | 1 | Front skirt, panel, 203.2 mm long |
 | [`skirt/rear_panel_power_inlet_x1`](STL/skirt/rear_panel_power_inlet_x1.stl) | 1 | Rear skirt, panel with opening for the mains inlet, 203.2 mm long |
-| [`skirt/power_inlet_x1`](STL/skirt/power_inlet_x1.stl) | 1 | Mains inlet plate: C14 socket 48 × 27.5 mm and one Keystone |
+| [`skirt/power_inlet_x1`](STL/skirt/power_inlet_x1.stl) | 1 | Mains inlet plate for the C14 socket, cutout 48 × 27.5 mm |
 | [`skirt/front_rear_strip_x2`](STL/skirt/front_rear_strip_x2.stl) | 2 | Front/rear skirt, top strip, 202.7 mm long |
 | [`skirt/front_insert_x1`](STL/skirt/front_insert_x1.stl) | 1 | Front skirt, insert |
 | [`skirt/rear_insert_x2`](STL/skirt/rear_insert_x2.stl) | 2 | Rear skirt, insert left and right |

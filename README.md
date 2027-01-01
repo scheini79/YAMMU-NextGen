@@ -86,7 +86,7 @@ Look into the end of your 4040 profiles to choose. Print only one option. Neithe
 
 **Danger to life. Have this part wired and checked by a qualified electrician.** These notes do not replace an inspection.
 
-- The rear skirt holds a plate for a snap-in C14 inlet with switch and fuse drawer (cutout 48 × 27.5 mm) and one Keystone module. Compare the cutout with your inlet before you print.
+- The rear skirt holds a plate for a snap-in C14 inlet with switch and fuse drawer (cutout 48 × 27.5 mm). Compare the cutout with your inlet before you print.
 - L and N run through the switch and fuse (10 A slow-blow) to the power supply. The LRS-600 draws up to 7.5 A at 230 V, the inrush current is much higher.
 - Set the voltage selector of the LRS-600 to your mains voltage (**230 V** in Europe) before you switch it on for the first time.
 - PE goes to the earth terminal of the power supply **and** to the aluminium frame, the door profiles and the heat shield. Scrape off the anodising at the contact points.

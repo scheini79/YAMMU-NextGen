@@ -106,7 +106,6 @@ Alle DXF-Dateien sind 1:1 in Millimetern mit geschlossenen Konturen, von außen 
 | Feinsicherung 5×20, 10 A träge (+) | 1 + Reserve |
 | Netzkabel C13, mind. 3 × 1 mm² (+) | 1 |
 | Innenleitung L / N / PE mind. 1 mm², isolierte Flachsteckhülsen 6,3 mm, Ringösen für PE (+) | 1 Satz |
-| Keystone-Modul (z. B. RJ45 oder USB) oder Blindeinsatz (+) | 1 |
 | Füße Misumi C-30-RK-3215 | 4 |
 | Schaumband 3 mm (Boden) / 1 mm (Tophat ~1,6 m, Tür ~0,75 m, 5 mm breit) | ~1,3 m / ~2,4 m |
 
@@ -206,7 +205,7 @@ Die Stückzahl steht auch im Dateinamen. Ausrichtung und Stützen im Slicer prü
 | [`skirt/corner_top_plate_x4`](STL/skirt/corner_top_plate_x4.stl) | 4 | Skirt-Ecke, Deckplatte |
 | [`skirt/front_panel_x1`](STL/skirt/front_panel_x1.stl) | 1 | Skirt vorn, Gitter, 203,2 mm lang |
 | [`skirt/rear_panel_power_inlet_x1`](STL/skirt/rear_panel_power_inlet_x1.stl) | 1 | Skirt hinten, Gitter mit Öffnung für den Netzeingang, 203,2 mm lang |
-| [`skirt/power_inlet_x1`](STL/skirt/power_inlet_x1.stl) | 1 | Netzeingang: C14-Buchse 48 × 27,5 mm und ein Keystone |
+| [`skirt/power_inlet_x1`](STL/skirt/power_inlet_x1.stl) | 1 | Netzeingang für die C14-Buchse, Ausschnitt 48 × 27,5 mm |
 | [`skirt/front_rear_strip_x2`](STL/skirt/front_rear_strip_x2.stl) | 2 | Skirt vorn/hinten, obere Leiste, 202,7 mm lang |
 | [`skirt/front_insert_x1`](STL/skirt/front_insert_x1.stl) | 1 | Skirt vorn, Einleger |
 | [`skirt/rear_insert_x2`](STL/skirt/rear_insert_x2.stl) | 2 | Skirt hinten, Einleger links und rechts |
