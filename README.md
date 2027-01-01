@@ -12,6 +12,8 @@ A four-spool, heated filament feeder and dry box for multi-material 3D printing.
 
 ## What is different from YAMMU
 
+All of these are shown in [Features in pictures](FEATURES.md).
+
 - **Four spools** instead of eight. Frame: 280 × 500 mm.
 - **Drive:** NEMA11 stepper with 24T/32T pulleys and a 108 mm GT2 belt instead of the brushless motor. Calculated loading speed is about 220 mm/s, see the [drive calculation](DRIVE.md).
 - **Rewinder:** two springs per spool.

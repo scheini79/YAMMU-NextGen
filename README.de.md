@@ -12,6 +12,8 @@ Ein beheizter Filament-Feeder mit Trockenbox für vier Spulen, gedacht für den 
 
 ## Unterschiede zu YAMMU
 
+Alle Änderungen zeigt die Seite [Die Änderungen in Bildern](FEATURES.de.md).
+
 - **Vier Spulen** statt acht. Rahmen: 280 × 500 mm.
 - **Antrieb:** NEMA11-Schrittmotor mit 24T/32T-Pulleys und 108-mm-GT2-Riemen statt des bürstenlosen Motors. Die gerechnete Ladegeschwindigkeit liegt bei etwa 220 mm/s, siehe [Berechnung des Antriebs](DRIVE.de.md).
 - **Rewinder:** zwei Federn pro Spule.
