@@ -31,7 +31,11 @@ The parts that differ from the original [YAMMU](https://github.com/Zergie/YAMMU)
 </tr>
 <tr>
 <td width="50%" align="center" valign="top"><img src="images/side_panel.png" alt="Side panel" width="335"><br><b>Side panel</b><br>Double pane in a printed frame, held by two magnet catches.</td>
-<td width="50%" align="center" valign="top"><img src="images/bottom.png" alt="Floor" width="372"><br><b>Floor</b><br>16 mm polycarbonate twin-wall sheet with foam tape and a cable passage (orange), resting on the DIN rail hangers.</td>
+<td width="50%" align="center" valign="top"><img src="images/bottom.png" alt="Floor" width="372"><br><b>Floor (standard)</b><br>16 mm polycarbonate twin-wall sheet with foam tape and a cable passage (orange), resting on the DIN rail hangers.</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="images/floor_printed.png" alt="Printed floor (alternative)" width="356"><br><b>Printed floor (alternative)</b><br>Two ABS halves with tongue and groove, 16 mm thick and printed with low infill.</td>
+<td width="50%" align="center" valign="top"><img src="images/floor_double_pane.png" alt="Double-pane floor (alternative)" width="289"><br><b>Double-pane floor (alternative)</b><br>Two 3 mm sheets with two printed 10 mm frames between them. The foam tape holds the stack together.</td>
 </tr>
 </table>
 

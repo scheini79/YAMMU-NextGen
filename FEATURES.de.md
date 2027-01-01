@@ -31,7 +31,11 @@ Die Teile, die sich vom originalen [YAMMU](https://github.com/Zergie/YAMMU) unte
 </tr>
 <tr>
 <td width="50%" align="center" valign="top"><img src="images/side_panel.png" alt="Seitenpanel" width="335"><br><b>Seitenpanel</b><br>Doppelscheibe im gedruckten Rahmen, gehalten von zwei Magnetschnappern.</td>
-<td width="50%" align="center" valign="top"><img src="images/bottom.png" alt="Boden" width="372"><br><b>Boden</b><br>16-mm-Stegplatte aus Polycarbonat mit Schaumband und Kabeldurchlass (orange), sie liegt auf den Haltern der DIN-Schienen.</td>
+<td width="50%" align="center" valign="top"><img src="images/bottom.png" alt="Boden" width="372"><br><b>Boden (Standard)</b><br>16-mm-Stegplatte aus Polycarbonat mit Schaumband und Kabeldurchlass (orange), sie liegt auf den Haltern der DIN-Schienen.</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="images/floor_printed.png" alt="Gedruckter Boden (Alternative)" width="356"><br><b>Gedruckter Boden (Alternative)</b><br>Zwei ABS-Hälften mit Nut und Feder, 16 mm dick und mit geringer Füllung gedruckt.</td>
+<td width="50%" align="center" valign="top"><img src="images/floor_double_pane.png" alt="Doppelscheibe (Alternative)" width="289"><br><b>Doppelscheibe (Alternative)</b><br>Zwei 3-mm-Scheiben mit zwei gedruckten 10-mm-Rahmen dazwischen. Das Schaumband hält den Stapel zusammen.</td>
 </tr>
 </table>
 
