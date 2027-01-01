@@ -19,14 +19,17 @@ Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Lä
 
 | Teil | Anzahl | Maß (mm) | Material |
 |---|---|---|---|
-| Seiten, innen + außen | 4 | 408,5 × 275,5 × 3 | Acryl |
-| Rückwand außen | 1 | 213,5 × 188,5 × 3 | Acryl |
-| Rückwand innen | 1 | 213,5 × 188,5 × 3 | **Polycarbonat** (neben der Heizung) |
-| Tür, innen + außen | 2 | 235 × 147 × 2 | Acryl |
-| Tophat außen | 1 | 462 × 242 × 3, 10 Senklöcher M3 | Acryl |
-| Tophat innen | 1 | 436 × 216 × 3, Ausschnitt an der Vorderkante 41 breit × 28,4 tief, 54 ab linker Kante; bei den Nutmagneten zusätzlich eine Kerbe 13,2 breit × 4,1 tief, 101,4 ab linker Kante | **Polycarbonat** (im Heizluftstrahl) |
-| Boden | 1 | 416 × 196 × 16, Ausschnitt an der Hinterkante 34,4 breit × 30,8 tief, 12,3 ab rechter Kante | Polycarbonat-Stegplatte |
+| Seiten außen | 2 | 408,5 × 275,5 × 3 ([DXF](DXF/side_outer_x2_acrylic_3mm.dxf)) | Acryl |
+| Seiten innen | 2 | 408,5 × 275,5 × 3, 4 Löcher Ø4 für die Schließbleche, links/rechts gespiegelt: eine umdrehen ([DXF](DXF/side_inner_x2_acrylic_3mm.dxf)) | Acryl |
+| Rückwand außen | 1 | 213,5 × 188,5 × 3 ([DXF](DXF/rear_outer_x1_acrylic_3mm.dxf)) | Acryl |
+| Rückwand innen | 1 | 213,5 × 188,5 × 3, 4 Löcher Ø4 für die Schließbleche ([DXF](DXF/rear_inner_x1_polycarbonate_3mm.dxf)) | **Polycarbonat** (neben der Heizung) |
+| Tür, innen + außen | 2 | 235 × 147 × 2 ([DXF](DXF/door_x2_acrylic_2mm.dxf)) | Acryl |
+| Tophat außen | 1 | 462 × 242 × 3, 10 Senklöcher M3 ([DXF](DXF/tophat_outer_x1_acrylic_3mm.dxf)) | Acryl |
+| Tophat innen | 1 | 436 × 216 × 3, Ausschnitt an der Vorderkante 41 breit × 28,4 tief, 54 ab linker Kante; bei den Nutmagneten zusätzlich eine Kerbe 13,2 breit × 4,1 tief, 101,4 ab linker Kante ([DXF Standard](DXF/tophat_inner_x1_polycarbonate_3mm.dxf), [DXF Nutmagnete](DXF/tophat_inner_slot_magnets_x1_polycarbonate_3mm.dxf)) | **Polycarbonat** (im Heizluftstrahl) |
+| Boden | 1 | 416 × 196 × 16, Ausschnitt an der Hinterkante 34,4 breit × 30,8 tief, 12,3 ab rechter Kante ([DXF](DXF/floor_x1_multiwall_pc_16mm.dxf)) | Polycarbonat-Stegplatte |
 | Hitzeschild | 1 | 172 × 84 × 1 ([DXF](DXF/heat_shield_alu_1mm.dxf)) | Aluminium |
+
+Alle DXF-Dateien sind 1:1 in Millimetern mit geschlossenen Konturen, von außen bzw. von oben gesehen. Layer `CUT` ist der Durchschnitt, Layer `COUNTERSINK` der Außendurchmesser der Senkungen (90°, von oben). Die Konturen sind Fertigmaße ohne Schnittbreite. Innenecken dürfen einen Radius bis 1,5 mm behalten.
 
 ## Schrauben, Muttern, Einsätze
 
@@ -40,7 +43,7 @@ Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Lä
 | M5-Nutenstein | 27 | Türschnapper 4, Lüfter 2, Trockenmittelfach 2, Sensor 1; (+) Schublade 4, Heizung 2, Blende 2, Panel-Schnapper 10 |
 | M5-Einsatz | 2 | Blende, Schnapper hinten unten |
 | M5-Gewindestange 185 mm / Mutter | 4 / 8 | Schublade |
-| M4×35 + Mutter | 4 | Umluftlüfter |
+| M3×30 Zylinderkopf + Scheibe M3 (+) | 4 | Umluftlüfter |
 | M4×16 Linsenkopf | 2 | Schublade |
 | M4×8 + Mutter (+) | 8 | Schienen an Supports |
 | M4×6 Zylinderkopf | 4 | Netzteil |
@@ -56,7 +59,7 @@ Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Lä
 | M3×6 Senkkopf | 19 | Tophat-Scheibe 10, Tophat-Magnete 8, Antrieb 1 |
 | M3×8 selbstschneidend (+) | 28 | Magnetschnapper 16, Schließbleche der Panels 12 (Länge prüfen) |
 | M3-Nutenstein | 6 | Schublade 2, Schließbleche Tür 4 (+) |
-| M3-Einsatz | 26 | Tophat 18, mittlere Supports 4, Kugelgelenk 2, Kabeldurchlass 2 |
+| M3-Einsatz | 30 | Tophat 18, mittlere Supports 4, Umluftlüfter 4, Kugelgelenk 2, Kabeldurchlass 2 |
 | M2,5×6 | 4 | Motor |
 | M2×20 / M2×8 | 1 / 3 | Splitter, Latch |
 | M2×8 Blechschraube | 4 | Servos |
@@ -146,7 +149,7 @@ Die Stückzahl steht auch im Dateinamen. Ausrichtung und Stützen im Slicer prü
 | [`skirt/spacer_side_a_x2`](STL/skirt/spacer_side_a_x2.stl) | 2 | Skirt-Abstandshalter, 207,8 mm (vorn links, hinten rechts) |
 | [`skirt/spacer_side_b_x2`](STL/skirt/spacer_side_b_x2.stl) | 2 | Skirt-Abstandshalter, 207,8 mm (hinten links, vorn rechts) |
 | [`skirt/spacer_front_rear_x2`](STL/skirt/spacer_front_rear_x2.stl) | 2 | Skirt-Abstandshalter |
-| [`climate/fan_mount_60mm_x1`](STL/climate/fan_mount_60mm_x1.stl) | 1 | Halter für den Umluftlüfter |
+| [`climate/fan_mount_60mm_x1`](STL/climate/fan_mount_60mm_x1.stl) | 1 | Halter für den Umluftlüfter, 4 M3-Einsätze auf der lüfterabgewandten Seite |
 | [`climate/desiccant_box_x1`](STL/climate/desiccant_box_x1.stl) | 1 | Trockenmittelfach, ~100 ml |
 | [`climate/silica_cassette_x1`](STL/climate/silica_cassette_x1.stl) | 1 | Kassette für lose Silika-Kugeln, ~70 ml |
 | [`climate/silica_cassette_cap_x1`](STL/climate/silica_cassette_cap_x1.stl) | 1 | Einrastender Deckel für die Kassette |
@@ -215,7 +218,7 @@ Ersetzt die vier Magnetstopfen im 4040 durch sechs Magnetpunkte auf den oberen N
 | [`tophat/alternative_slot_magnets/center_rear_x1`](STL/tophat/alternative_slot_magnets/center_rear_x1.stl) | 1 | Mitte hinten |
 | [`tophat/alternative_slot_magnets/slot_magnet_seat_x6`](STL/tophat/alternative_slot_magnets/slot_magnet_seat_x6.stl) | 6 | Magnetsitz für die Profilnut |
 
-Abweichende Kaufteile gegenüber den Listen oben: Magnet 8×3 mit Senkloch 12 statt 8, M3×6 Senkkopf 17 statt 19, M3-Einsatz 24 statt 26, zusätzlich 6 × M3×8 Senkkopf und 6 × M3-Nutenstein.
+Abweichende Kaufteile gegenüber den Listen oben: Magnet 8×3 mit Senkloch 12 statt 8, M3×6 Senkkopf 17 statt 19, M3-Einsatz 28 statt 30, zusätzlich 6 × M3×8 Senkkopf und 6 × M3-Nutenstein.
 
 ## Druckteile aus dem originalen YAMMU
 

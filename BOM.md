@@ -19,14 +19,17 @@ Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check
 
 | Part | Qty | Size (mm) | Material |
 |---|---|---|---|
-| Sides, inner + outer | 4 | 408.5 × 275.5 × 3 | Acrylic |
-| Rear, outer | 1 | 213.5 × 188.5 × 3 | Acrylic |
-| Rear, inner | 1 | 213.5 × 188.5 × 3 | **Polycarbonate** (next to the heater) |
-| Door, inner + outer | 2 | 235 × 147 × 2 | Acrylic |
-| Tophat, outer | 1 | 462 × 242 × 3, 10 countersunk M3 holes | Acrylic |
-| Tophat, inner | 1 | 436 × 216 × 3, cut-out in the front edge 41 wide × 28.4 deep, 54 from the left edge; for the slot magnets also a notch 13.2 wide × 4.1 deep, 101.4 from the left edge | **Polycarbonate** (in the hot air stream) |
-| Floor | 1 | 416 × 196 × 16, cut-out in the rear edge 34.4 wide × 30.8 deep, 12.3 from the right edge | Multiwall polycarbonate |
+| Sides, outer | 2 | 408.5 × 275.5 × 3 ([DXF](DXF/side_outer_x2_acrylic_3mm.dxf)) | Acrylic |
+| Sides, inner | 2 | 408.5 × 275.5 × 3, 4 holes Ø4 for the strike plates, mirrored left/right: turn one over ([DXF](DXF/side_inner_x2_acrylic_3mm.dxf)) | Acrylic |
+| Rear, outer | 1 | 213.5 × 188.5 × 3 ([DXF](DXF/rear_outer_x1_acrylic_3mm.dxf)) | Acrylic |
+| Rear, inner | 1 | 213.5 × 188.5 × 3, 4 holes Ø4 for the strike plates ([DXF](DXF/rear_inner_x1_polycarbonate_3mm.dxf)) | **Polycarbonate** (next to the heater) |
+| Door, inner + outer | 2 | 235 × 147 × 2 ([DXF](DXF/door_x2_acrylic_2mm.dxf)) | Acrylic |
+| Tophat, outer | 1 | 462 × 242 × 3, 10 countersunk M3 holes ([DXF](DXF/tophat_outer_x1_acrylic_3mm.dxf)) | Acrylic |
+| Tophat, inner | 1 | 436 × 216 × 3, cut-out in the front edge 41 wide × 28.4 deep, 54 from the left edge; for the slot magnets also a notch 13.2 wide × 4.1 deep, 101.4 from the left edge ([DXF standard](DXF/tophat_inner_x1_polycarbonate_3mm.dxf), [DXF slot magnets](DXF/tophat_inner_slot_magnets_x1_polycarbonate_3mm.dxf)) | **Polycarbonate** (in the hot air stream) |
+| Floor | 1 | 416 × 196 × 16, cut-out in the rear edge 34.4 wide × 30.8 deep, 12.3 from the right edge ([DXF](DXF/floor_x1_multiwall_pc_16mm.dxf)) | Multiwall polycarbonate |
 | Heat shield | 1 | 172 × 84 × 1 ([DXF](DXF/heat_shield_alu_1mm.dxf)) | Aluminium |
+
+All DXF files are 1:1 in millimetres with closed contours, seen from the outside or from above. Layer `CUT` is the through cut, layer `COUNTERSINK` the outer diameter of the countersinks (90°, from above). Contours are the finished size without kerf. Inner corners may keep a radius of up to 1.5 mm.
 
 ## Screws, nuts and inserts
 
@@ -40,7 +43,7 @@ Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check
 | M5 T-nut | 27 | Door catches 4, fan 2, desiccant box 2, sensor 1; (+) drawer 4, heater 2, rear panel 2, panel catches 10 |
 | M5 heat-set insert | 2 | Rear panel, lower rear catch |
 | M5 threaded rod 185 mm / nut | 4 / 8 | Drawer |
-| M4×35 + nut | 4 | Circulation fan |
+| M3×30 socket head + M3 washer (+) | 4 | Circulation fan |
 | M4×16 button head | 2 | Drawer |
 | M4×8 + nut (+) | 8 | Slides to supports |
 | M4×6 socket head | 4 | Power supply |
@@ -56,7 +59,7 @@ Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check
 | M3×6 countersunk | 19 | Tophat pane 10, tophat magnets 8, drive 1 |
 | M3×8 self-tapping (+) | 28 | Magnet catches 16, panel strike plates 12 (check length) |
 | M3 T-nut | 6 | Drawer 2, door strike plates 4 (+) |
-| M3 heat-set insert | 26 | Tophat 18, middle supports 4, ball joint 2, cable passage 2 |
+| M3 heat-set insert | 30 | Tophat 18, middle supports 4, circulation fan 4, ball joint 2, cable passage 2 |
 | M2.5×6 | 4 | Motor |
 | M2×20 / M2×8 | 1 / 3 | Splitter, latch |
 | M2×8 self-tapping | 4 | Servos |
@@ -146,7 +149,7 @@ The quantity is also in the file name. Check orientation and supports in your sl
 | [`skirt/spacer_side_a_x2`](STL/skirt/spacer_side_a_x2.stl) | 2 | Skirt spacer, 207.8 mm (front left, rear right) |
 | [`skirt/spacer_side_b_x2`](STL/skirt/spacer_side_b_x2.stl) | 2 | Skirt spacer, 207.8 mm (rear left, front right) |
 | [`skirt/spacer_front_rear_x2`](STL/skirt/spacer_front_rear_x2.stl) | 2 | Skirt spacer |
-| [`climate/fan_mount_60mm_x1`](STL/climate/fan_mount_60mm_x1.stl) | 1 | Circulation fan mount |
+| [`climate/fan_mount_60mm_x1`](STL/climate/fan_mount_60mm_x1.stl) | 1 | Circulation fan mount, 4 M3 inserts on the side facing away from the fan |
 | [`climate/desiccant_box_x1`](STL/climate/desiccant_box_x1.stl) | 1 | Desiccant box, ~100 ml |
 | [`climate/silica_cassette_x1`](STL/climate/silica_cassette_x1.stl) | 1 | Cassette for loose silica beads, ~70 ml |
 | [`climate/silica_cassette_cap_x1`](STL/climate/silica_cassette_cap_x1.stl) | 1 | Snap-in cap for the cassette |
@@ -215,7 +218,7 @@ Replaces the four magnet plugs in the 4040 with six magnet points on the top slo
 | [`tophat/alternative_slot_magnets/center_rear_x1`](STL/tophat/alternative_slot_magnets/center_rear_x1.stl) | 1 | Rear centre |
 | [`tophat/alternative_slot_magnets/slot_magnet_seat_x6`](STL/tophat/alternative_slot_magnets/slot_magnet_seat_x6.stl) | 6 | Magnet seat for the profile slot |
 
-Purchased parts that differ from the lists above: 12 instead of 8 magnets 8×3 with countersunk hole, 17 instead of 19 M3×6 countersunk, 24 instead of 26 M3 heat-set inserts, plus 6 × M3×8 countersunk and 6 × M3 T-nut.
+Purchased parts that differ from the lists above: 12 instead of 8 magnets 8×3 with countersunk hole, 17 instead of 19 M3×6 countersunk, 28 instead of 30 M3 heat-set inserts, plus 6 × M3×8 countersunk and 6 × M3 T-nut.
 
 ## Printed parts from the original YAMMU
 

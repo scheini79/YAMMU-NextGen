@@ -26,7 +26,7 @@ A four-spool, heated filament feeder and dry box for multi-material 3D printing.
 |---|---|
 | [STL](STL) | New and modified printed parts |
 | [CAD](CAD) | STEP files of the new and modified assemblies |
-| [DXF](DXF) | Heat shield, 1:1 |
+| [DXF](DXF) | All panes, floor sheet and heat shield, 1:1 |
 | [BOM.md](BOM.md) | Profiles, panes, screws, purchased and printed parts |
 | [DRIVE.md](DRIVE.md) | Motor, pulley, belt and speed calculation |
 
@@ -70,6 +70,7 @@ Look into the end of your 4040 profiles to choose. Print only one option. Neithe
 
 ## Assembly notes
 
+- Print the rear `connection_panel` upside down, with the top face and its ledge on the bed, and the `fan_mount` with the fan side on the bed. The files are already oriented and designed for printing without supports. Not test-printed yet. The connection panel and the intake slider were changed together on 2027-01-01. Do not combine either of them with an older version of the other.
 - Push the intake and exhaust sliders into their slots **before** you mount the rear panel and join the tophat parts.
 - Fill the silica cassette with loose beads of 2 mm or larger. To remove it, take off the rear panel, lift the cassette 30 mm by its ledge and pull it out. Pour the beads out before drying them in an oven; the cassette itself is not heat-proof.
 - Drill the shaft bore in the `middle_support` parts to 8.2 mm.

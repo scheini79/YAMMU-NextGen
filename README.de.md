@@ -26,7 +26,7 @@ Ein beheizter Filament-Feeder mit Trockenbox für vier Spulen, gedacht für den 
 |---|---|
 | [STL](STL) | Neue und geänderte Druckteile |
 | [CAD](CAD) | STEP-Dateien der neuen und geänderten Baugruppen |
-| [DXF](DXF) | Hitzeschild, 1:1 |
+| [DXF](DXF) | Alle Scheiben, Bodenplatte und Hitzeschild, 1:1 |
 | [BOM.de.md](BOM.de.md) | Profile, Scheiben, Schrauben, Kauf- und Druckteile |
 | [DRIVE.de.md](DRIVE.de.md) | Berechnung von Motor, Riemenscheiben, Riemen und Geschwindigkeit |
 
@@ -70,6 +70,7 @@ Schau zur Auswahl ins Ende deiner 4040-Profile. Drucke nur eine Variante. Erprob
 
 ## Hinweise zum Zusammenbau
 
+- Drucke die hintere Anschlussblende (`connection_panel`) kopfüber, mit der Oberseite und dem Absatz auf dem Bett, und den Lüfterhalter (`fan_mount`) mit der Lüfterseite aufs Bett. Die Dateien liegen schon richtig und sind für den Druck ohne Stützen ausgelegt. Noch nicht probegedruckt. Anschlussblende und Zuluftschieber wurden am 01.01.2027 gemeinsam geändert, ältere Versionen passen nicht dazu.
 - Schiebe die Schieber für Zu- und Abluft in ihre Nuten, **bevor** du die Blende montierst und die Tophat-Teile fügst.
 - Die Silika-Kassette mit losen Kugeln ab 2 mm füllen. Zum Entnehmen das Rückpanel abnehmen, die Kassette an der Griffleiste 30 mm anheben und nach hinten herausziehen. Die Kugeln zum Trocknen im Ofen ausschütten, die Kassette selbst ist nicht ofenfest.
 - Bohre die Wellenbohrung in den `middle_support`-Teilen auf 8,2 mm auf.
