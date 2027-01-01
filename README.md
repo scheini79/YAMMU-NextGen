@@ -35,7 +35,7 @@ Unmodified parts come from the original YAMMU repository. The [BOM](BOM.md) list
 ## Before you print or buy
 
 1. Print `door_seal_test_30mm_tpu` and `ball_joint_oring_x1` first. Both depend on your printer's tolerances.
-2. Check that your 4040 profiles are hollow inside (a cross with 12 mm wide arms, otherwise the magnet plugs do not fit), and measure the thickness of the drawer slides (12.7 mm) and the hole spacing of the magnet catches (39 mm, strike plate 34 mm).
+2. Check that your 4040 profiles are hollow inside (a cross with 12 mm wide arms, otherwise the magnet plugs do not fit and you need the [slot magnet alternative](BOM.md#alternative-tophat-magnets-in-the-profile-slots)), and measure the thickness of the drawer slides (12.7 mm) and the hole spacing of the magnet catches (39 mm, strike plate 34 mm).
 3. Measure the heater core before you print the heater case.
 4. Build and test one spool position before you print all four. The rewinder spring limits the unloading speed.
 
@@ -45,6 +45,8 @@ Use ABS or ASA for parts inside the heated chamber. The expected chamber tempera
 
 - Push the intake and exhaust sliders into their slots **before** you mount the rear panel and join the tophat parts.
 - The inner tophat pane lies loose on a ledge. Six TPU clamps hold it once the outer pane is screwed down. No glue is needed.
+- The countersunk sides of the tophat magnets face each other, so the frame and the tophat need magnets of opposite polarity. Check this **before** you screw them in, and tighten gently, magnets are brittle.
+- Slot magnet alternative only: put three M3 T-nuts in the outer top slot of each long 4020. Each one holds a printed seat and an 8×3 magnet with an M3×10 screw. To line them up, leave the screws just loose enough to slide, put the tophat on, lift it off carefully and then tighten.
 - Fill the silica cassette with loose beads of 2 mm or larger. To remove it, take off the rear panel, lift the cassette 30 mm by its ledge and pull it out. Pour the beads out before drying them in an oven; the cassette itself is not heat-proof.
 - Drill the shaft bore in the `middle_support` parts to 8.2 mm.
 - Countersink the holes of the door strike plates to Ø6 × 90°.
@@ -99,13 +101,13 @@ gear_homing_speed: 80
 
 This project is released under the [GNU GPL v3](LICENSE), except for the parts listed with another license.
 
-> **Tophat: non-commercial use only.** The files in `STL/tophat` and `CAD/tophat.step` are not under the GPL. They go back to a design by Annex Engineering and are shared under the [Annex license](LICENSES/ANNEX-EULA.md). You may not sell these parts without permission from Annex Engineering.
+> **Tophat: non-commercial use only.** The files in `STL/tophat` and `CAD/tophat*.step` are not under the GPL. They go back to a design by Annex Engineering and are shared under the [Annex license](LICENSES/ANNEX-EULA.md). You may not sell these parts without permission from Annex Engineering.
 
 | Source | Used for | License |
 |---|---|---|
 | [YAMMU](https://github.com/Zergie/YAMMU) by Zergie | Base design | GPL v3 |
 | [Stronger Compact Spool Auto-Rewinder](https://www.printables.com/model/784434-stronger-compact-spool-auto-rewinder) by rans_1668459 | `STL/rewinder`, `CAD/rewinder_*` (modified) | [GPL v2](LICENSES/GPL-2.0.txt), as stated by YAMMU |
-| [Gasherbrum K3](https://github.com/Annex-Engineering/Gasherbrum-K3) by [Annex Engineering](https://github.com/Annex-Engineering), via [Pandora's Summit](https://github.com/ruiqimao/VoronStuff/tree/main/Pandoras_Summit) by ruiqimao | `STL/tophat`, `CAD/tophat.step` (modified) | [Annex license](LICENSES/ANNEX-EULA.md), non-commercial |
+| [Gasherbrum K3](https://github.com/Annex-Engineering/Gasherbrum-K3) by [Annex Engineering](https://github.com/Annex-Engineering), via [Pandora's Summit](https://github.com/ruiqimao/VoronStuff/tree/main/Pandoras_Summit) by ruiqimao | `STL/tophat`, `CAD/tophat*.step` (modified) | [Annex license](LICENSES/ANNEX-EULA.md), non-commercial |
 | [DoomCube 2](https://github.com/FrankenVoron/DoomCube-2) by FrankenVoron | Skirt (modified), door handle | GPL v3 |
 | [Tip-In Magnetic Panels](https://github.com/FrankenVoron/DoomCube-2/tree/main/Mods/KayosMaker/Tip_In_Magnetic_Panels) by KayosMaker, in the [thinner version](https://github.com/jmeier5261/Voron_Mods/tree/main/Thinner%20Tip%20In%20Doom%20Panels) by jmeier5261 | Side and rear panel frames (modified) | GPL v3 |
 | [Bowden Guide with 360° Print-in-Place Joint](https://www.printables.com/model/301503) by Dennis Bauer | PTFE exit (modified) | GPL v3 |

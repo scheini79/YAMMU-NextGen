@@ -75,7 +75,7 @@ Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check
 | Drive gear with idler gear | 4 sets |
 | Latch servo | 2 |
 | Rewinder spring 0.1 × 4.5 × ~1170 mm / separator disc 0.3 mm | 8 / 4 |
-| Magnet 6×2 / magnet 8×3 with countersunk hole | 8 / 8 |
+| Magnet 6×2 / magnet 8×3 with countersunk hole (M3), half with the north pole and half with the south pole on the countersunk side | 8 / 8 |
 | Magnet catch 46×16×12 with strike plate | 8 |
 | ECAS04 | 5 (4 drive, 1 splitter) |
 | O-ring 4×1.5 (NBR or silicone) | 1 + spare |
@@ -200,6 +200,20 @@ The quantity is also in the file name. Check orientation and supports in your sl
 | [`skirt/side_strip_center_x2`](STL/skirt/side_strip_center_x2.stl) | 2 | Side skirt, centre strip |
 | [`skirt/side_insert_end_x4`](STL/skirt/side_insert_end_x4.stl) | 4 | Side skirt, end insert |
 | [`skirt/side_insert_center_x2`](STL/skirt/side_insert_center_x2.stl) | 2 | Side skirt, centre insert |
+
+### Alternative: tophat magnets in the profile slots
+
+Replaces the four magnet plugs in the 4040 with six magnet points on the outer top slot of the long 4020 profiles. Useful if your 4040 has no cross-shaped cavity. The four side parts from this folder then replace the side parts from `tophat/`; all other tophat parts stay the same. CAD: `CAD/tophat_alternative_slot_magnets.step`.
+
+| File | Qty | Part |
+|---|---|---|
+| [`tophat/alternative_slot_magnets/side_left_front_x1`](STL/tophat/alternative_slot_magnets/side_left_front_x1.stl) | 1 | Left side part, front |
+| [`tophat/alternative_slot_magnets/side_left_rear_x1`](STL/tophat/alternative_slot_magnets/side_left_rear_x1.stl) | 1 | Left side part, rear |
+| [`tophat/alternative_slot_magnets/side_right_front_x1`](STL/tophat/alternative_slot_magnets/side_right_front_x1.stl) | 1 | Right side part, front |
+| [`tophat/alternative_slot_magnets/side_right_rear_x1`](STL/tophat/alternative_slot_magnets/side_right_rear_x1.stl) | 1 | Right side part, rear |
+| [`tophat/alternative_slot_magnets/slot_magnet_seat_x6`](STL/tophat/alternative_slot_magnets/slot_magnet_seat_x6.stl) | 6 | Magnet seat for the profile slot |
+
+Purchased parts that differ from the lists above: 12 instead of 8 magnets 8×3 with countersunk hole, 17 instead of 19 M3×6 countersunk, 24 instead of 26 M3 heat-set inserts, plus 6 × M3×10 countersunk and 6 × M3 T-nut.
 
 ## Printed parts from the original YAMMU
 

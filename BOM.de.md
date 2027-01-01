@@ -75,7 +75,7 @@ Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Lä
 | Antriebsrad mit Gegenrad | 4 Sätze |
 | Latch-Servo | 2 |
 | Rewinder-Feder 0,1 × 4,5 × ~1170 mm / Trennscheibe 0,3 mm | 8 / 4 |
-| Magnet 6×2 / Magnet 8×3 mit Senkloch | 8 / 8 |
+| Magnet 6×2 / Magnet 8×3 mit Senkloch (M3), die Hälfte mit Nordpol, die Hälfte mit Südpol auf der Senkseite | 8 / 8 |
 | Magnetschnapper 46×16×12 mit Schließblech | 8 |
 | ECAS04 | 5 (4 Antrieb, 1 Splitter) |
 | O-Ring 4×1,5 (NBR oder Silikon) | 1 + Reserve |
@@ -200,6 +200,20 @@ Die Stückzahl steht auch im Dateinamen. Ausrichtung und Stützen im Slicer prü
 | [`skirt/side_strip_center_x2`](STL/skirt/side_strip_center_x2.stl) | 2 | Skirt Seite, Leiste Mitte |
 | [`skirt/side_insert_end_x4`](STL/skirt/side_insert_end_x4.stl) | 4 | Skirt Seite, Einleger außen |
 | [`skirt/side_insert_center_x2`](STL/skirt/side_insert_center_x2.stl) | 2 | Skirt Seite, Einleger Mitte |
+
+### Alternative: Tophat-Magnete in den Profilnuten
+
+Ersetzt die vier Magnetstopfen im 4040 durch sechs Magnetpunkte auf der äußeren oberen Nut der langen 4020. Sinnvoll, wenn dein 4040 innen keinen Kreuz-Hohlraum hat. Die vier Seitenteile aus diesem Ordner ersetzen dann die Seitenteile aus `tophat/`, die übrigen Tophat-Teile bleiben gleich. CAD: `CAD/tophat_alternative_slot_magnets.step`.
+
+| Datei | Anzahl | Teil |
+|---|---|---|
+| [`tophat/alternative_slot_magnets/side_left_front_x1`](STL/tophat/alternative_slot_magnets/side_left_front_x1.stl) | 1 | Seitenteil links vorn |
+| [`tophat/alternative_slot_magnets/side_left_rear_x1`](STL/tophat/alternative_slot_magnets/side_left_rear_x1.stl) | 1 | Seitenteil links hinten |
+| [`tophat/alternative_slot_magnets/side_right_front_x1`](STL/tophat/alternative_slot_magnets/side_right_front_x1.stl) | 1 | Seitenteil rechts vorn |
+| [`tophat/alternative_slot_magnets/side_right_rear_x1`](STL/tophat/alternative_slot_magnets/side_right_rear_x1.stl) | 1 | Seitenteil rechts hinten |
+| [`tophat/alternative_slot_magnets/slot_magnet_seat_x6`](STL/tophat/alternative_slot_magnets/slot_magnet_seat_x6.stl) | 6 | Magnetsitz für die Profilnut |
+
+Abweichende Kaufteile gegenüber den Listen oben: Magnet 8×3 mit Senkloch 12 statt 8, M3×6 Senkkopf 17 statt 19, M3-Einsatz 24 statt 26, zusätzlich 6 × M3×10 Senkkopf und 6 × M3-Nutenstein.
 
 ## Druckteile aus dem originalen YAMMU
 

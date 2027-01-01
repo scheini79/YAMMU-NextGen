@@ -35,7 +35,7 @@ Unveränderte Teile kommen aus dem originalen YAMMU-Repository. In der [Stückli
 ## Vor dem Drucken und Kaufen
 
 1. Drucke zuerst `door_seal_test_30mm_tpu` und `ball_joint_oring_x1`. Bei beiden hängt die Passung von deinem Drucker ab.
-2. Prüfe, ob deine 4040-Profile innen hohl sind (Kreuz mit 12 mm breiten Armen, sonst passen die Magnetstopfen nicht), und miss die Dicke der Schubladenschienen (12,7 mm) und die Lochabstände der Magnetschnapper (39 mm, Schließblech 34 mm).
+2. Prüfe, ob deine 4040-Profile innen hohl sind (Kreuz mit 12 mm breiten Armen, sonst passen die Magnetstopfen nicht und du brauchst die [Alternative mit Nutmagneten](BOM.de.md#alternative-tophat-magnete-in-den-profilnuten)), und miss die Dicke der Schubladenschienen (12,7 mm) und die Lochabstände der Magnetschnapper (39 mm, Schließblech 34 mm).
 3. Miss den Heizkern, bevor du das Heizungsgehäuse druckst.
 4. Baue und teste zuerst einen Spulenplatz, bevor du alles viermal druckst. Die Rewinder-Feder begrenzt das Entladetempo.
 
@@ -45,6 +45,8 @@ Nimm für Teile im beheizten Innenraum ABS oder ASA. Erwartet werden dort 55–6
 
 - Schiebe die Schieber für Zu- und Abluft in ihre Nuten, **bevor** du die Blende montierst und die Tophat-Teile fügst.
 - Die innere Tophat-Scheibe liegt lose auf einer Kante. Sechs TPU-Niederhalter klemmen sie, sobald die äußere Scheibe verschraubt ist. Geklebt wird nichts.
+- Die Senkseiten der Tophat-Magnete zeigen zueinander, Rahmen und Tophat brauchen also entgegengesetzt gepolte Magnete. Prüfe das **vor** dem Einschrauben und zieh nur leicht an, Magnete sind spröde.
+- Nur bei der Alternative mit Nutmagneten: Auf die äußere obere Nut jedes langen 4020 kommen drei M3-Nutensteine, darauf je ein gedruckter Sitz und ein Magnet 8×3 mit M3×10. Zum Ausrichten die Schrauben nur so weit anziehen, dass sie sich noch schieben lassen, Tophat aufsetzen, vorsichtig abheben und dann festziehen.
 - Die Silika-Kassette mit losen Kugeln ab 2 mm füllen. Zum Entnehmen das Rückpanel abnehmen, die Kassette an der Griffleiste 30 mm anheben und nach hinten herausziehen. Die Kugeln zum Trocknen im Ofen ausschütten, die Kassette selbst ist nicht ofenfest.
 - Bohre die Wellenbohrung in den `middle_support`-Teilen auf 8,2 mm auf.
 - Senke die Löcher der Tür-Schließbleche auf Ø6 × 90° an.
@@ -99,13 +101,13 @@ gear_homing_speed: 80
 
 Das Projekt steht unter der [GNU GPL v3](LICENSE), ausgenommen Teile, für die unten eine andere Lizenz genannt ist.
 
-> **Tophat: nur nicht-kommerzielle Nutzung.** Die Dateien in `STL/tophat` und `CAD/tophat.step` stehen nicht unter der GPL. Sie gehen auf eine Konstruktion von Annex Engineering zurück und werden unter der [Annex-Lizenz](LICENSES/ANNEX-EULA.md) weitergegeben. Ohne Erlaubnis von Annex Engineering dürfen diese Teile nicht verkauft werden.
+> **Tophat: nur nicht-kommerzielle Nutzung.** Die Dateien in `STL/tophat` und `CAD/tophat*.step` stehen nicht unter der GPL. Sie gehen auf eine Konstruktion von Annex Engineering zurück und werden unter der [Annex-Lizenz](LICENSES/ANNEX-EULA.md) weitergegeben. Ohne Erlaubnis von Annex Engineering dürfen diese Teile nicht verkauft werden.
 
 | Quelle | Verwendet für | Lizenz |
 |---|---|---|
 | [YAMMU](https://github.com/Zergie/YAMMU) von Zergie | Grundkonstruktion | GPL v3 |
 | [Stronger Compact Spool Auto-Rewinder](https://www.printables.com/model/784434-stronger-compact-spool-auto-rewinder) von rans_1668459 | `STL/rewinder`, `CAD/rewinder_*` (geändert) | [GPL v2](LICENSES/GPL-2.0.txt), laut Angabe bei YAMMU |
-| [Gasherbrum K3](https://github.com/Annex-Engineering/Gasherbrum-K3) von [Annex Engineering](https://github.com/Annex-Engineering), über [Pandora's Summit](https://github.com/ruiqimao/VoronStuff/tree/main/Pandoras_Summit) von ruiqimao | `STL/tophat`, `CAD/tophat.step` (geändert) | [Annex-Lizenz](LICENSES/ANNEX-EULA.md), nicht-kommerziell |
+| [Gasherbrum K3](https://github.com/Annex-Engineering/Gasherbrum-K3) von [Annex Engineering](https://github.com/Annex-Engineering), über [Pandora's Summit](https://github.com/ruiqimao/VoronStuff/tree/main/Pandoras_Summit) von ruiqimao | `STL/tophat`, `CAD/tophat*.step` (geändert) | [Annex-Lizenz](LICENSES/ANNEX-EULA.md), nicht-kommerziell |
 | [DoomCube 2](https://github.com/FrankenVoron/DoomCube-2) von FrankenVoron | Skirt (geändert), Türgriff | GPL v3 |
 | [Tip-In Magnetic Panels](https://github.com/FrankenVoron/DoomCube-2/tree/main/Mods/KayosMaker/Tip_In_Magnetic_Panels) von KayosMaker, in der [schmaleren Version](https://github.com/jmeier5261/Voron_Mods/tree/main/Thinner%20Tip%20In%20Doom%20Panels) von jmeier5261 | Rahmen der Seiten- und Rückpanels (geändert) | GPL v3 |
 | [Bowden Guide with 360° Print-in-Place Joint](https://www.printables.com/model/301503) von Dennis Bauer | PTFE-Ausgang (geändert) | GPL v3 |
