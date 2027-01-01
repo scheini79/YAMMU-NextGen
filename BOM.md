@@ -13,7 +13,7 @@ Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check
 | 4020 | 4 | 200 mm |
 | 2020 (door) | 2 / 2 | 285 / 157 mm |
 
-4040: 2 access holes of 7.3 mm diameter at each end, drilled right through, 10 mm from the edge, one per direction, each on the slot nearest the inside of the frame (as on the DoomCube, 16 holes in total). 4020: tap M5 into the inner end bore at both ends. `blind_joint_plug_I` closes the holes from the outside.
+4040: 4 access holes of 7.3 mm diameter at each end, drilled right through, 10 mm from the edge, two per direction, one on each slot (blind joints as on the DoomCube, but with 2 screws per profile end; 32 holes in total). 4020: tap M5 into both end bores at both ends. `blind_joint_plug_I` closes the holes from the outside.
 
 ## Panes and sheets
 
@@ -33,7 +33,7 @@ Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check
 | Part | Qty | Used for |
 |---|---|---|
 | M5×30 button head + nut | 4 | Skirt corners |
-| M5×16 button head | 16 | Frame (blind joints) |
+| M5×16 button head | 32 | Frame (blind joints) |
 | M5×12 button head | 4 | Drawer extensions |
 | M5×10 button head | 25 | Heater 2, door catches 4, fan 2, desiccant box 2, sensor 1, rear panel 2, panel catches 12 (+) |
 | M5×8 low head + M5 T-nut | 8 | Door hinges |
@@ -212,7 +212,7 @@ Print these from [Zergie/YAMMU/STLs](https://github.com/Zergie/YAMMU/tree/main/S
 | `SpoolCarrier/Ptfe_Splitter` | `ptfe_splitter`, `_arm`, `_spacer`, `_endcap` 1 each, `ptfe_sleeve` 4 |
 | `Feeder` | `[a]_latch_a/b`, `[a]_latch_mirror_a/b` 2 each, `latch_lock` 2, `end_cap` 2, `feeder_gear_housing` 2, `motor_housing_c` 1 |
 | `ElectronicsBay` | `psu_din_rail_mount_a/b` 1 each; from `Nut6`: `cable_frame_anchor` 4, `wago_mount` 1 |
-| `Frame/Nut6` | `blind_joint_plug` 13, `blind_joint_plug_I` 16 |
+| `Frame/Nut6` | `blind_joint_plug` 13, `blind_joint_plug_I` 32 |
 | `Heater_200` | `heater_case_lower/upper` 1 each |
 
 The volume and surface area of these files (YAMMU commit `bfe1ad6`) match the CAD model used here to within 0.3 %. `Nut6` is the version for profiles with a 6 mm slot.

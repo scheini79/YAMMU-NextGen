@@ -13,7 +13,7 @@ Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Lä
 | 4020 | 4 | 200 mm |
 | 2020 (Tür) | 2 / 2 | 285 / 157 mm |
 
-4040: je Ende 2 Zugangsbohrungen Ø7,3 mm durch das ganze Profil, 10 mm von der Kante, eine pro Richtung, jeweils auf der Nut zur Rahmeninnenseite (wie beim DoomCube, 16 Bohrungen gesamt). 4020: an beiden Enden M5-Gewinde in die innere Stirnbohrung schneiden. `blind_joint_plug_I` verschließt die Bohrungen von außen.
+4040: je Ende 4 Zugangsbohrungen Ø7,3 mm durch das ganze Profil, 10 mm von der Kante, zwei pro Richtung, eine auf jeder Nut (Blindverbindung wie beim DoomCube, aber mit 2 Schrauben je Profilende; 32 Bohrungen gesamt). 4020: an beiden Enden M5-Gewinde in beide Stirnbohrungen schneiden. `blind_joint_plug_I` verschließt die Bohrungen von außen.
 
 ## Scheiben und Platten
 
@@ -33,7 +33,7 @@ Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Lä
 | Teil | Anzahl | Wo |
 |---|---|---|
 | M5×30 Linsenkopf + Mutter | 4 | Skirt-Ecken |
-| M5×16 Linsenkopf | 16 | Rahmen (Blindverbindungen) |
+| M5×16 Linsenkopf | 32 | Rahmen (Blindverbindungen) |
 | M5×12 Linsenkopf | 4 | Schubladenverlängerungen |
 | M5×10 Linsenkopf | 25 | Heizung 2, Türschnapper 4, Lüfter 2, Trockenmittelfach 2, Sensor 1, Blende 2, Panel-Schnapper 12 (+) |
 | M5×8 flach + M5-Nutenstein | 8 | Türscharniere |
@@ -212,7 +212,7 @@ Diese Teile aus [Zergie/YAMMU/STLs](https://github.com/Zergie/YAMMU/tree/main/ST
 | `SpoolCarrier/Ptfe_Splitter` | `ptfe_splitter`, `_arm`, `_spacer`, `_endcap` je 1, `ptfe_sleeve` 4 |
 | `Feeder` | `[a]_latch_a/b`, `[a]_latch_mirror_a/b` je 2, `latch_lock` 2, `end_cap` 2, `feeder_gear_housing` 2, `motor_housing_c` 1 |
 | `ElectronicsBay` | `psu_din_rail_mount_a/b` je 1; aus `Nut6`: `cable_frame_anchor` 4, `wago_mount` 1 |
-| `Frame/Nut6` | `blind_joint_plug` 13, `blind_joint_plug_I` 16 |
+| `Frame/Nut6` | `blind_joint_plug` 13, `blind_joint_plug_I` 32 |
 | `Heater_200` | `heater_case_lower/upper` je 1 |
 
 Volumen und Oberfläche dieser Dateien (YAMMU-Commit `bfe1ad6`) stimmen auf 0,3 % mit dem hier verwendeten CAD-Modell überein. `Nut6` ist die Version für Profile mit 6-mm-Nut.
