@@ -13,7 +13,7 @@ Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Lä
 | 4020 | 4 | 200 mm |
 | 2020 (Tür) | 2 / 2 | 285 / 157 mm |
 
-4040: je Ende 4 Zugangsbohrungen Ø7,3 mm durch das ganze Profil, 10 mm von der Kante, zwei pro Richtung, eine auf jeder Nut (Blindverbindung wie beim DoomCube, aber mit 2 Schrauben je Profilende; 32 Bohrungen gesamt). 4020: an beiden Enden M5-Gewinde in beide Stirnbohrungen schneiden. `blind_joint_plug_I` verschließt die Bohrungen von außen.
+4040: je Ende 4 Zugangsbohrungen Ø7,3 mm durch das ganze Profil, 10 mm von der Kante, zwei pro Richtung, eine auf jeder Nut (Blindverbindung wie beim DoomCube, aber mit 2 Schrauben je Profilende; 32 Bohrungen gesamt). Die Schablone `tools/drill_jig_4040_x1` setzt alle vier Bohrungen in einem Aufsetzen. 4020: an beiden Enden M5-Gewinde in beide Stirnbohrungen schneiden. `blind_joint_plug_I` verschließt die Bohrungen von außen.
 
 ## Scheiben und Platten
 
@@ -102,6 +102,7 @@ Die Stückzahl steht auch im Dateinamen. Ausrichtung und Stützen im Slicer prü
 
 | Datei | Anzahl | Teil |
 |---|---|---|
+| [`tools/drill_jig_4040_x1`](STL/tools/drill_jig_4040_x1.stl) | 1 | Bohrschablone für die Zugangsbohrungen im 4040 |
 | [`rewinder/cover_x4`](STL/rewinder/cover_x4.stl) | 4 | Rewinder-Deckel, Doppelfeder |
 | [`rewinder/interface_x4`](STL/rewinder/interface_x4.stl) | 4 | Spulenaufnahme, Doppelfeder |
 | [`rewinder/shaft_x4`](STL/rewinder/shaft_x4.stl) | 4 | Welle mit zusätzlicher Nut für den Sicherungsring |
@@ -182,7 +183,7 @@ Die Stückzahl steht auch im Dateinamen. Ausrichtung und Stützen im Slicer prü
 | [`drawer/lower_extension_b_x2`](STL/drawer/lower_extension_b_x2.stl) | 2 | Schubladenverlängerung, 2,5 mm höher als das Original |
 | [`base/din_hanger_rail_3_left_x1`](STL/base/din_hanger_rail_3_left_x1.stl) | 1 | Halter für DIN-Schiene |
 | [`base/din_hanger_rail_3_right_x1`](STL/base/din_hanger_rail_3_right_x1.stl) | 1 | Halter für DIN-Schiene |
-| [`tophat/magnet_plug_4040_x4`](STL/tophat/magnet_plug_4040_x4.stl) | 4 | Magnetstopfen für die 4040-Mittelbohrung |
+| [`tophat/magnet_plug_4040_x4`](STL/tophat/magnet_plug_4040_x4.stl) | 4 | Kreuzförmiger Magnetstopfen, Presssitz im 4040-Hohlraum (Arme 12 mm breit) |
 | [`tophat/connector_a_x4`](STL/tophat/connector_a_x4.stl) | 4 | Verbinder, 5,8 mm |
 | [`tophat/connector_b_x4`](STL/tophat/connector_b_x4.stl) | 4 | Verbinder, 6,0 mm |
 | [`skirt/corner_body_x4`](STL/skirt/corner_body_x4.stl) | 4 | Skirt-Ecke, Körper |

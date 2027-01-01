@@ -35,7 +35,7 @@ Unmodified parts come from the original YAMMU repository. The [BOM](BOM.md) list
 ## Before you print or buy
 
 1. Print `door_seal_test_30mm_tpu` and `ball_joint_oring_x1` first. Both depend on your printer's tolerances.
-2. Measure the centre bore of your 4040 profiles (at least 8.2 mm), the thickness of the drawer slides (12.7 mm) and the hole spacing of the magnet catches (39 mm, strike plate 34 mm).
+2. Check that your 4040 profiles are hollow inside (a cross with 12 mm wide arms, otherwise the magnet plugs do not fit), and measure the thickness of the drawer slides (12.7 mm) and the hole spacing of the magnet catches (39 mm, strike plate 34 mm).
 3. Measure the heater core before you print the heater case.
 4. Build and test one spool position before you print all four. The rewinder spring limits the unloading speed.
 

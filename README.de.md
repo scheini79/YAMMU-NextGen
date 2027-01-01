@@ -35,7 +35,7 @@ Unveränderte Teile kommen aus dem originalen YAMMU-Repository. In der [Stückli
 ## Vor dem Drucken und Kaufen
 
 1. Drucke zuerst `door_seal_test_30mm_tpu` und `ball_joint_oring_x1`. Bei beiden hängt die Passung von deinem Drucker ab.
-2. Miss die Mittelbohrung deiner 4040-Profile (mindestens 8,2 mm), die Dicke der Schubladenschienen (12,7 mm) und die Lochabstände der Magnetschnapper (39 mm, Schließblech 34 mm).
+2. Prüfe, ob deine 4040-Profile innen hohl sind (Kreuz mit 12 mm breiten Armen, sonst passen die Magnetstopfen nicht), und miss die Dicke der Schubladenschienen (12,7 mm) und die Lochabstände der Magnetschnapper (39 mm, Schließblech 34 mm).
 3. Miss den Heizkern, bevor du das Heizungsgehäuse druckst.
 4. Baue und teste zuerst einen Spulenplatz, bevor du alles viermal druckst. Die Rewinder-Feder begrenzt das Entladetempo.
 

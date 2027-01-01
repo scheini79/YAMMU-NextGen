@@ -13,7 +13,7 @@ Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check
 | 4020 | 4 | 200 mm |
 | 2020 (door) | 2 / 2 | 285 / 157 mm |
 
-4040: 4 access holes of 7.3 mm diameter at each end, drilled right through, 10 mm from the edge, two per direction, one on each slot (blind joints as on the DoomCube, but with 2 screws per profile end; 32 holes in total). 4020: tap M5 into both end bores at both ends. `blind_joint_plug_I` closes the holes from the outside.
+4040: 4 access holes of 7.3 mm diameter at each end, drilled right through, 10 mm from the edge, two per direction, one on each slot (blind joints as on the DoomCube, but with 2 screws per profile end; 32 holes in total). The jig `tools/drill_jig_4040_x1` places all four holes in one setup. 4020: tap M5 into both end bores at both ends. `blind_joint_plug_I` closes the holes from the outside.
 
 ## Panes and sheets
 
@@ -102,6 +102,7 @@ The quantity is also in the file name. Check orientation and supports in your sl
 
 | File | Qty | Part |
 |---|---|---|
+| [`tools/drill_jig_4040_x1`](STL/tools/drill_jig_4040_x1.stl) | 1 | Drill jig for the access holes in the 4040 |
 | [`rewinder/cover_x4`](STL/rewinder/cover_x4.stl) | 4 | Rewinder cover, double spring |
 | [`rewinder/interface_x4`](STL/rewinder/interface_x4.stl) | 4 | Spool interface, double spring |
 | [`rewinder/shaft_x4`](STL/rewinder/shaft_x4.stl) | 4 | Shaft with extra circlip groove |
@@ -182,7 +183,7 @@ The quantity is also in the file name. Check orientation and supports in your sl
 | [`drawer/lower_extension_b_x2`](STL/drawer/lower_extension_b_x2.stl) | 2 | Drawer extension, 2.5 mm taller than the original |
 | [`base/din_hanger_rail_3_left_x1`](STL/base/din_hanger_rail_3_left_x1.stl) | 1 | DIN rail hanger |
 | [`base/din_hanger_rail_3_right_x1`](STL/base/din_hanger_rail_3_right_x1.stl) | 1 | DIN rail hanger |
-| [`tophat/magnet_plug_4040_x4`](STL/tophat/magnet_plug_4040_x4.stl) | 4 | Magnet plug for the 4040 centre bore |
+| [`tophat/magnet_plug_4040_x4`](STL/tophat/magnet_plug_4040_x4.stl) | 4 | Cross-shaped magnet plug, press fit in the 4040 cavity (arms 12 mm wide) |
 | [`tophat/connector_a_x4`](STL/tophat/connector_a_x4.stl) | 4 | Connector pin, 5.8 mm |
 | [`tophat/connector_b_x4`](STL/tophat/connector_b_x4.stl) | 4 | Connector pin, 6.0 mm |
 | [`skirt/corner_body_x4`](STL/skirt/corner_body_x4.stl) | 4 | Skirt corner, body |
