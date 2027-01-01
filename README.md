@@ -35,18 +35,41 @@ Unmodified parts come from the original YAMMU repository. The [BOM](BOM.md) list
 ## Before you print or buy
 
 1. Print `door_seal_test_30mm_tpu` and `ball_joint_oring_x1` first. Both depend on your printer's tolerances.
-2. Check that your 4040 profiles are hollow inside (a cross with 12 mm wide arms, otherwise the magnet plugs do not fit and you need the [slot magnet alternative](BOM.md#alternative-tophat-magnets-in-the-profile-slots)), and measure the thickness of the drawer slides (12.7 mm) and the hole spacing of the magnet catches (39 mm, strike plate 34 mm).
+2. Look into the end of your 4040 profiles and choose the [tophat mounting](#mounting-two-options). Measure the thickness of the drawer slides (12.7 mm) and the hole spacing of the magnet catches (39 mm, strike plate 34 mm).
 3. Measure the heater core before you print the heater case.
 4. Build and test one spool position before you print all four. The rewinder spring limits the unloading speed.
 
 Use ABS or ASA for parts inside the heated chamber. The expected chamber temperature is 55–60 °C.
 
+## Tophat
+
+The tophat is the insulated, removable lid. It sits flush on the frame (280 × 500 mm, 20 mm high) on 1 mm foam tape and is held by magnets, so you can lift it off without tools.
+
+- **Origin:** modified from the Annex Gasherbrum K3 design, via Pandora's Summit. It was resized for this frame, and the corners now match the square 4040 profiles. It has its own [license](#credits-and-licenses): non-commercial use only.
+- **Frame:** four corners, a front and a rear centre part and four side parts, joined with eight printed connector pins.
+- **Double pane:** the outer pane (3 mm acrylic) is held by 10 countersunk M3 screws. The inner pane (3 mm polycarbonate, it is in the hot air stream) lies loose on a ledge, 10 mm below it. Six TPU clamps hold it once the outer pane is screwed down. No glue is needed.
+- **Exhaust:** a slider in the front centre part lets moist air out. Open it while heating, close it afterwards.
+
+### Mounting: two options
+
+Look into the end of your 4040 profiles to choose. Print only one option. Neither has been tested yet.
+
+| | Magnet plugs (standard) | Slot magnets (alternative) |
+|---|---|---|
+| Use it if | the 4040 has a cross-shaped cavity with 12 mm wide arms | the 4040 looks different inside, or you want more holding points |
+| Holding points | 4, in the corners | 6, three on each long side |
+| On the frame | press-fit plug in the end of each 4040 | M3 T-nut and printed seat on the outer top slot of the long 4020 |
+| Magnets 8×3 | 8 | 12 |
+| Files | [`STL/tophat`](STL/tophat), `CAD/tophat.step` | side parts and seat from [`STL/tophat/alternative_slot_magnets`](STL/tophat/alternative_slot_magnets), everything else from `STL/tophat`, `CAD/tophat_alternative_slot_magnets.step` |
+| Parts list | main tables in the [BOM](BOM.md) | [differences in the BOM](BOM.md#alternative-tophat-magnets-in-the-profile-slots) |
+
+- **Polarity, both options:** the countersunk sides of the magnets face each other. Half of them need the north pole on the countersunk side, the other half the south pole. Check this **before** you screw them in.
+- **Tighten gently:** magnets are brittle.
+- **Lining up the slot magnets:** leave the M3×10 screws just loose enough to slide, put the tophat on, lift it off carefully and then tighten.
+
 ## Assembly notes
 
 - Push the intake and exhaust sliders into their slots **before** you mount the rear panel and join the tophat parts.
-- The inner tophat pane lies loose on a ledge. Six TPU clamps hold it once the outer pane is screwed down. No glue is needed.
-- The countersunk sides of the tophat magnets face each other, so the frame and the tophat need magnets of opposite polarity. Check this **before** you screw them in, and tighten gently, magnets are brittle.
-- Slot magnet alternative only: put three M3 T-nuts in the outer top slot of each long 4020. Each one holds a printed seat and an 8×3 magnet with an M3×10 screw. To line them up, leave the screws just loose enough to slide, put the tophat on, lift it off carefully and then tighten.
 - Fill the silica cassette with loose beads of 2 mm or larger. To remove it, take off the rear panel, lift the cassette 30 mm by its ledge and pull it out. Pour the beads out before drying them in an oven; the cassette itself is not heat-proof.
 - Drill the shaft bore in the `middle_support` parts to 8.2 mm.
 - Countersink the holes of the door strike plates to Ø6 × 90°.

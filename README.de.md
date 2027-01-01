@@ -35,18 +35,41 @@ Unveränderte Teile kommen aus dem originalen YAMMU-Repository. In der [Stückli
 ## Vor dem Drucken und Kaufen
 
 1. Drucke zuerst `door_seal_test_30mm_tpu` und `ball_joint_oring_x1`. Bei beiden hängt die Passung von deinem Drucker ab.
-2. Prüfe, ob deine 4040-Profile innen hohl sind (Kreuz mit 12 mm breiten Armen, sonst passen die Magnetstopfen nicht und du brauchst die [Alternative mit Nutmagneten](BOM.de.md#alternative-tophat-magnete-in-den-profilnuten)), und miss die Dicke der Schubladenschienen (12,7 mm) und die Lochabstände der Magnetschnapper (39 mm, Schließblech 34 mm).
+2. Schau ins Ende deiner 4040-Profile und wähle die [Befestigung des Tophats](#befestigung-zwei-varianten). Miss die Dicke der Schubladenschienen (12,7 mm) und die Lochabstände der Magnetschnapper (39 mm, Schließblech 34 mm).
 3. Miss den Heizkern, bevor du das Heizungsgehäuse druckst.
 4. Baue und teste zuerst einen Spulenplatz, bevor du alles viermal druckst. Die Rewinder-Feder begrenzt das Entladetempo.
 
 Nimm für Teile im beheizten Innenraum ABS oder ASA. Erwartet werden dort 55–60 °C.
 
+## Tophat
+
+Der Tophat ist der isolierte, abnehmbare Deckel. Er sitzt bündig auf dem Rahmen (280 × 500 mm, 20 mm hoch), liegt auf 1 mm Schaumband und wird von Magneten gehalten. Du kannst ihn also ohne Werkzeug abheben.
+
+- **Herkunft:** geändert nach dem Gasherbrum K3 von Annex, über Pandora's Summit. Er ist an die Maße dieses Rahmens angepasst, und die Ecken passen zu den kantigen 4040-Profilen. Für ihn gilt eine eigene [Lizenz](#quellen-und-lizenzen): nur nicht-kommerzielle Nutzung.
+- **Rahmen:** vier Ecken, je ein Mittelteil vorn und hinten und vier Seitenteile, verbunden mit acht gedruckten Verbinderstiften.
+- **Doppelscheibe:** Die äußere Scheibe (3 mm Acryl) halten 10 M3-Senkkopfschrauben. Die innere Scheibe (3 mm Polycarbonat, sie liegt im Heißluftstrom) liegt 10 mm darunter lose auf einer Kante. Sechs TPU-Niederhalter klemmen sie, sobald die äußere Scheibe verschraubt ist. Geklebt wird nichts.
+- **Abluft:** Ein Schieber im vorderen Mittelteil lässt feuchte Luft hinaus. Beim Heizen öffnen, danach schließen.
+
+### Befestigung: zwei Varianten
+
+Schau zur Auswahl ins Ende deiner 4040-Profile. Drucke nur eine Variante. Erprobt ist noch keine.
+
+| | Magnetstopfen (Standard) | Nutmagnete (Alternative) |
+|---|---|---|
+| Passt, wenn | das 4040 innen ein Kreuz mit 12 mm breiten Armen hat | das 4040 innen anders aussieht oder du mehr Haltepunkte willst |
+| Haltepunkte | 4, in den Ecken | 6, drei auf jeder langen Seite |
+| Am Rahmen | eingepresster Stopfen im Ende jedes 4040 | M3-Nutenstein und gedruckter Sitz auf der äußeren oberen Nut der langen 4020 |
+| Magnete 8×3 | 8 | 12 |
+| Dateien | [`STL/tophat`](STL/tophat), `CAD/tophat.step` | Seitenteile und Sitz aus [`STL/tophat/alternative_slot_magnets`](STL/tophat/alternative_slot_magnets), alles andere aus `STL/tophat`, `CAD/tophat_alternative_slot_magnets.step` |
+| Stückliste | Haupttabellen der [Stückliste](BOM.de.md) | [Abweichungen in der Stückliste](BOM.de.md#alternative-tophat-magnete-in-den-profilnuten) |
+
+- **Polung, beide Varianten:** Die Senkseiten der Magnete zeigen zueinander. Die Hälfte braucht den Nordpol auf der Senkseite, die andere Hälfte den Südpol. Prüfe das **vor** dem Einschrauben.
+- **Nur leicht anziehen:** Magnete sind spröde.
+- **Nutmagnete ausrichten:** Zieh die M3×10 nur so weit an, dass sie sich noch schieben lassen. Setz den Tophat auf, heb ihn vorsichtig ab und zieh dann fest.
+
 ## Hinweise zum Zusammenbau
 
 - Schiebe die Schieber für Zu- und Abluft in ihre Nuten, **bevor** du die Blende montierst und die Tophat-Teile fügst.
-- Die innere Tophat-Scheibe liegt lose auf einer Kante. Sechs TPU-Niederhalter klemmen sie, sobald die äußere Scheibe verschraubt ist. Geklebt wird nichts.
-- Die Senkseiten der Tophat-Magnete zeigen zueinander, Rahmen und Tophat brauchen also entgegengesetzt gepolte Magnete. Prüfe das **vor** dem Einschrauben und zieh nur leicht an, Magnete sind spröde.
-- Nur bei der Alternative mit Nutmagneten: Auf die äußere obere Nut jedes langen 4020 kommen drei M3-Nutensteine, darauf je ein gedruckter Sitz und ein Magnet 8×3 mit M3×10. Zum Ausrichten die Schrauben nur so weit anziehen, dass sie sich noch schieben lassen, Tophat aufsetzen, vorsichtig abheben und dann festziehen.
 - Die Silika-Kassette mit losen Kugeln ab 2 mm füllen. Zum Entnehmen das Rückpanel abnehmen, die Kassette an der Griffleiste 30 mm anheben und nach hinten herausziehen. Die Kugeln zum Trocknen im Ofen ausschütten, die Kassette selbst ist nicht ofenfest.
 - Bohre die Wellenbohrung in den `middle_support`-Teilen auf 8,2 mm auf.
 - Senke die Löcher der Tür-Schließbleche auf Ø6 × 90° an.
