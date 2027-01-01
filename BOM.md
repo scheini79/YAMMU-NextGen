@@ -27,6 +27,7 @@ Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check
 | Tophat, outer | 1 | 462 × 242 × 3, 10 countersunk M3 holes ([DXF](DXF/tophat_outer_x1_acrylic_3mm.dxf)) | Acrylic |
 | Tophat, inner | 1 | 436 × 216 × 3, cut-out in the front edge 41 wide × 28.4 deep, 54 from the left edge; for the slot magnets also a notch 13.2 wide × 4.1 deep, 101.4 from the left edge ([DXF standard](DXF/tophat_inner_x1_polycarbonate_3mm.dxf), [DXF slot magnets](DXF/tophat_inner_slot_magnets_x1_polycarbonate_3mm.dxf)) | **Polycarbonate** (in the hot air stream) |
 | Floor | 1 | 416 × 196 × 16, cut-out in the rear edge 34.4 wide × 30.8 deep, 12.3 from the right edge ([DXF](DXF/floor_x1_multiwall_pc_16mm.dxf)) | Multiwall polycarbonate |
+| Floor, double-pane alternative | 2 | 416 × 196 × 3, same cut-out as the floor sheet, replaces it ([DXF](DXF/floor_double_pane_x2_3mm.dxf)) | Top **polycarbonate**, bottom acrylic |
 | Heat shield | 1 | 172 × 84 × 1 ([DXF](DXF/heat_shield_alu_1mm.dxf)) | Aluminium |
 
 All DXF files are 1:1 in millimetres with closed contours, seen from the outside or from above. Layer `CUT` is the through cut, layer `COUNTERSINK` the outer diameter of the countersinks (90°, from above). Contours are the finished size without kerf. Inner corners may keep a radius of up to 1.5 mm.
@@ -233,6 +234,21 @@ Replaces the four magnet plugs in the 4040 with six magnet points on the top slo
 | [`tophat/alternative_slot_magnets/slot_magnet_seat_x6`](STL/tophat/alternative_slot_magnets/slot_magnet_seat_x6.stl) | 6 | Magnet seat for the profile slot |
 
 Purchased parts that differ from the lists above: 12 instead of 8 magnets 8×3 with countersunk hole, 17 instead of 19 M3×6 countersunk, 68 instead of 70 M3 heat-set inserts, plus 6 × M3×8 countersunk and 6 × M3 T-nut.
+
+### Alternatives: floor without multiwall sheet
+
+Two replacements for the 16 mm multiwall sheet, useful if a small cut piece is too expensive. Both have the same outer size, so the foam tape and the cable passage stay the same. You need only one of the two. Neither has been printed or tested yet.
+
+**Printed floor:** two halves, joined by a tongue and groove and held together by the foam tape. Print in ABS with 10 % infill and 0.8 mm solid layers at the top and bottom, about 280 g in total. No supports, but use a brim and a warm enclosure against warping. Print size up to 196 × 210.5 mm. CAD: `CAD/floor_alternative_printed.step`.
+
+**Double pane:** two 3 mm sheets (see the panel table) with two spacer frames side by side between them. Nothing is glued: stack the parts flush and run the foam tape around all layers. CAD: `CAD/floor_alternative_double_pane.step`.
+
+| File | Qty | Part |
+|---|---|---|
+| [`base/alternative_floor_printed/floor_front_x1`](STL/base/alternative_floor_printed/floor_front_x1.stl) | 1 | Printed floor, front half |
+| [`base/alternative_floor_printed/floor_rear_x1`](STL/base/alternative_floor_printed/floor_rear_x1.stl) | 1 | Printed floor, rear half with the cable cut-out |
+| [`base/alternative_floor_double_pane/spacer_frame_front_x1`](STL/base/alternative_floor_double_pane/spacer_frame_front_x1.stl) | 1 | Double pane, 10 mm spacer frame, front |
+| [`base/alternative_floor_double_pane/spacer_frame_rear_x1`](STL/base/alternative_floor_double_pane/spacer_frame_rear_x1.stl) | 1 | Double pane, 10 mm spacer frame, rear |
 
 ## Printed parts from the original YAMMU
 

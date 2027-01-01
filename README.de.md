@@ -17,7 +17,7 @@ Alle Änderungen zeigt die Seite [Die Änderungen in Bildern](FEATURES.de.md).
 - **Vier Spulen** statt acht. Rahmen: 280 × 500 mm.
 - **Antrieb:** NEMA11-Schrittmotor mit 24T/32T-Pulleys und 108-mm-GT2-Riemen statt des bürstenlosen Motors. Die gerechnete Ladegeschwindigkeit liegt bei etwa 220 mm/s, siehe [Berechnung des Antriebs](DRIVE.de.md).
 - **Rewinder:** zwei Federn pro Spule.
-- **Gehäuse:** Doppelscheiben, Tophat mit Doppelscheibe, Boden aus Polycarbonat-Stegplatte, Türdichtung aus TPU und Magnetschnapper an der Tür.
+- **Gehäuse:** Doppelscheiben, Tophat mit Doppelscheibe, Boden aus Polycarbonat-Stegplatte (oder [gedruckt bzw. als Doppelscheibe](BOM.de.md#alternativen-boden-ohne-stegplatte)), Türdichtung aus TPU und Magnetschnapper an der Tür.
 - **Klima:** Umluftlüfter, Schieber für Zu- und Abluft, Trockenmittelfach, Feuchtesensor und ein Hitzeschild aus Aluminium hinter der Heizung.
 - **PTFE-Ausgang:** Kugelgelenk in einer festen Blende hinten. Der Schlauch gleitet beim Öffnen der Schublade mit.
 - **Elektronik:** BTT SKR Pico V1.0 auf einer DIN-Schiene.

@@ -17,7 +17,7 @@ All of these are shown in [Features in pictures](FEATURES.md).
 - **Four spools** instead of eight. Frame: 280 × 500 mm.
 - **Drive:** NEMA11 stepper with 24T/32T pulleys and a 108 mm GT2 belt instead of the brushless motor. Calculated loading speed is about 220 mm/s, see the [drive calculation](DRIVE.md).
 - **Rewinder:** two springs per spool.
-- **Enclosure:** double panes, double-pane tophat, multiwall polycarbonate floor, TPU door seal and magnetic door catches.
+- **Enclosure:** double panes, double-pane tophat, multiwall polycarbonate floor (or [printed or double-pane](BOM.md#alternatives-floor-without-multiwall-sheet)), TPU door seal and magnetic door catches.
 - **Climate:** circulation fan, intake and exhaust sliders, desiccant box, humidity sensor and an aluminium heat shield behind the heater.
 - **PTFE exit:** ball joint in a fixed rear panel. The tube slides when the drawer opens.
 - **Electronics:** BTT SKR Pico V1.0 on a DIN rail.

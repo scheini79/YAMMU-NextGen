@@ -27,6 +27,7 @@ Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Lä
 | Tophat außen | 1 | 462 × 242 × 3, 10 Senklöcher M3 ([DXF](DXF/tophat_outer_x1_acrylic_3mm.dxf)) | Acryl |
 | Tophat innen | 1 | 436 × 216 × 3, Ausschnitt an der Vorderkante 41 breit × 28,4 tief, 54 ab linker Kante; bei den Nutmagneten zusätzlich eine Kerbe 13,2 breit × 4,1 tief, 101,4 ab linker Kante ([DXF Standard](DXF/tophat_inner_x1_polycarbonate_3mm.dxf), [DXF Nutmagnete](DXF/tophat_inner_slot_magnets_x1_polycarbonate_3mm.dxf)) | **Polycarbonat** (im Heizluftstrahl) |
 | Boden | 1 | 416 × 196 × 16, Ausschnitt an der Hinterkante 34,4 breit × 30,8 tief, 12,3 ab rechter Kante ([DXF](DXF/floor_x1_multiwall_pc_16mm.dxf)) | Polycarbonat-Stegplatte |
+| Boden, Alternative Doppelscheibe | 2 | 416 × 196 × 3, gleicher Ausschnitt wie die Bodenplatte, ersetzt diese ([DXF](DXF/floor_double_pane_x2_3mm.dxf)) | Oben **Polycarbonat**, unten Acryl |
 | Hitzeschild | 1 | 172 × 84 × 1 ([DXF](DXF/heat_shield_alu_1mm.dxf)) | Aluminium |
 
 Alle DXF-Dateien sind 1:1 in Millimetern mit geschlossenen Konturen, von außen bzw. von oben gesehen. Layer `CUT` ist der Durchschnitt, Layer `COUNTERSINK` der Außendurchmesser der Senkungen (90°, von oben). Die Konturen sind Fertigmaße ohne Schnittbreite. Innenecken dürfen einen Radius bis 1,5 mm behalten.
@@ -233,6 +234,21 @@ Ersetzt die vier Magnetstopfen im 4040 durch sechs Magnetpunkte auf den oberen N
 | [`tophat/alternative_slot_magnets/slot_magnet_seat_x6`](STL/tophat/alternative_slot_magnets/slot_magnet_seat_x6.stl) | 6 | Magnetsitz für die Profilnut |
 
 Abweichende Kaufteile gegenüber den Listen oben: Magnet 8×3 mit Senkloch 12 statt 8, M3×6 Senkkopf 17 statt 19, M3-Einsatz 68 statt 70, zusätzlich 6 × M3×8 Senkkopf und 6 × M3-Nutenstein.
+
+### Alternativen: Boden ohne Stegplatte
+
+Zwei Ersatzlösungen für die 16-mm-Stegplatte, sinnvoll, wenn ein kleiner Zuschnitt zu teuer ist. Beide haben die gleichen Außenmaße, Schaumband und Kabeldurchlass bleiben also gleich. Du brauchst nur eine davon. Beide sind noch nicht gedruckt oder erprobt.
+
+**Gedruckter Boden:** zwei Hälften mit Nut und Feder, das Schaumband hält sie zusammen. In ABS drucken, 10 % Füllung, oben und unten je 0,8 mm geschlossene Schichten, zusammen etwa 280 g. Keine Stützen, aber Brim und warme Druckkammer gegen Verzug. Druckgröße bis 196 × 210,5 mm. CAD: `CAD/floor_alternative_printed.step`.
+
+**Doppelscheibe:** zwei 3-mm-Scheiben (siehe Scheibentabelle), dazwischen zwei Distanzrahmen nebeneinander. Nichts wird geklebt: Teile bündig stapeln und das Schaumband um alle Lagen führen. CAD: `CAD/floor_alternative_double_pane.step`.
+
+| Datei | Anzahl | Teil |
+|---|---|---|
+| [`base/alternative_floor_printed/floor_front_x1`](STL/base/alternative_floor_printed/floor_front_x1.stl) | 1 | Gedruckter Boden, vordere Hälfte |
+| [`base/alternative_floor_printed/floor_rear_x1`](STL/base/alternative_floor_printed/floor_rear_x1.stl) | 1 | Gedruckter Boden, hintere Hälfte mit Kabelausschnitt |
+| [`base/alternative_floor_double_pane/spacer_frame_front_x1`](STL/base/alternative_floor_double_pane/spacer_frame_front_x1.stl) | 1 | Doppelscheibe, Distanzrahmen 10 mm vorn |
+| [`base/alternative_floor_double_pane/spacer_frame_rear_x1`](STL/base/alternative_floor_double_pane/spacer_frame_rear_x1.stl) | 1 | Doppelscheibe, Distanzrahmen 10 mm hinten |
 
 ## Druckteile aus dem originalen YAMMU
 
