@@ -57,15 +57,16 @@ Schau zur Auswahl ins Ende deiner 4040-Profile. Drucke nur eine Variante. Erprob
 | | Magnetstopfen (Standard) | Nutmagnete (Alternative) |
 |---|---|---|
 | Passt, wenn | das 4040 innen ein Kreuz mit 12 mm breiten Armen hat | das 4040 innen anders aussieht oder du mehr Haltepunkte willst |
-| Haltepunkte | 4, in den Ecken | 6, drei auf jeder langen Seite |
-| Am Rahmen | eingepresster Stopfen im Ende jedes 4040 | M3-Nutenstein und gedruckter Sitz auf der äußeren oberen Nut der langen 4020 |
+| Haltepunkte | 4, in den Ecken | 6, je einer pro Seitenteil und pro Mittelteil vorn und hinten |
+| Am Rahmen | eingepresster Stopfen im Ende jedes 4040 | M3-Nutenstein und gedruckter Sitz auf der äußeren oberen Nut der 4020 (vorn auf der inneren) |
 | Magnete 8×3 | 8 | 12 |
-| Dateien | [`STL/tophat`](STL/tophat), `CAD/tophat.step` | Seitenteile und Sitz aus [`STL/tophat/alternative_slot_magnets`](STL/tophat/alternative_slot_magnets), alles andere aus `STL/tophat`, `CAD/tophat_alternative_slot_magnets.step` |
+| Dateien | [`STL/tophat`](STL/tophat), `CAD/tophat.step` | Seitenteile, Mittelteile und Sitz aus [`STL/tophat/alternative_slot_magnets`](STL/tophat/alternative_slot_magnets), alles andere aus `STL/tophat`, `CAD/tophat_alternative_slot_magnets.step` |
 | Stückliste | Haupttabellen der [Stückliste](BOM.de.md) | [Abweichungen in der Stückliste](BOM.de.md#alternative-tophat-magnete-in-den-profilnuten) |
 
 - **Polung, beide Varianten:** Die Senkseiten der Magnete zeigen zueinander. Die Hälfte braucht den Nordpol auf der Senkseite, die andere Hälfte den Südpol. Prüfe das **vor** dem Einschrauben.
 - **Nur leicht anziehen:** Magnete sind spröde.
-- **Nutmagnete ausrichten:** Zieh die M3×10 nur so weit an, dass sie sich noch schieben lassen. Setz den Tophat auf, heb ihn vorsichtig ab und zieh dann fest.
+- **Drucken:** Die Rahmenteile des Tophats liegen mit der Unterseite auf dem Bett. Die Magnettaschen sind für den Druck ohne Stützen ausgelegt: Ihre gestuften Decken sind für 0,2 mm Schichthöhe gemacht, auch in der ersten Schicht. Die Luftschlitze im vorderen Mittelteil haben 11 mm breite Brücken, prüfe dieses Teil im Slicer. Noch nicht probegedruckt.
+- **Nutmagnete ausrichten:** Zieh die M3×8 nur so weit an, dass sie sich noch schieben lassen. Setz den Tophat auf, heb ihn vorsichtig ab und zieh dann fest.
 
 ## Hinweise zum Zusammenbau
 

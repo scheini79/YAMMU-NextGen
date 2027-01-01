@@ -57,15 +57,16 @@ Look into the end of your 4040 profiles to choose. Print only one option. Neithe
 | | Magnet plugs (standard) | Slot magnets (alternative) |
 |---|---|---|
 | Use it if | the 4040 has a cross-shaped cavity with 12 mm wide arms | the 4040 looks different inside, or you want more holding points |
-| Holding points | 4, in the corners | 6, three on each long side |
-| On the frame | press-fit plug in the end of each 4040 | M3 T-nut and printed seat on the outer top slot of the long 4020 |
+| Holding points | 4, in the corners | 6, one in each side part and one each in the front and rear centre part |
+| On the frame | press-fit plug in the end of each 4040 | M3 T-nut and printed seat on the outer top slot of the 4020 (inner slot at the front) |
 | Magnets 8×3 | 8 | 12 |
-| Files | [`STL/tophat`](STL/tophat), `CAD/tophat.step` | side parts and seat from [`STL/tophat/alternative_slot_magnets`](STL/tophat/alternative_slot_magnets), everything else from `STL/tophat`, `CAD/tophat_alternative_slot_magnets.step` |
+| Files | [`STL/tophat`](STL/tophat), `CAD/tophat.step` | side parts, centre parts and seat from [`STL/tophat/alternative_slot_magnets`](STL/tophat/alternative_slot_magnets), everything else from `STL/tophat`, `CAD/tophat_alternative_slot_magnets.step` |
 | Parts list | main tables in the [BOM](BOM.md) | [differences in the BOM](BOM.md#alternative-tophat-magnets-in-the-profile-slots) |
 
 - **Polarity, both options:** the countersunk sides of the magnets face each other. Half of them need the north pole on the countersunk side, the other half the south pole. Check this **before** you screw them in.
 - **Tighten gently:** magnets are brittle.
-- **Lining up the slot magnets:** leave the M3×10 screws just loose enough to slide, put the tophat on, lift it off carefully and then tighten.
+- **Printing:** the tophat frame parts go underside down. The magnet pockets are designed to print without supports: their stepped ceilings are made for 0.2 mm layers, including the first layer. The exhaust slots in the front centre part have 11 mm bridges, check that part in your slicer. Not test-printed yet.
+- **Lining up the slot magnets:** leave the M3×8 screws just loose enough to slide, put the tophat on, lift it off carefully and then tighten.
 
 ## Assembly notes
 

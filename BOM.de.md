@@ -24,7 +24,7 @@ Gezählt im CAD-Modell. **(+)** = nicht modelliert, aus dem Aufbau ergänzt. Lä
 | Rückwand innen | 1 | 213,5 × 188,5 × 3 | **Polycarbonat** (neben der Heizung) |
 | Tür, innen + außen | 2 | 235 × 147 × 2 | Acryl |
 | Tophat außen | 1 | 462 × 242 × 3, 10 Senklöcher M3 | Acryl |
-| Tophat innen | 1 | 436 × 216 × 3, Ausschnitt an der Vorderkante 41 breit × 28,4 tief, 54 ab linker Kante | **Polycarbonat** (im Heizluftstrahl) |
+| Tophat innen | 1 | 436 × 216 × 3, Ausschnitt an der Vorderkante 41 breit × 28,4 tief, 54 ab linker Kante; bei den Nutmagneten zusätzlich eine Kerbe 13,2 breit × 4,1 tief, 101,4 ab linker Kante | **Polycarbonat** (im Heizluftstrahl) |
 | Boden | 1 | 416 × 196 × 16, Ausschnitt an der Hinterkante 34,4 breit × 30,8 tief, 12,3 ab rechter Kante | Polycarbonat-Stegplatte |
 | Hitzeschild | 1 | 172 × 84 × 1 ([DXF](DXF/heat_shield_alu_1mm.dxf)) | Aluminium |
 
@@ -203,7 +203,7 @@ Die Stückzahl steht auch im Dateinamen. Ausrichtung und Stützen im Slicer prü
 
 ### Alternative: Tophat-Magnete in den Profilnuten
 
-Ersetzt die vier Magnetstopfen im 4040 durch sechs Magnetpunkte auf der äußeren oberen Nut der langen 4020. Sinnvoll, wenn dein 4040 innen keinen Kreuz-Hohlraum hat. Die vier Seitenteile aus diesem Ordner ersetzen dann die Seitenteile aus `tophat/`, die übrigen Tophat-Teile bleiben gleich. CAD: `CAD/tophat_alternative_slot_magnets.step`.
+Ersetzt die vier Magnetstopfen im 4040 durch sechs Magnetpunkte auf den oberen Nuten der 4020: je einer in jedem Seitenteil und je einer im Mittelteil vorn und hinten. Sie sitzen auf der äußeren Nut, nur der vordere auf der inneren. Sinnvoll, wenn dein 4040 innen keinen Kreuz-Hohlraum hat. Die Seiten- und Mittelteile aus diesem Ordner ersetzen dann die aus `tophat/`. Die Ecken sind für beide Varianten gleich. Die innere Scheibe braucht eine zusätzliche Kerbe (siehe Scheibentabelle), und der vordere TPU-Niederhalter rückt 18 mm nach rechts. CAD: `CAD/tophat_alternative_slot_magnets.step`.
 
 | Datei | Anzahl | Teil |
 |---|---|---|
@@ -211,9 +211,11 @@ Ersetzt die vier Magnetstopfen im 4040 durch sechs Magnetpunkte auf der äußere
 | [`tophat/alternative_slot_magnets/side_left_rear_x1`](STL/tophat/alternative_slot_magnets/side_left_rear_x1.stl) | 1 | Seitenteil links hinten |
 | [`tophat/alternative_slot_magnets/side_right_front_x1`](STL/tophat/alternative_slot_magnets/side_right_front_x1.stl) | 1 | Seitenteil rechts vorn |
 | [`tophat/alternative_slot_magnets/side_right_rear_x1`](STL/tophat/alternative_slot_magnets/side_right_rear_x1.stl) | 1 | Seitenteil rechts hinten |
+| [`tophat/alternative_slot_magnets/center_front_x1`](STL/tophat/alternative_slot_magnets/center_front_x1.stl) | 1 | Mitte vorn mit Abluft |
+| [`tophat/alternative_slot_magnets/center_rear_x1`](STL/tophat/alternative_slot_magnets/center_rear_x1.stl) | 1 | Mitte hinten |
 | [`tophat/alternative_slot_magnets/slot_magnet_seat_x6`](STL/tophat/alternative_slot_magnets/slot_magnet_seat_x6.stl) | 6 | Magnetsitz für die Profilnut |
 
-Abweichende Kaufteile gegenüber den Listen oben: Magnet 8×3 mit Senkloch 12 statt 8, M3×6 Senkkopf 17 statt 19, M3-Einsatz 24 statt 26, zusätzlich 6 × M3×10 Senkkopf und 6 × M3-Nutenstein.
+Abweichende Kaufteile gegenüber den Listen oben: Magnet 8×3 mit Senkloch 12 statt 8, M3×6 Senkkopf 17 statt 19, M3-Einsatz 24 statt 26, zusätzlich 6 × M3×8 Senkkopf und 6 × M3-Nutenstein.
 
 ## Druckteile aus dem originalen YAMMU
 

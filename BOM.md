@@ -24,7 +24,7 @@ Counted in the CAD model. **(+)** = not modelled, added from the assembly. Check
 | Rear, inner | 1 | 213.5 × 188.5 × 3 | **Polycarbonate** (next to the heater) |
 | Door, inner + outer | 2 | 235 × 147 × 2 | Acrylic |
 | Tophat, outer | 1 | 462 × 242 × 3, 10 countersunk M3 holes | Acrylic |
-| Tophat, inner | 1 | 436 × 216 × 3, cut-out in the front edge 41 wide × 28.4 deep, 54 from the left edge | **Polycarbonate** (in the hot air stream) |
+| Tophat, inner | 1 | 436 × 216 × 3, cut-out in the front edge 41 wide × 28.4 deep, 54 from the left edge; for the slot magnets also a notch 13.2 wide × 4.1 deep, 101.4 from the left edge | **Polycarbonate** (in the hot air stream) |
 | Floor | 1 | 416 × 196 × 16, cut-out in the rear edge 34.4 wide × 30.8 deep, 12.3 from the right edge | Multiwall polycarbonate |
 | Heat shield | 1 | 172 × 84 × 1 ([DXF](DXF/heat_shield_alu_1mm.dxf)) | Aluminium |
 
@@ -203,7 +203,7 @@ The quantity is also in the file name. Check orientation and supports in your sl
 
 ### Alternative: tophat magnets in the profile slots
 
-Replaces the four magnet plugs in the 4040 with six magnet points on the outer top slot of the long 4020 profiles. Useful if your 4040 has no cross-shaped cavity. The four side parts from this folder then replace the side parts from `tophat/`; all other tophat parts stay the same. CAD: `CAD/tophat_alternative_slot_magnets.step`.
+Replaces the four magnet plugs in the 4040 with six magnet points on the top slots of the 4020 profiles: one in each side part and one each in the front and rear centre part. They sit on the outer slot, only the front one sits on the inner slot. Useful if your 4040 has no cross-shaped cavity. The side and centre parts from this folder then replace those from `tophat/`. The corners are the same for both options. The inner pane needs an extra notch (see the panel table), and the front TPU clamp moves 18 mm to the right. CAD: `CAD/tophat_alternative_slot_magnets.step`.
 
 | File | Qty | Part |
 |---|---|---|
@@ -211,9 +211,11 @@ Replaces the four magnet plugs in the 4040 with six magnet points on the outer t
 | [`tophat/alternative_slot_magnets/side_left_rear_x1`](STL/tophat/alternative_slot_magnets/side_left_rear_x1.stl) | 1 | Left side part, rear |
 | [`tophat/alternative_slot_magnets/side_right_front_x1`](STL/tophat/alternative_slot_magnets/side_right_front_x1.stl) | 1 | Right side part, front |
 | [`tophat/alternative_slot_magnets/side_right_rear_x1`](STL/tophat/alternative_slot_magnets/side_right_rear_x1.stl) | 1 | Right side part, rear |
+| [`tophat/alternative_slot_magnets/center_front_x1`](STL/tophat/alternative_slot_magnets/center_front_x1.stl) | 1 | Front centre with exhaust |
+| [`tophat/alternative_slot_magnets/center_rear_x1`](STL/tophat/alternative_slot_magnets/center_rear_x1.stl) | 1 | Rear centre |
 | [`tophat/alternative_slot_magnets/slot_magnet_seat_x6`](STL/tophat/alternative_slot_magnets/slot_magnet_seat_x6.stl) | 6 | Magnet seat for the profile slot |
 
-Purchased parts that differ from the lists above: 12 instead of 8 magnets 8×3 with countersunk hole, 17 instead of 19 M3×6 countersunk, 24 instead of 26 M3 heat-set inserts, plus 6 × M3×10 countersunk and 6 × M3 T-nut.
+Purchased parts that differ from the lists above: 12 instead of 8 magnets 8×3 with countersunk hole, 17 instead of 19 M3×6 countersunk, 24 instead of 26 M3 heat-set inserts, plus 6 × M3×8 countersunk and 6 × M3 T-nut.
 
 ## Printed parts from the original YAMMU
 
